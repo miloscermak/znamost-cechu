@@ -19,6 +19,7 @@ Nejcennější výstup není ani jeden koeficient sám o sobě, ale **jejich roz
 
 - **Wikidata SPARQL:** `https://query.wikidata.org/sparql?format=json&query=…` — prostý GET, žádné vlastní hlavičky.
 - **Wikidata entity search:** `https://www.wikidata.org/w/api.php?action=wbsearchentities&...&origin=*` (origin=* kvůli CORS).
+- **Wikidata fulltext jen mezi lidmi** (wikifight): `…/w/api.php?action=query&list=search&srsearch=<jméno> haswbstatement:P31=Q5&origin=*` — najde i samotné příjmení („Messi", „Havel"), které `wbsearchentities` utopí mezi hvězdokupami a městy.
 - **Wikimedia pageviews:** `https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/{project}.wikipedia/all-access/all-agents/{title}/monthly/{from}/{to}` (datum `YYYYMMDD`, den vždy `01`).
 - **OpenRouter:** `https://openrouter.ai/api/v1/chat/completions` (OpenAI-kompatibilní).
 
@@ -26,11 +27,11 @@ Nejcennější výstup není ani jeden koeficient sám o sobě, ale **jejich roz
 
 ## 3. Datový koeficient (0–1000)
 
-Používá ho `ve-vahach-seed.html` a `top500llm.html`. Tři osy:
+Používá ho `wiki500seed.html` a `top500llm.html`. Tři osy:
 
-- **Globální** = `wikibase:sitelinks` (počet jazykových verzí Wikipedie).
+- **Globální** = `wikibase:sitelinks` — počet **všech** odkazů na projekty Wikimedia, tedy jazykové verze Wikipedie **plus** Wikicitáty, Wikizdroje, Commons atd. (Čapek: 110 sitelinků, ale 83 Wikipedií). Viz `REVIZE.md`.
 - **Trvalá** = `wikibase:identifiers` (autoritní ID: VIAF, GND, ISNI, ORCID, knihovní/oborové katalogy, IMDb…) jako primární signál + `wikibase:statements` jako doplněk. Tyto záznamy přiděluje instituce, ne dav → odolné vůči skandálu.
-- **Živá** = **medián** měsíční čtenosti cs.wikipedia za **24 měsíců** (ne součet — medián ignoruje jednorázové špičky).
+- **Živá** = **medián** měsíční čtenosti cs.wikipedia za **24 celých měsíců** (ne součet — medián ignoruje jednorázové špičky). Rozsah končí minulým měsícem; běžící měsíc by API vrátilo neúplný.
 
 ### Vzorec
 
@@ -87,7 +88,7 @@ NATIONALITY: <...>
 KNOWN FOR: <...>
 ```
 
-- `temperature: 0`, `max_tokens: 300` (reasoning modely jinak vrátí prázdno).
+- `temperature: 0`, `max_tokens: 2000`. Do limitu se počítá i „přemýšlení" reasoning modelů — při původních 300 mělo Gemini 3.1 Pro useknutých 195 z 199 odpovědí (108 bez řádku NATIONALITY) a GPT-5.5/DeepSeek vrátily 19× prázdno. Prázdná/useknutá odpověď = model nedostupný (nepočítá se), ne 0.
 
 ### Auto-verifikace → rozpoznání 0/1/2
 
@@ -135,7 +136,9 @@ score = round( 1000 * (0.20*nG + 0.50*nDur + 0.30*nL) )
 
 - Čtenost = součet mediánů cs + en (mezinárodní souboj by jinak znevýhodnil cizince).
 - Referenční stropy jsou nastřelené od oka — pro *porovnání* nevadí (obě osoby stejnou funkcí), kalibraci ber s rezervou.
-- Funguje pro kohokoli (živé i historické), resolver přes `wbsearchentities` + disambiguace popiskem.
+- Funguje pro kohokoli (živé i historické), resolver = `wbsearchentities` + fulltext `haswbstatement:P31=Q5` (sloučeno, max 25 kandidátů) + disambiguace popiskem.
+- Výpadek čtenosti (429/5xx) se ukáže jako „čtenost nedostupná" a necachuje se; nikdy se netváří jako nula.
+- **Saturace stropů:** `ids:60` je nízko — Gott má 142, Čapek 233, Trump 484 autorit. Kdo má přes 60, má trvalou osu (37,5 % skóre) na maximu. Návrh kalibrace v `REVIZE.md`.
 
 ---
 
@@ -155,7 +158,7 @@ Volba je **naše, v podstatě intuitivní** — princip je *schodiště velikost
 
 ---
 
-## 7. Kategorie (jen `ve-vahach-seed.html`)
+## 7. Kategorie (jen `wiki500seed.html`)
 
 `top500llm.html` kategorie **nemá** (záměrně vypuštěny — jsou nepřesné a ranking na nich nestojí).
 
@@ -188,7 +191,7 @@ V seedu fungují takto:
 
 - **Běh lokálně v prohlížeči**, ne v náhledu (ten blokuje fetch). Všechna API mají CORS.
 - **SPARQL:** nikdy nepoužít název vázané proměnné jako alias `GROUP_CONCAT(... AS ?x)` → HTTP 500. Poolový dotaz štíhlý (label service nad celou populací = timeout). Dekorace zvlášť přes `VALUES` po ~150.
-- **Pageviews:** měsíční endpoint vrací celý rozsah v jednom requestu → 24 měsíců = 1 volání na osobu (ne 24).
+- **Pageviews:** měsíční endpoint vrací celý rozsah v jednom requestu → 24 měsíců = 1 volání na osobu (ne 24). 404 = nula, 429/5xx = výpadek (ne nula!). `build-data.mjs` výpadky zkusí znovu a když neprojdou, skončí chybou místo zápisu nul.
 - **OpenRouter:** jen hlavičky `Authorization` + `Content-Type` (minimalizace CORS preflightu); `max_tokens` velkoryse (reasoning modely jinak vrátí prázdno); chyby se diagnostikují podle stavu (401 = klíč/kredit, 4xx = slug, „Failed to fetch" = síť/náhled).
 - **Žádné localStorage** (zakázáno v daném prostředí) — klíč i stav jen v paměti.
 - **Náklady:** LLM měření top N × 7 modelů = placené dotazy; 500 × 7 = 3 500 dotazů. Proto v `top500llm` měření na vyžádání po dávkách, default top 50, s cache.
@@ -243,6 +246,11 @@ Odolný proti pádu: rozměřené **celé odpovědi** modelů se ukládají do `
 jen `.pool-cache.json` pro čerstvá data, `.llm-cache.json` nech). Oba soubory + `.openrouter-key`
 jsou v `.gitignore` — nikdy se necommitují.
 
+Formát cache: starší záznamy jsou holý text, nové `{t: text, v: 2}`. Holý text, který je prázdný
+nebo nemá řádek `NATIONALITY:` (a není `UNKNOWN`), generátor považuje za useknutý z doby
+`max_tokens: 300` a změří ho znovu (v cache z června 2026 jde o 130 odpovědí). User-Agent obsahuje
+URL repa; jiný kontakt jde dodat přes `UA_CONTACT=… node build-data.mjs`.
+
 **B) Ručně přes `top500llm.html`:** Sestavit žebříček → klíč → Měřit top 200 → tlačítko
 „Export JSON pro web" → uložit jako `public/data.json`.
 
@@ -259,7 +267,7 @@ composite, parts:{g,dur,l}, llm:{coef,models:[{model,tier,recog,available}]} | n
 ### Poznámky k verifikaci (lekce z prvního ostrého běhu)
 
 - **Jméno z label service:** `wikibase:label` vrací QID, když entita nemá cs/en popisek — pak se
-  NESMÍ přepsat jméno z článku (jinak jde do modelu dotaz „kdo je Q…"). Ošetřeno v obou nástrojích.
+  NESMÍ přepsat jméno z článku (jinak jde do modelu dotaz „kdo je Q…"). Ošetřeno ve všech nástrojích; label service navíc volat s `"cs,mul,en"`.
 - **`FIELDS` musí pokrýt obory, které modely reálně vrací**, jinak vznikají false negatives
   (modelka, šachista, judista, rychlobruslař, horolezec, tanečník, biskup… → dřív padaly na 0).
   Rozšířeno; přidány obory `moda` a `nabozenstvi`. Pořád ne dokonalé (povaha `P106`).
@@ -268,7 +276,7 @@ composite, parts:{g,dur,l}, llm:{coef,models:[{model,tier,recog,available}]} | n
 
 ## 12. Inventář souborů
 
-- `ve-vahach-seed.html` — žebříček z dat, obory jako filtr.
+- `wiki500seed.html` — žebříček z dat, obory jako filtr.
 - `wikifight.html` — souboj podle dat (absolutní skóre).
 - `llmfight.html` — souboj podle znalosti modely.
 - `top500llm.html` — žebříček z dat + LLM koeficient (měřící nástroj) + export JSON pro web.

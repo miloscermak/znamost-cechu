@@ -27,7 +27,7 @@ Samostatné HTML soubory, každý běží lokálně v prohlížeči bez backendu
 
 | Soubor | Co dělá |
 |---|---|
-| `ve-vahach-seed.html` | žebříček z dat, obory jako filtr |
+| `wiki500seed.html` | žebříček z dat, obory jako filtr |
 | `wikifight.html` | souboj 2 osobností podle dat |
 | `llmfight.html` | souboj 2 osobností podle znalosti modely |
 | `top500llm.html` | žebříček z dat + LLM koeficient (+ export JSON pro web) |

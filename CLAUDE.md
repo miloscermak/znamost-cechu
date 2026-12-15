@@ -6,7 +6,7 @@ Sada samostatných HTML nástrojů, které měří **známost osobností** dvěm
 
 | Soubor | Co dělá | Metrika | Stav |
 |---|---|---|---|
-| `ve-vahach-seed.html` | Žebříček ~500 žijících Čechů z Wikidat; obory jako filtr | datový koeficient 0–1000 | hotovo |
+| `wiki500seed.html` | Žebříček ~500 žijících Čechů z Wikidat; obory jako filtr | datový koeficient 0–1000 | hotovo |
 | `wikifight.html` | Souboj 2 osobností podle dat (i mezinárodní) | absolutní skóre 0–1000 | hotovo |
 | `llmfight.html` | Souboj 2 osobností podle znalosti modely | LLM koeficient 0–10 | hotovo |
 | `top500llm.html` | Žebříček z dat (bez kategorií) + doplnění LLM koeficientu + export JSON | obojí: 0–1000 a 0–10 | hotovo |
@@ -20,13 +20,14 @@ a workflow přepočtu v `PREDAVACI-PROTOKOL.md` (sekce 11).
 
 ## Jak spustit
 
-Stáhnout soubor a **otevřít v prohlížeči (Chrome) lokálně** (`file://` stačí). Náhled v editoru/canvasu blokuje externí volání — appky musí běžet jako skutečná stránka. Všechna použitá API (Wikidata SPARQL, Wikimedia pageviews, wbsearchentities, OpenRouter) posílají CORS hlavičky, takže z lokálního souboru fungují.
+Stáhnout soubor a **otevřít v prohlížeči (Chrome) lokálně** (`file://` stačí; pro veřejný web
+kvůli `fetch` lokální server — konfigurace náhledu je v `.claude/launch.json`). Náhled v editoru/canvasu blokuje externí volání — appky musí běžet jako skutečná stránka. Všechna použitá API (Wikidata SPARQL, Wikimedia pageviews, wbsearchentities, OpenRouter) posílají CORS hlavičky, takže z lokálního souboru fungují.
 
 LLM nástroje (`llmfight`, `top500llm`) vyžadují **OpenRouter API klíč** (openrouter.ai/keys). Klíč zůstává jen v paměti stránky, neukládá se. Měření modely jsou **placené dotazy**.
 
 ## Dva koeficienty (stručně)
 
-- **Datový koeficient 0–1000** — doložená známost ze tří os: *globální* (jazyky Wikipedie), *trvalá* (autoritní záznamy + počet tvrzení), *živá* (medián čtenosti cs.wiki za 24 měsíců). Log → percentil v rámci poolu → vážený průměr (20/50/30), nárazové špičky tlumeny. Je relativní vůči poolu.
+- **Datový koeficient 0–1000** — doložená známost ze tří os: *globální* (sitelinky: jazykové verze Wikipedie + sesterské projekty), *trvalá* (autoritní záznamy + počet tvrzení), *živá* (medián čtenosti cs.wiki za 24 celých měsíců). Log → percentil v rámci poolu → vážený průměr (20/50/30), nárazové špičky tlumeny. Je relativní vůči poolu.
 - **LLM koeficient 0–10** — jak hluboko je jméno ve vahách modelů. Panel 7 modelů odpoví „kdo je X (nar. rok)?", odpověď se ověří proti Wikidatům (profese + národnost): 2/1/0. Hlasy malých modelů váží víc. Zaokrouhleno na 0–10.
 
 Přesné vzorce, konstanty a rozhodnutí jsou v `PREDAVACI-PROTOKOL.md`.
@@ -35,8 +36,11 @@ Přesné vzorce, konstanty a rozhodnutí jsou v `PREDAVACI-PROTOKOL.md`.
 
 - **Žádný build, žádný backend, žádné localStorage** — stav je v paměti, vše v jednom souboru.
 - **Wikidata SPARQL:** prosté GET bez vlastních hlaviček (jinak CORS preflight). Poolový dotaz držet štíhlý (bez label service nad celou populací → timeout/500); jména a profese tahat zvlášť „dekoračním" dotazem přes `VALUES` po dávkách ~150. Nikdy nepoužívat název vázané proměnné jako alias `GROUP_CONCAT(... AS ?x)` (→ HTTP 500).
-- **Wikimedia pageviews:** měsíční endpoint vrátí celý rozsah v jednom requestu (24 měsíců = 1 volání na osobu).
-- **OpenRouter:** jen hlavičky `Authorization` + `Content-Type` (minimalizace preflightu), `temperature:0`, `max_tokens:300` (reasoning modely jinak utnou odpověď). Slugy modelů se mění — jsou v editovatelném bloku `PANEL`; neplatný slug se projeví jako tečkované kolečko / přeškrtnutý model.
+- **Wikimedia pageviews:** měsíční endpoint vrátí celý rozsah v jednom requestu (24 měsíců = 1 volání na osobu). Rozsah končí **minulým** měsícem — běžící měsíc API vrací neúplný. **404 = opravdu nula, 429/5xx/síť = výpadek** — nikdy ho nepočítat jako nulovou čtenost (Wikimedia od 2025 přísně omezuje dotazy).
+- **Popisky z label service:** vždy `"cs,mul,en"` — část entit (např. Lionel Messi) má jméno jen v jazyce `mul`, bez něj se vrátí holé QID.
+- **Duplicity:** osoba s víc daty narození (P569) vrací víc řádků → po poolovém dotazu vždy deduplikovat podle QID.
+- **OpenRouter:** jen hlavičky `Authorization` + `Content-Type` (minimalizace preflightu), `temperature:0`, `max_tokens:2000` (počítá se do něj i „přemýšlení" reasoning modelů; při 300 Gemini usekávalo skoro každou odpověď). Prázdná nebo useknutá odpověď (`finish_reason: length`) = model **nedostupný**, ne „nezná". Slugy modelů se mění — jsou v editovatelném bloku `PANEL`; neplatný slug se projeví jako tečkované kolečko / přeškrtnutý model.
+- **`FIELDS` (mapa profesí) je ve třech kopiích** — `build-data.mjs`, `top500llm.html`, `llmfight.html`. Měnit vždy všechny tři.
 - **Seed nesmí pocházet z LLM** (kruhové zkreslení) — kandidáti vždy z Wikidat/pageviews.
 
 ## Nasazení
@@ -49,10 +53,19 @@ Přesné vzorce, konstanty a rozhodnutí jsou v `PREDAVACI-PROTOKOL.md`.
 
 ## Otevřené úkoly
 
+Úplný seznam s čísly a doporučeními je v **`REVIZE.md`** (revize 12/2026). Nejdůležitější:
+
+- **Přepočítat `public/data.json`** — publikovaný LLM koeficient je zkreslený useknutými
+  odpověďmi (`max_tokens: 300`). Kód je opravený, stačí `node build-data.mjs` se smazanou
+  `.pool-cache.json` (LLM cache nechat — přeměří se jen vadné odpovědi).
 - **Blocklist jmen pro web** — některá datově silná jména nemusí být vhodná pro publikaci
-  (např. Nikita Denise); přidat seznam QID k vynechání při exportu.
+  (např. Nikita Denise, je na kartě „Zná Wikipedie, ne AI"); přidat seznam QID k vynechání při exportu.
+- **Metodická rozhodnutí** (REVIZE.md, body 2–5, 8–9): stropy wikifightu, sitelinky vs. jen Wikipedie,
+  čtenost bez botů (`user`), výpočet „Rozdílu" z pořadí, větší pool, remízy v percentilech.
 - **Samostatné projekty pro propagaci workshopů/přednášek** — `wikifight` (zábava, zdarma) a
-  `llmfight` (placené → jen s rozpočtovým stropem do vyčerpání). Budou to vlastní weby/repo.
+  `llmfight` (placené → jen s rozpočtovým stropem do vyčerpání). Wikifight už má vlastní
+  složku `../wikifight` (vlastní git + CLAUDE.md, příprava na testovací nasazení);
+  `wikifight.html` tady zůstává jako vývojová verze.
 - Mřížka model × osobnost (plná vizualizace) — odloženo.
 - Volitelně soudce-model místo auto-verifikace (přesnější u „klíčového díla").
 - Ruční doplnění online-native lidí (influenceři bez článku na Wikipedii).
