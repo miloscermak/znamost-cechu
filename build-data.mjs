@@ -17,7 +17,8 @@ import fs from "node:fs";
 const WDQS = "https://query.wikidata.org/sparql";
 const PV = "https://wikimedia.org/api/rest_v1/metrics/pageviews/per-article/cs.wikipedia/all-access/all-agents/";
 const OPENROUTER = "https://openrouter.ai/api/v1/chat/completions";
-const UA = "ZnamostCechu/1.0 (statický web; kontakt: extracermak@gmail.com)";
+// Wikimedia chce v User-Agentu kontakt; URL repa stačí. Jiný kontakt jde dodat přes env UA_CONTACT.
+const UA = `ZnamostCechu/1.0 (+${process.env.UA_CONTACT || "https://github.com/miloscermak/znamost-cechu"})`;
 
 // ── panel modelů (zrcadlí PANEL v top500llm.html) ──
 const PANEL = [
@@ -46,18 +47,20 @@ function readKeyFile() { try { return fs.readFileSync(".openrouter-key", "utf8")
 const CACHE_LLM = ".llm-cache.json";
 const CACHE_POOL = ".pool-cache.json";
 
+// Obory pro auto-verifikaci profese. ZRCADLÍ FIELDS v top500llm.html a llmfight.html —
+// při úpravě změň všechna tři místa, jinak stejná odpověď dostane v nástrojích jiné hodnocení.
 const FIELDS = {
-  politika:["politik","politič","ministr","preziden","senátor","poslan","diplomat","guvernér","politician","minister","president","senator","diplomat","governor","statesman"],
-  sport:["sport","fotbal","hokej","tenis","atlet","lyžař","závodník","trenér","football","soccer","hockey","tennis","athlete","ski","player","coach","olympic","cyclist","boxer",
+  politika:["politik","politič","ministr","preziden","senátor","poslan","diplomat","guvernér","politician","minister","president","senator","governor","statesman","mp "],
+  sport:["sport","fotbal","hokej","tenis","atlet","lyžař","závodník","trenér","brankář","football","soccer","hockey","tennis","athlete","ski","player","coach","olympic","cyclist","boxer",
     "šach","chess","judo","judist","judoka","zápas","wrestl","snowboard","brusl","skater","skating","rychlobrusl","kanoist","canoe","kayak","veslař","rower","horolez","mountaineer","climb","lezec","biatlon","biathlon","gymnast","plav","swimmer","běžec","runner","oštěp","javelin","disk","discus","skok","jump","střelec","shooter","kulturist","motocykl","racer","pilot","jezdec","rider"],
-  hudba:["hudb","zpěv","skladatel","kytar","klavír","dirigent","raper","music","singer","composer","guitar","pianist","rapper","conductor","songwriter","violinist","cellist","houslist","kontrabas","double-bass","jazz","opern","opera"],
-  film:["herec","hereč","režisér","moderátor","komik","bavič","film","televiz","divadel","actor","actress","director","filmmaker","presenter","comedian","screenwriter","producer","theatre",
+  hudba:["hudb","zpěv","skladatel","kytar","klavír","dirigent","raper","music","singer","composer","guitar","pianist","rapper","conductor","band","songwriter","violinist","cellist","houslist","kontrabas","double-bass","jazz","opern","opera"],
+  film:["herec","hereč","režisér","moderátor","komik","bavič","film","televiz","divadel","actor","actress","director","filmmaker","presenter","comedian","screenwriter","producer","television","theatre","theater",
     "taneč","tanec","balet","choreograf","dancer","ballet","choreographer"],
-  veda:["věd","fyzik","chemik","biolog","matematik","historik","filozof","ekonom","lékař","profesor","sociolog","psycholog","právník","scien","physic","chemist","biolog","mathematic","historian","philosoph","econom","professor","researcher","academic","physician","lawyer",
-    "archeolog","archaeolog","egyptolog","egyptolog","antropolog","anthropolog","astronom","geolog","genetik","genetic","neurolog","lingvist","linguist","botanik","zoolog","paleontolog","epigraf","epigraph","teolog","theolog"],
-  literatura:["spisovatel","básník","prozaik","dramatik","esejist","překladatel","writer","author","novelist","poet","playwright","essayist","translator"],
+  veda:["věd","fyzik","chemik","biolog","matematik","historik","filozof","ekonom","lékař","profesor","sociolog","psycholog","právník","scien","physic","chemist","mathematic","historian","philosoph","econom","professor","researcher","academic","physician","doctor","lawyer","jurist",
+    "archeolog","archaeolog","egyptolog","antropolog","anthropolog","astronom","geolog","genetik","genetic","neurolog","lingvist","linguist","botanik","zoolog","paleontolog","epigraf","epigraph","teolog","theolog"],
+  literatura:["spisovatel","básník","prozaik","dramatik","esejist","překladatel","writer","author","novelist","poet","playwright","essayist","translator","literary","dramatist"],
   zurnalistika:["novinář","publicist","redaktor","reportér","komentátor","journalist","reporter","columnist","editor","blogger","youtuber","podcaster"],
-  byznys:["podnikatel","manažer","ředitel","investor","entrepreneur","businessman","businessperson","manager","ceo","investor","founder"],
+  byznys:["podnikatel","manažer","ředitel","investor","entrepreneur","businessman","businessperson","manager","ceo","founder","executive"],
   umeni:["malíř","sochař","výtvarník","fotograf","architekt","designér","painter","sculptor","architect","photographer","designer","artist","illustrator"],
   moda:["model","modelka","modeling","fashion model","supermodel","topmodel","miss","beauty pageant","kráska"],
   nabozenstvi:["biskup","arcibiskup","kněz","farář","kardinál","bishop","archbishop","priest","cardinal","clergy","rabín","rabbi","duchovní","kazatel","preacher"],
@@ -101,25 +104,28 @@ SELECT ?person ?personLabel ?personDescription
   VALUES ?person { ${ids.map(q => "wd:" + q).join(" ")} }
   OPTIONAL { ?person wdt:P106 ?o. ?o rdfs:label ?occEnL. FILTER(LANG(?occEnL)="en") }
   OPTIONAL { ?person wdt:P106 ?o2. ?o2 rdfs:label ?occCsL. FILTER(LANG(?occCsL)="cs") }
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "cs,en". }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "cs,mul,en". }
 } GROUP BY ?person ?personLabel ?personDescription`;
 
+// 24 celých měsíců; běžící měsíc vynecháváme — API ho vrací neúplný a uměle nízký
 function pvRange() {
   const n = new Date();
-  const e = new Date(Date.UTC(n.getUTCFullYear(), n.getUTCMonth(), 1));
-  const s = new Date(Date.UTC(e.getUTCFullYear() - 2, e.getUTCMonth(), 1));
+  const e = new Date(Date.UTC(n.getUTCFullYear(), n.getUTCMonth() - 1, 1));
+  const s = new Date(Date.UTC(e.getUTCFullYear(), e.getUTCMonth() - 23, 1));
   const f = d => d.getUTCFullYear() + String(d.getUTCMonth() + 1).padStart(2, "0") + "01";
   return [f(s), f(e)];
 }
+// ok:false = výpadek (429/5xx/síť), ne nulová čtenost — jinak by člověk tiše spadl v žebříčku
 async function fetchPV(title, from, to) {
   try {
     const r = await fetchRetry(PV + encodeURIComponent(title) + "/monthly/" + from + "/" + to, { headers: { "User-Agent": UA } });
-    if (!r.ok) return { median: 0, peak: 0 };
+    if (r.status === 404) return { median: 0, peak: 0, ok: true };
+    if (!r.ok) return { median: 0, peak: 0, ok: false };
     const v = ((await r.json()).items || []).map(it => it.views || 0);
-    if (!v.length) return { median: 0, peak: 0 };
+    if (!v.length) return { median: 0, peak: 0, ok: true };
     const s = [...v].sort((a, b) => a - b), m = Math.floor(s.length / 2);
-    return { median: s.length % 2 ? s[m] : Math.round((s[m - 1] + s[m]) / 2), peak: Math.max(...v) };
-  } catch { return { median: 0, peak: 0 }; }
+    return { median: s.length % 2 ? s[m] : Math.round((s[m - 1] + s[m]) / 2), peak: Math.max(...v), ok: true };
+  } catch { return { median: 0, peak: 0, ok: false }; }
 }
 
 async function poolRun(items, worker, onTick, conc) {
@@ -162,14 +168,30 @@ PROFESSION: <their main profession or field>
 NATIONALITY: <their nationality>
 KNOWN FOR: <one notable work, role, or achievement>`;
 }
+// max_tokens zahrnuje i „přemýšlení" reasoning modelů — při 300 je Gemini 3.1 Pro useklo
+// skoro vždy a GPT-5.5/DeepSeek občas vrátily prázdno. Prázdná nebo useknutá odpověď
+// není „nezná", ale výpadek měření → vyhodí chybu a model se počítá jako nedostupný.
 async function askModel(model, prompt) {
   const r = await fetchRetry(OPENROUTER, {
     method: "POST",
     headers: { "Authorization": "Bearer " + KEY, "Content-Type": "application/json" },
-    body: JSON.stringify({ model, temperature: 0, max_tokens: 300, messages: [{ role: "user", content: prompt }] }),
+    body: JSON.stringify({ model, temperature: 0, max_tokens: 2000, messages: [{ role: "user", content: prompt }] }),
   });
   if (!r.ok) { const t = await r.text().catch(() => ""); throw new Error("HTTP " + r.status + (t ? " " + t.slice(0, 70) : "")); }
-  return (await r.json()).choices?.[0]?.message?.content || "";
+  const ch = (await r.json()).choices?.[0];
+  const text = ch?.message?.content || "";
+  if (!text.trim()) throw new Error("prázdná odpověď");
+  if (ch?.finish_reason === "length") throw new Error("useknutá odpověď (max_tokens)");
+  return text;
+}
+// Odpovědi z cache před opravou max_tokens můžou být useknuté nebo prázdné — takové se změří znovu.
+// Nové záznamy se ukládají jako {t, v:2} a těm se věří bez kontroly.
+function cachedText(entry) {
+  if (entry && typeof entry === "object" && entry.v === 2) return entry.t;
+  if (typeof entry !== "string") return null;
+  const t = entry.trim();
+  if (/^\W*unknown\W*$/i.test(t) || /NATIONALITY:\s*\S/i.test(t)) return entry;
+  return null;
 }
 function verify(text, p) {
   const raw = (text || "").trim();
@@ -188,10 +210,9 @@ async function scoreLLM(p, cache) {
   const prompt = buildPrompt(p);
   const res = await Promise.all(PANEL.map(async m => {
     const ck = p.qid + "|" + m.model;
-    let text;
-    if (typeof cache[ck] === "string") text = cache[ck];
-    else {
-      try { text = await askModel(m.model, prompt); cache[ck] = text; }
+    let text = cachedText(cache[ck]);
+    if (text === null) {
+      try { text = await askModel(m.model, prompt); cache[ck] = { t: text, v: 2 }; }
       catch { return { ...m, recog: 0, available: false }; }
     }
     return { ...m, recog: verify(text, p), available: true };
@@ -212,7 +233,9 @@ async function buildPool() {
   }
   console.log(`Dotazuji Wikidata (pool ${POOL}, narození od ${BORN_FROM})…`);
   const rows = await sparql(poolQuery(BORN_FROM, POOL));
-  let people = rows.map(b => {
+  // člověk s více daty narození (P569) vrátí víc řádků → bez tohohle by byl v žebříčku dvakrát
+  const seen = new Set();
+  let people = rows.filter(b => { const q = b.person.value; if (seen.has(q)) return false; seen.add(q); return true; }).map(b => {
     const title = decodeURIComponent(b.article.value.split("/wiki/").pop());
     return { qid: b.person.value.split("/").pop(), title, name: title.replace(/_/g, " "), desc: "", occ: "",
       sitelinks: +b.linkcount.value, idcount: +(b.idcount?.value || 0), stcount: +(b.stcount?.value || 0),
@@ -233,10 +256,18 @@ async function buildPool() {
   }
   const [f2, t2] = pvRange();
   console.log(`  Stahuji čtenost cs.wiki (${f2}–${t2})…`);
-  let done = 0;
-  await poolRun(people, async p => { const x = await fetchPV(p.title, f2, t2); p.pvMedian = x.median; p.pvPeak = x.peak; p.spike = (x.peak + 1) / (x.median + 1); },
+  const failed = [];
+  const loadPV = async p => { const x = await fetchPV(p.title, f2, t2); p.pvMedian = x.median; p.pvPeak = x.peak; p.spike = (x.peak + 1) / (x.median + 1); return x.ok; };
+  await poolRun(people, async p => { if (!(await loadPV(p))) failed.push(p); },
     d => { if (d % 50 === 0 || d === people.length) process.stdout.write(`\r  čtenost ${d}/${people.length}`); }, 12);
   process.stdout.write("\n");
+  // výpadky zkusíme ještě jednou pomalu; když to nevyjde, radši skončit než publikovat nuly
+  if (failed.length) {
+    console.log(`  Čtenost selhala u ${failed.length} osob, zkouším znovu pomaleji…`);
+    const still = [];
+    for (const p of failed) { await sleep(2000); if (!(await loadPV(p))) still.push(p.name); }
+    if (still.length) throw new Error(`čtenost se nepodařilo stáhnout u ${still.length} osob (${still.slice(0, 5).join(", ")}…). Wikimedia nejspíš omezuje dotazy — spusť znovu později.`);
+  }
   fs.writeFileSync(CACHE_POOL, JSON.stringify(people));
   return people;
 }
