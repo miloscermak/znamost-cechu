@@ -205,19 +205,20 @@ const TIER_W={strop:1, "střed":2, sklep:3.5};
 const TIER_C={strop:"t1", "střed":"t2", sklep:"t3"};
 const CAP=2;   // strop LLM koeficientu, když nezná žádný frontier
 
-/* obory pro auto-verifikaci profese (dvojjazyčně) */
+/* obory pro auto-verifikaci profese (dvojjazyčně). ZRCADLÍ FIELDS v build-data.mjs a llmfight.html —
+   při úpravě změň všechna tři místa, jinak stejná odpověď dostane v nástrojích jiné hodnocení. */
 const FIELDS={
-  politika:["politik","politič","ministr","preziden","senátor","poslan","diplomat","guvernér","politician","minister","president","senator","diplomat","governor","statesman"],
-  sport:["sport","fotbal","hokej","tenis","atlet","lyžař","závodník","trenér","football","soccer","hockey","tennis","athlete","ski","player","coach","olympic","cyclist","boxer",
+  politika:["politik","politič","ministr","preziden","senátor","poslan","diplomat","guvernér","politician","minister","president","senator","governor","statesman","mp "],
+  sport:["sport","fotbal","hokej","tenis","atlet","lyžař","závodník","trenér","brankář","football","soccer","hockey","tennis","athlete","ski","player","coach","olympic","cyclist","boxer",
     "šach","chess","judo","judist","judoka","zápas","wrestl","snowboard","brusl","skater","skating","rychlobrusl","kanoist","canoe","kayak","veslař","rower","horolez","mountaineer","climb","lezec","biatlon","biathlon","gymnast","plav","swimmer","běžec","runner","oštěp","javelin","disk","discus","skok","jump","střelec","shooter","kulturist","motocykl","racer","pilot","jezdec","rider"],
-  hudba:["hudb","zpěv","skladatel","kytar","klavír","dirigent","raper","music","singer","composer","guitar","pianist","rapper","conductor","songwriter","violinist","cellist","houslist","kontrabas","double-bass","jazz","opern","opera"],
-  film:["herec","hereč","režisér","moderátor","komik","bavič","film","televiz","divadel","actor","actress","director","filmmaker","presenter","comedian","screenwriter","producer","theatre",
+  hudba:["hudb","zpěv","skladatel","kytar","klavír","dirigent","raper","music","singer","composer","guitar","pianist","rapper","conductor","band","songwriter","violinist","cellist","houslist","kontrabas","double-bass","jazz","opern","opera"],
+  film:["herec","hereč","režisér","moderátor","komik","bavič","film","televiz","divadel","actor","actress","director","filmmaker","presenter","comedian","screenwriter","producer","television","theatre","theater",
     "taneč","tanec","balet","choreograf","dancer","ballet","choreographer"],
-  veda:["věd","fyzik","chemik","biolog","matematik","historik","filozof","ekonom","lékař","profesor","sociolog","psycholog","právník","scien","physic","chemist","biolog","mathematic","historian","philosoph","econom","professor","researcher","academic","physician","lawyer",
-    "archeolog","archaeolog","egyptolog","egyptolog","antropolog","anthropolog","astronom","geolog","genetik","genetic","neurolog","lingvist","linguist","botanik","zoolog","paleontolog","epigraf","epigraph","teolog","theolog"],
-  literatura:["spisovatel","básník","prozaik","dramatik","esejist","překladatel","writer","author","novelist","poet","playwright","essayist","translator"],
+  veda:["věd","fyzik","chemik","biolog","matematik","historik","filozof","ekonom","lékař","profesor","sociolog","psycholog","právník","scien","physic","chemist","mathematic","historian","philosoph","econom","professor","researcher","academic","physician","doctor","lawyer","jurist",
+    "archeolog","archaeolog","egyptolog","antropolog","anthropolog","astronom","geolog","genetik","genetic","neurolog","lingvist","linguist","botanik","zoolog","paleontolog","epigraf","epigraph","teolog","theolog"],
+  literatura:["spisovatel","básník","prozaik","dramatik","esejist","překladatel","writer","author","novelist","poet","playwright","essayist","translator","literary","dramatist"],
   zurnalistika:["novinář","publicist","redaktor","reportér","komentátor","journalist","reporter","columnist","editor","blogger","youtuber","podcaster"],
-  byznys:["podnikatel","manažer","ředitel","investor","entrepreneur","businessman","businessperson","manager","ceo","investor","founder"],
+  byznys:["podnikatel","manažer","ředitel","investor","entrepreneur","businessman","businessperson","manager","ceo","founder","executive"],
   umeni:["malíř","sochař","výtvarník","fotograf","architekt","designér","painter","sculptor","architect","photographer","designer","artist","illustrator"],
   moda:["model","modelka","modeling","fashion model","supermodel","topmodel","miss","beauty pageant","kráska"],
   nabozenstvi:["biskup","arcibiskup","kněz","farář","kardinál","bishop","archbishop","priest","cardinal","clergy","rabín","rabbi","duchovní","kazatel","preacher"],
@@ -249,18 +250,22 @@ SELECT ?person ?personLabel ?personDescription
   VALUES ?person { ${ids.map(q=>"wd:"+q).join(" ")} }
   OPTIONAL { ?person wdt:P106 ?o. ?o rdfs:label ?occEnL. FILTER(LANG(?occEnL)="en") }
   OPTIONAL { ?person wdt:P106 ?o2. ?o2 rdfs:label ?occCsL. FILTER(LANG(?occCsL)="cs") }
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "cs,en". }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "cs,mul,en". }
 } GROUP BY ?person ?personLabel ?personDescription`;
 
-function pvRange(){ const n=new Date(); const e=new Date(Date.UTC(n.getUTCFullYear(),n.getUTCMonth(),1));
-  const s=new Date(Date.UTC(e.getUTCFullYear()-2,e.getUTCMonth(),1));
+/* 24 celých měsíců; běžící měsíc vynecháváme — API ho vrací neúplný a uměle nízký */
+function pvRange(){ const n=new Date(); const e=new Date(Date.UTC(n.getUTCFullYear(),n.getUTCMonth()-1,1));
+  const s=new Date(Date.UTC(e.getUTCFullYear(),e.getUTCMonth()-23,1));
   const f=d=>d.getUTCFullYear()+String(d.getUTCMonth()+1).padStart(2,"0")+"01"; return [f(s),f(e)]; }
+/* ok:false = výpadek (429/5xx/síť), ne nulová čtenost */
 async function fetchPV(title,from,to){
-  try{ const r=await fetch(PV+encodeURIComponent(title)+"/monthly/"+from+"/"+to); if(!r.ok) return {median:0,peak:0};
-    const v=((await r.json()).items||[]).map(it=>it.views||0); if(!v.length) return {median:0,peak:0};
+  try{ const r=await fetch(PV+encodeURIComponent(title)+"/monthly/"+from+"/"+to);
+    if(r.status===404) return {median:0,peak:0,ok:true};
+    if(!r.ok) return {median:0,peak:0,ok:false};
+    const v=((await r.json()).items||[]).map(it=>it.views||0); if(!v.length) return {median:0,peak:0,ok:true};
     const s=[...v].sort((a,b)=>a-b),m=Math.floor(s.length/2);
-    return {median:s.length%2?s[m]:Math.round((s[m-1]+s[m])/2), peak:Math.max(...v)};
-  }catch(e){ return {median:0,peak:0}; }
+    return {median:s.length%2?s[m]:Math.round((s[m-1]+s[m])/2), peak:Math.max(...v), ok:true};
+  }catch(e){ return {median:0,peak:0,ok:false}; }
 }
 async function poolRun(items,worker,onTick,conc){ let i=0,done=0; const N=items.length;
   async function nx(){ while(i<N){ const k=i++; await worker(items[k]); onTick&&onTick(++done,N); } }
@@ -274,7 +279,9 @@ async function build(){
     pm(1,"Dotazuji Wikidata…",6);
     const rows=await sparql(poolQuery(from,limit));
     if(!rows.length){ hideP(1); return errP(1,"Nic se nenašlo. Zkus nižší rok narození."); }
-    let people=rows.map(b=>{ const title=decodeURIComponent(b.article.value.split("/wiki/").pop());
+    // víc dat narození (P569) = víc řádků pro jednoho člověka → bez tohohle je v žebříčku dvakrát
+    const seen=new Set();
+    let people=rows.filter(b=>!seen.has(b.person.value)&&seen.add(b.person.value)).map(b=>{ const title=decodeURIComponent(b.article.value.split("/wiki/").pop());
       return {qid:b.person.value.split("/").pop(), title, name:title.replace(/_/g," "), desc:"", occ:"",
         sitelinks:+b.linkcount.value, idcount:+(b.idcount?.value||0), stcount:+(b.stcount?.value||0),
         birth:b.birth?+b.birth.value:null, url:b.person.value, pvMedian:0, pvPeak:0, spike:1, llm:null}; });
@@ -289,9 +296,13 @@ async function build(){
     }catch(e){}
     const [f2,t2]=pvRange(); const t0=Date.now();
     pm(1,"Stahuji čtenost… 0 / "+people.length,18);
-    await poolRun(people, async p=>{ const x=await fetchPV(p.title,f2,t2); p.pvMedian=x.median; p.pvPeak=x.peak; p.spike=(x.peak+1)/(x.median+1); },
+    let pvFailed=0;
+    await poolRun(people, async p=>{ const x=await fetchPV(p.title,f2,t2); if(!x.ok) pvFailed++; p.pvMedian=x.median; p.pvPeak=x.peak; p.spike=(x.peak+1)/(x.median+1); },
       (d,n)=>{ const el=(Date.now()-t0)/1000, eta=d?Math.round(el/d*(n-d)):0; pm(1,`Stahuji čtenost… ${d} / ${n} · ~${eta}s`,18+d/n*78); },12);
-    DATA=people; recompute(); pm(1,"Hotovo.",100); setTimeout(()=>hideP(1),600);
+    DATA=people; recompute();
+    // výpadek čtenosti = falešné nuly v živé ose → varování zůstane viditelné, export by byl zkreslený
+    if(pvFailed) pm(1,`Hotovo, ale čtenost se nepodařilo stáhnout u ${pvFailed} osob (Wikimedia omezuje dotazy). Před exportem žebříček sestav znovu.`,100);
+    else { pm(1,"Hotovo.",100); setTimeout(()=>hideP(1),600); }
     buildHead(); render();
     $("#results").style.display="block"; $("#csv").disabled=false; $("#json").disabled=false;
     $("#llmPanel").style.opacity="1"; $("#llmPanel").style.pointerEvents="auto"; refreshCost();
@@ -327,12 +338,17 @@ Otherwise reply in exactly these three lines and nothing else:
 PROFESSION: <their main profession or field>
 NATIONALITY: <their nationality>
 KNOWN FOR: <one notable work, role, or achievement>`; }
+/* max_tokens zahrnuje i „přemýšlení" reasoning modelů — při 300 Gemini odpověď usekávalo.
+   Prázdná/useknutá odpověď není „nezná", ale výpadek → chyba → model se počítá jako nedostupný. */
 async function askModel(model,prompt,key){
   const r=await fetch(OPENROUTER,{method:"POST",
     headers:{"Authorization":"Bearer "+key,"Content-Type":"application/json"},
-    body:JSON.stringify({model,temperature:0,max_tokens:300,messages:[{role:"user",content:prompt}]})});
+    body:JSON.stringify({model,temperature:0,max_tokens:2000,messages:[{role:"user",content:prompt}]})});
   if(!r.ok){ const t=await r.text().catch(()=>""); throw new Error("HTTP "+r.status+(t?" "+t.slice(0,70):"")); }
-  return (await r.json()).choices?.[0]?.message?.content||"";
+  const ch=(await r.json()).choices?.[0]; const text=ch?.message?.content||"";
+  if(!text.trim()) throw new Error("prázdná odpověď");
+  if(ch?.finish_reason==="length") throw new Error("useknutá odpověď (max_tokens)");
+  return text;
 }
 function verify(text,p){ const raw=(text||"").trim();
   if(!raw||/^\W*unknown\W*$/i.test(raw)) return 0;
@@ -475,7 +491,10 @@ function exportJSON(){
   a.href=URL.createObjectURL(b); a.download="data.json"; a.click(); URL.revokeObjectURL(a.href);
 }
 
-function showP(n){ $("#prog"+n).classList.add("show"); $("#pf"+n).style.width="0"; }
+// errP přepisuje obsah #progN chybovou hláškou, takže ho tady vždycky postavíme znovu
+// (jinak další pokus po chybě spadne na chybějícím #pfN)
+function showP(n){ $("#prog"+n).classList.add("show");
+  $("#prog"+n).innerHTML=`<div id="pmsg${n}">—</div><div class="ptrack"><div class="pfill" id="pf${n}"></div></div>`; }
 function hideP(n){ $("#prog"+n).classList.remove("show"); }
 function pm(n,t,p){ $("#pmsg"+n).textContent=t; if(p!=null)$("#pf"+n).style.width=p+"%"; }
 function errP(n,m){ $("#prog"+n).classList.add("show"); $("#prog"+n).innerHTML=`<div class="perr">${esc(m)}</div>`; }
