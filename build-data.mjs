@@ -225,15 +225,27 @@ async function scoreLLM(p, cache) {
   return { coef, models: res.map(m => ({ model: m.model, tier: m.tier, recog: m.recog, available: m.available })) };
 }
 
+// Jeden člověk = jeden řádek. Starší .pool-cache.json může duplicity obsahovat (víc dat narození);
+// ponecháme kopii s profesemi, protože bez nich auto-verifikace dá všem modelům 0.
+function dedupeByQid(people) {
+  const byQid = new Map();
+  for (const p of people) {
+    const kept = byQid.get(p.qid);
+    if (!kept || (!kept.occ && p.occ)) byQid.set(p.qid, p);
+  }
+  return [...byQid.values()];
+}
+
 // ── build pool (data + čtenost) s cache ──
 async function buildPool() {
   if (fs.existsSync(CACHE_POOL)) {
     console.log("Načítám pool z " + CACHE_POOL + " (smaž ho pro čerstvá data).");
-    return JSON.parse(fs.readFileSync(CACHE_POOL, "utf8"));
+    return dedupeByQid(JSON.parse(fs.readFileSync(CACHE_POOL, "utf8")));
   }
   console.log(`Dotazuji Wikidata (pool ${POOL}, narození od ${BORN_FROM})…`);
   const rows = await sparql(poolQuery(BORN_FROM, POOL));
   // člověk s více daty narození (P569) vrátí víc řádků → bez tohohle by byl v žebříčku dvakrát
+  // (tady se deduplikuje ještě před dekorací, takže profese dostane jediná kopie)
   const seen = new Set();
   let people = rows.filter(b => { const q = b.person.value; if (seen.has(q)) return false; seen.add(q); return true; }).map(b => {
     const title = decodeURIComponent(b.article.value.split("/wiki/").pop());
