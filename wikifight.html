@@ -65,7 +65,7 @@
   .brow{display:flex; align-items:center; gap:9px}
   .brow .bl{font-family:var(--mono); font-size:10.5px; width:58px; flex:none; color:var(--muted)}
   .brow .bt{flex:1; height:8px; border-radius:5px; background:var(--line2); overflow:hidden}
-  .brow .bf{height:100%; border-radius:5px}
+  .brow .bf{display:block; height:100%; border-radius:5px}   /* span je řádkový — bez block by šířku ignoroval */
   .brow.g .bf{background:var(--global)} .brow.u .bf{background:var(--durable)} .brow.d .bf{background:var(--domestic)}
   .brow .bn{font-family:var(--mono); font-size:10.5px; width:48px; text-align:right; flex:none; color:#3A4049}
   .raw{margin-top:14px; font-family:var(--mono); font-size:11px; color:var(--faint); line-height:1.7}
@@ -217,7 +217,18 @@ SELECT ?person ?personLabel ?personDescription ?linkcount ?idcount ?stcount ?csA
       url:b.person.value };
     rowsByQid[qid]=row; return row;
   });
-  return out;  // už seřazeno podle sitelinks (SPARQL ORDER BY)
+  // výchozí volba: nejdřív shoda se zadaným jménem, teprve pak počet jazyků — jinak by
+  // „Gott" vybral Gottfrieda Leibnize jen proto, že má víc jazykových verzí než Karel Gott
+  out.sort((a,b)=>matchScore(b.name,name)-matchScore(a.name,name) || b.sitelinks-a.sitelinks);
+  return out;
+}
+const norm=s=>(s||"").normalize("NFD").replace(/\p{Diacritic}/gu,"").toLowerCase().trim();
+// celé jméno i příjmení jsou stejná úroveň: položka nazvaná jen „Trump" nesmí přebít Donalda Trumpa
+function matchScore(label,query){
+  const n=norm(label), q=norm(query);
+  if(n===q || n.endsWith(" "+q)) return 2;         // celé jméno nebo příjmení
+  if((" "+n+" ").includes(" "+q+" ")) return 1;    // celé slovo kdekoli ve jméně
+  return 0;
 }
 
 /* ---------- pageviews (24m medián) ---------- */
