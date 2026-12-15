@@ -63,7 +63,8 @@
   .resbar{display:flex; align-items:center; gap:14px; flex-wrap:wrap; margin:28px 0 12px}
   .resbar .count{font-family:var(--mono); font-size:13px; color:var(--muted)} .resbar .count b{color:var(--ink)}
   .search{flex:1; min-width:160px; max-width:260px; font-family:var(--disp); font-size:14px; padding:9px 12px; border:1px solid var(--line); border-radius:8px; background:var(--panel)}
-  .tablewrap{background:var(--panel); border:1px solid var(--line); border-radius:var(--r); overflow:hidden}
+  /* clip místo hidden: ořízne zaoblené rohy, ale nevytvoří scroll-kontejner, takže sticky hlavička funguje */
+  .tablewrap{background:var(--panel); border:1px solid var(--line); border-radius:var(--r); overflow:clip}
   table{width:100%; border-collapse:collapse}
   th,td{text-align:left; padding:10px 14px; border-bottom:1px solid var(--line2); vertical-align:middle}
   th{font-family:var(--mono); font-size:11px; letter-spacing:.06em; text-transform:uppercase; color:var(--muted); font-weight:600; cursor:pointer; white-space:nowrap; background:var(--panel); position:sticky; top:0; z-index:1}
@@ -94,14 +95,22 @@
   .empty{padding:44px 20px; text-align:center; color:var(--muted)}
   .loaderr{background:var(--panel); border:1px solid var(--line); border-radius:var(--r); padding:24px; color:var(--bad); font-size:14px; line-height:1.6}
   .loaderr code{font-family:var(--mono); font-size:12.5px; background:var(--bg); padding:2px 6px; border-radius:5px; color:var(--ink)}
-  @media(max-width:760px){ .method,.gaps{grid-template-columns:1fr} td.name .desc{display:none} th.hide,td.hide{display:none} }
+  @media(max-width:760px){ .method,.gaps{grid-template-columns:1fr} td.name .desc{display:none} th.hide,td.hide{display:none}
+    /* na telefonu jen čísla (bez pruhů a koleček), aby se vešly sloupce Z modelů a Rozdíl;
+       horizontální scroll jako pojistka pro úzké displeje */
+    .wrap{padding-left:14px; padding-right:14px}
+    .tablewrap{overflow-x:auto}
+    th,td{padding:9px 6px} th{white-space:normal; font-size:10px}
+    td.rank,td.wiki,td.llm,td.gap{width:auto}
+    .mix,.circles{display:none}
+    .scoreval,.llmval{width:auto} }
   @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
 <body>
 <div class="wrap">
   <header>
-    <div class="eyebrow"><span class="dot"></span> Top 200 · žijící Češi</div>
+    <div class="eyebrow"><span class="dot"></span> <span id="topLabel">Top 200</span> · žijící Češi</div>
     <h1>Známost měřená <em>daty i modely</em></h1>
     <p class="lede">Žebříček nejznámějších žijících Čechů sestavený z otevřených dat a seřazený podle datového koeficientu známosti. Ke každému je doplněn koeficient znalosti jazykovými modely — jak hluboko je jméno zakódované v jejich vahách. Nejzajímavější je <b>rozdíl</b> mezi oběma čísly: koho zná Wikipedie, ale ne AI, a naopak.</p>
   </header>
@@ -183,7 +192,7 @@ function gapCell(p){
   const r=Math.round(g*10)/10;
   if(Math.abs(r)<0.05) return `<span class="gapval zero">0,0</span>`;
   const cls=r>0?"pos":"neg", ar=r>0?"▲":"▼";
-  return `<span class="gapval ${cls}"><span class="ar">${ar}</span>${r>0?"+":""}${String(r).replace(".",",")}</span>`;
+  return `<span class="gapval ${cls}"><span class="ar">${ar}</span>${r>0?"+":""}${r.toFixed(1).replace(".",",")}</span>`;
 }
 function render(){
   let r=[...DATA]; if(q) r=r.filter(p=>p.name.toLowerCase().includes(q));
@@ -249,6 +258,7 @@ async function load(){
     DATA=(j.people||[]).map(p=>({...p, parts:p.parts||{g:0,dur:0,l:0}}));
     DATA._generated=j.generated||"";
     maxC=Math.max(1,...DATA.map(p=>p.composite));
+    $("#topLabel").textContent="Top "+DATA.length;
     renderModels(); renderGaps(); buildHead(); render();
     $("#results").style.display="block";
   }catch(e){ showLoadErr(String(e.message||e)); }
