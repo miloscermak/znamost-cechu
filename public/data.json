@@ -1,6 +1,6 @@
 {
   "generated": "2026-06-26",
-  "count": 200,
+  "count": 199,
   "panel": [
     {
       "model": "anthropic/claude-opus-4.8",
@@ -10574,68 +10574,6 @@
     },
     {
       "rank": 171,
-      "name": "František Straka",
-      "qid": "Q1354129",
-      "birth": 1958,
-      "desc": "",
-      "title": "František_Straka",
-      "sitelinks": 18,
-      "composite": 524,
-      "parts": {
-        "g": 0.032,
-        "dur": 0.2801,
-        "l": 0.2122
-      },
-      "llm": {
-        "coef": 0,
-        "models": [
-          {
-            "model": "anthropic/claude-opus-4.8",
-            "tier": "strop",
-            "recog": 0,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.5",
-            "tier": "strop",
-            "recog": 0,
-            "available": true
-          },
-          {
-            "model": "google/gemini-3.1-pro-preview",
-            "tier": "strop",
-            "recog": 0,
-            "available": true
-          },
-          {
-            "model": "deepseek/deepseek-v4-flash",
-            "tier": "střed",
-            "recog": 0,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.4-mini",
-            "tier": "střed",
-            "recog": 0,
-            "available": true
-          },
-          {
-            "model": "google/gemma-3-12b-it",
-            "tier": "sklep",
-            "recog": 0,
-            "available": true
-          },
-          {
-            "model": "mistralai/mistral-small-2603",
-            "tier": "sklep",
-            "recog": 0,
-            "available": true
-          }
-        ]
-      }
-    },
-    {
-      "rank": 172,
       "name": "Robert Reichel",
       "qid": "Q2030640",
       "birth": 1971,
@@ -10697,7 +10635,7 @@
       }
     },
     {
-      "rank": 173,
+      "rank": 172,
       "name": "Miroslav Vitouš",
       "qid": "Q558162",
       "birth": 1947,
@@ -10759,7 +10697,7 @@
       }
     },
     {
-      "rank": 174,
+      "rank": 173,
       "name": "Libor Sionko",
       "qid": "Q297595",
       "birth": 1977,
@@ -10821,7 +10759,7 @@
       }
     },
     {
-      "rank": 175,
+      "rank": 174,
       "name": "Vladimír Darida",
       "qid": "Q278239",
       "birth": 1990,
@@ -10883,7 +10821,7 @@
       }
     },
     {
-      "rank": 176,
+      "rank": 175,
       "name": "Andrea Sestini Hlaváčková",
       "qid": "Q11581",
       "birth": 1986,
@@ -10945,7 +10883,7 @@
       }
     },
     {
-      "rank": 177,
+      "rank": 176,
       "name": "Zdeněk Hřib",
       "qid": "Q55552687",
       "birth": 1981,
@@ -11007,7 +10945,7 @@
       }
     },
     {
-      "rank": 178,
+      "rank": 177,
       "name": "Jan Pinkava",
       "qid": "Q1455793",
       "birth": 1963,
@@ -11069,7 +11007,7 @@
       }
     },
     {
-      "rank": 179,
+      "rank": 178,
       "name": "Kateřina Neumannová",
       "qid": "Q236315",
       "birth": 1973,
@@ -11131,7 +11069,7 @@
       }
     },
     {
-      "rank": 180,
+      "rank": 179,
       "name": "Zdeňka Podkapová",
       "qid": "Q168930",
       "birth": 1977,
@@ -11193,7 +11131,7 @@
       }
     },
     {
-      "rank": 181,
+      "rank": 180,
       "name": "Jakub Janda",
       "qid": "Q434833",
       "birth": 1978,
@@ -11255,7 +11193,7 @@
       }
     },
     {
-      "rank": 182,
+      "rank": 181,
       "name": "Lukáš Pollert",
       "qid": "Q1384305",
       "birth": 1970,
@@ -11317,7 +11255,7 @@
       }
     },
     {
-      "rank": 183,
+      "rank": 182,
       "name": "Jiří Novotný",
       "qid": "Q1689814",
       "birth": 1970,
@@ -11379,7 +11317,7 @@
       }
     },
     {
-      "rank": 184,
+      "rank": 183,
       "name": "Roman Hamrlík",
       "qid": "Q1344640",
       "birth": 1974,
@@ -11441,7 +11379,7 @@
       }
     },
     {
-      "rank": 185,
+      "rank": 184,
       "name": "Ladislav Vízek",
       "qid": "Q946760",
       "birth": 1955,
@@ -11503,7 +11441,7 @@
       }
     },
     {
-      "rank": 186,
+      "rank": 185,
       "name": "Jaroslav Plašil",
       "qid": "Q193717",
       "birth": 1982,
@@ -11565,7 +11503,7 @@
       }
     },
     {
-      "rank": 187,
+      "rank": 186,
       "name": "Tomáš Plekanec",
       "qid": "Q722077",
       "birth": 1982,
@@ -11627,7 +11565,7 @@
       }
     },
     {
-      "rank": 188,
+      "rank": 187,
       "name": "Jan Polák",
       "qid": "Q299521",
       "birth": 1981,
@@ -11689,7 +11627,7 @@
       }
     },
     {
-      "rank": 189,
+      "rank": 188,
       "name": "Pavel Kuka",
       "qid": "Q446177",
       "birth": 1968,
@@ -11751,7 +11689,7 @@
       }
     },
     {
-      "rank": 190,
+      "rank": 189,
       "name": "Tomáš Koubek",
       "qid": "Q3496583",
       "birth": 1992,
@@ -11813,7 +11751,7 @@
       }
     },
     {
-      "rank": 191,
+      "rank": 190,
       "name": "Lukáš Krpálek",
       "qid": "Q2261105",
       "birth": 1990,
@@ -11875,7 +11813,7 @@
       }
     },
     {
-      "rank": 192,
+      "rank": 191,
       "name": "Petr Korda",
       "qid": "Q312717",
       "birth": 1968,
@@ -11937,7 +11875,7 @@
       }
     },
     {
-      "rank": 193,
+      "rank": 192,
       "name": "Daniel Kolář",
       "qid": "Q334334",
       "birth": 1985,
@@ -11999,7 +11937,7 @@
       }
     },
     {
-      "rank": 194,
+      "rank": 193,
       "name": "Václav Svěrkoš",
       "qid": "Q294735",
       "birth": 1983,
@@ -12061,7 +11999,7 @@
       }
     },
     {
-      "rank": 195,
+      "rank": 194,
       "name": "Jiří Welsch",
       "qid": "Q953837",
       "birth": 1980,
@@ -12123,7 +12061,7 @@
       }
     },
     {
-      "rank": 196,
+      "rank": 195,
       "name": "Šárka Kašpárková",
       "qid": "Q255690",
       "birth": 1971,
@@ -12185,7 +12123,7 @@
       }
     },
     {
-      "rank": 197,
+      "rank": 196,
       "name": "Michal Šanda",
       "qid": "Q313134",
       "birth": 1965,
@@ -12247,7 +12185,7 @@
       }
     },
     {
-      "rank": 198,
+      "rank": 197,
       "name": "Robert Lang",
       "qid": "Q914398",
       "birth": 1970,
@@ -12309,7 +12247,7 @@
       }
     },
     {
-      "rank": 199,
+      "rank": 198,
       "name": "Eva Adamczyková",
       "qid": "Q4132549",
       "birth": 1993,
@@ -12371,7 +12309,7 @@
       }
     },
     {
-      "rank": 200,
+      "rank": 199,
       "name": "Ondřej Palát",
       "qid": "Q6381284",
       "birth": 1991,
