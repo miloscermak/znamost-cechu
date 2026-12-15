@@ -317,7 +317,7 @@ const decorateQuery=ids=>`
 SELECT ?person ?personLabel ?personDescription (GROUP_CONCAT(DISTINCT ?o;separator="; ") AS ?occs) WHERE {
   VALUES ?person { ${ids.map(id=>"wd:"+id).join(" ")} }
   OPTIONAL { ?person wdt:P106 ?occE . ?occE rdfs:label ?o . FILTER(LANG(?o)="cs") }
-  SERVICE wikibase:label { bd:serviceParam wikibase:language "cs,en". }
+  SERVICE wikibase:label { bd:serviceParam wikibase:language "cs,mul,en". }
 } GROUP BY ?person ?personLabel ?personDescription`;
 
 // dotaz na jeden obor: žijící Češi s danou profesí (vč. podtypů přes P279*), řazení podle jazyků
@@ -336,10 +336,10 @@ SELECT DISTINCT ?person ?linkcount ?idcount ?stcount ?birth ?article WHERE {
 } ORDER BY DESC(?linkcount) LIMIT ${limit}`;
 
 /* ---------- pageviews ---------- */
-function pvRange(){            // 24měsíční okno
+function pvRange(){            // 24 celých měsíců; běžící měsíc API vrací neúplný → vynechat
   const now=new Date();
-  const end=new Date(Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),1));
-  const start=new Date(Date.UTC(end.getUTCFullYear()-2,end.getUTCMonth(),1));
+  const end=new Date(Date.UTC(now.getUTCFullYear(),now.getUTCMonth()-1,1));
+  const start=new Date(Date.UTC(end.getUTCFullYear(),end.getUTCMonth()-23,1));
   const fmt=d=>d.getUTCFullYear()+String(d.getUTCMonth()+1).padStart(2,"0")+"01";
   return [fmt(start),fmt(end)];
 }
@@ -347,14 +347,15 @@ async function fetchPV(title,from,to){
   const url=PV+encodeURIComponent(title)+"/monthly/"+from+"/"+to;
   try{
     const r=await fetch(url);
-    if(!r.ok) return {median:0,peak:0};
+    if(r.status===404) return {median:0,peak:0,ok:true};   // článek bez dat o čtenosti
+    if(!r.ok) return {median:0,peak:0,ok:false};           // 429/5xx = výpadek, ne nula
     const j=await r.json();
     const vals=(j.items||[]).map(it=>it.views||0);
-    if(!vals.length) return {median:0,peak:0};
+    if(!vals.length) return {median:0,peak:0,ok:true};
     const s=[...vals].sort((a,b)=>a-b), m=Math.floor(s.length/2);
     const median=s.length%2? s[m] : Math.round((s[m-1]+s[m])/2);
-    return {median, peak:Math.max(...vals)};
-  }catch(e){ return {median:0,peak:0}; }
+    return {median, peak:Math.max(...vals), ok:true};
+  }catch(e){ return {median:0,peak:0,ok:false}; }
 }
 async function pool(items,worker,onTick){
   let i=0,done=0; const N=items.length;
@@ -398,7 +399,8 @@ async function run(){
         const bind=await sparql(decorateQuery(ch.map(p=>p.qid)));
         bind.forEach(b=>{
           const p=m[b.person.value.split("/").pop()]; if(!p) return;
-          if(b.personLabel?.value) p.name=b.personLabel.value;
+          // label service vrací QID, když entita nemá popisek — pak nech jméno z článku
+          if(b.personLabel?.value && !/^Q\d+$/.test(b.personLabel.value)) p.name=b.personLabel.value;
           p.desc=b.personDescription?.value||"";
           p.occ=b.occs?.value||"";
         });
@@ -409,7 +411,8 @@ async function run(){
     const [from2,to2]=pvRange();
     pmsg("Stahuju čtenost české Wikipedie… 0 / "+people.length,38);
     const t0=Date.now();
-    const w=async p=>{ const x=await fetchPV(p.title,from2,to2);
+    let pvFailed=0;
+    const w=async p=>{ const x=await fetchPV(p.title,from2,to2); if(!x.ok) pvFailed++;
       p.pvMedian=x.median; p.pvPeak=x.peak; p.spike=(x.peak+1)/(x.median+1); };
     w._c=12;
     await pool(people,w,(done,n)=>{
@@ -419,8 +422,9 @@ async function run(){
 
     DATA=people;
     recompute();
-    pmsg("Hotovo.",100);
-    setTimeout(hideProg,600);
+    // výpadek čtenosti = falešné nuly v živé ose → varování nechat viditelné
+    if(pvFailed) pmsg(`Hotovo, ale čtenost se nepodařilo stáhnout u ${pvFailed} osob (Wikimedia omezuje dotazy). Výsledek je zkreslený, spusť znovu později.`,100);
+    else { pmsg("Hotovo.",100); setTimeout(hideProg,600); }
     buildChips(); buildHead(); render();
     $("#results").style.display="block"; $("#foot").style.display="block";
     $("#csv").disabled=false;
