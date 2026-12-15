@@ -42,6 +42,8 @@ Známá zkreslení dat: sportovci mají díky mezinárodní kariéře hodně ciz
 | všechny | Lionel Messi a další se zobrazovali jako „Q615": label service bez jazyka `mul` | `"cs,mul,en"` |
 | všechny | 25 měsíců čtenosti místo 24, z toho poslední neúplný (běžící měsíc, uměle nízký) | 24 celých měsíců, končí minulým |
 | všechny | výpadek čtenosti (429, Wikimedia od 2025 přísně omezuje dotazy) se tiše započítal jako nula. Ve wikifightu se nula navíc uložila do cache | výpadek ≠ nula. Wikifight ho ukáže, generátor zkusí znovu a pak skončí chybou, místo aby zapsal nuly |
+| wikifight | pruhy os se nikdy nevybarvily: výplň byla řádkový `<span>` se šířkou 0 px | `display:block` |
+| wikifight | výchozí volba brala jen počet jazyků: „Gott" vybral Gottfrieda Leibnize | nejdřív shoda jména/příjmení, pak jazyky |
 | wikifight | druhý klik na nenalezené jméno zůstal viset na „Hledám osobnosti…" | opraveno |
 | wikifight | při rychlém přepínání rozbalovátka mohl starší výsledek přepsat novější | výsledky mají pořadové číslo |
 | generátor, top500llm | duplicitní osoby (víc dat narození) | deduplikace podle QID, i při načtení staré cache |
