@@ -185,17 +185,23 @@ const PANEL=[
 const TIER_W={strop:1, "střed":2, sklep:3.5};
 const CAP_NO_FRONTIER=2;     // strop koeficientu (0–10), když nezná žádný frontier
 
-/* ===== mapa profesí na obory (dvojjazyčně) pro auto-verifikaci ===== */
+/* ===== mapa profesí na obory (dvojjazyčně) pro auto-verifikaci =====
+   ZRCADLÍ FIELDS v top500llm.html a build-data.mjs — při úpravě změň všechna tři místa. */
 const FIELDS={
-  politika:["politik","politič","ministr","preziden","senátor","poslan","diplomat","guvernér","politician","minister","president","senator","diplomat","governor","statesman","mp "],
-  sport:["sport","fotbal","hokej","tenis","atlet","lyžař","závodník","trenér","brankář","football","soccer","hockey","tennis","athlete","ski","player","coach","olympic","cyclist","skier","boxer","racer"],
-  hudba:["hudb","zpěv","skladatel","kytar","klavír","dirigent","raper","music","singer","composer","guitar","pianist","rapper","conductor","band","songwriter","violinist","cellist"],
-  film:["herec","hereč","režisér","moderátor","komik","bavič","film","televiz","divadel","actor","actress","director","filmmaker","presenter","comedian","screenwriter","producer","television","theatre","theater"],
-  veda:["věd","fyzik","chemik","biolog","matematik","historik","filozof","ekonom","lékař","profesor","sociolog","psycholog","právník","scien","physic","chemist","biolog","mathematic","historian","philosoph","econom","professor","researcher","academic","physician","doctor","lawyer","jurist"],
+  politika:["politik","politič","ministr","preziden","senátor","poslan","diplomat","guvernér","politician","minister","president","senator","governor","statesman","mp "],
+  sport:["sport","fotbal","hokej","tenis","atlet","lyžař","závodník","trenér","brankář","football","soccer","hockey","tennis","athlete","ski","player","coach","olympic","cyclist","boxer",
+    "šach","chess","judo","judist","judoka","zápas","wrestl","snowboard","brusl","skater","skating","rychlobrusl","kanoist","canoe","kayak","veslař","rower","horolez","mountaineer","climb","lezec","biatlon","biathlon","gymnast","plav","swimmer","běžec","runner","oštěp","javelin","disk","discus","skok","jump","střelec","shooter","kulturist","motocykl","racer","pilot","jezdec","rider"],
+  hudba:["hudb","zpěv","skladatel","kytar","klavír","dirigent","raper","music","singer","composer","guitar","pianist","rapper","conductor","band","songwriter","violinist","cellist","houslist","kontrabas","double-bass","jazz","opern","opera"],
+  film:["herec","hereč","režisér","moderátor","komik","bavič","film","televiz","divadel","actor","actress","director","filmmaker","presenter","comedian","screenwriter","producer","television","theatre","theater",
+    "taneč","tanec","balet","choreograf","dancer","ballet","choreographer"],
+  veda:["věd","fyzik","chemik","biolog","matematik","historik","filozof","ekonom","lékař","profesor","sociolog","psycholog","právník","scien","physic","chemist","mathematic","historian","philosoph","econom","professor","researcher","academic","physician","doctor","lawyer","jurist",
+    "archeolog","archaeolog","egyptolog","antropolog","anthropolog","astronom","geolog","genetik","genetic","neurolog","lingvist","linguist","botanik","zoolog","paleontolog","epigraf","epigraph","teolog","theolog"],
   literatura:["spisovatel","básník","prozaik","dramatik","esejist","překladatel","writer","author","novelist","poet","playwright","essayist","translator","literary","dramatist"],
-  zurnalistika:["novinář","publicist","redaktor","reportér","komentátor","journalist","publicist","reporter","columnist","editor","blogger","youtuber","podcaster"],
-  byznys:["podnikatel","manažer","ředitel","investor","podnikatel","entrepreneur","businessman","businessperson","manager","ceo","investor","founder","executive"],
+  zurnalistika:["novinář","publicist","redaktor","reportér","komentátor","journalist","reporter","columnist","editor","blogger","youtuber","podcaster"],
+  byznys:["podnikatel","manažer","ředitel","investor","entrepreneur","businessman","businessperson","manager","ceo","founder","executive"],
   umeni:["malíř","sochař","výtvarník","fotograf","architekt","designér","painter","sculptor","architect","photographer","designer","artist","illustrator"],
+  moda:["model","modelka","modeling","fashion model","supermodel","topmodel","miss","beauty pageant","kráska"],
+  nabozenstvi:["biskup","arcibiskup","kněz","farář","kardinál","bishop","archbishop","priest","cardinal","clergy","rabín","rabbi","duchovní","kazatel","preacher"],
 };
 function fieldsOf(text){
   const t=(text||"").toLowerCase(); const out=new Set();
@@ -222,7 +228,7 @@ async function resolve(name){
   const meta={}; hits.forEach(h=>meta[h.id]={label:h.label, desc:h.description||""});
   const ids=hits.map(h=>h.id).slice(0,15);
   const rows=await sparql(`
-SELECT ?person ?birth ?linkcount
+SELECT ?person ?linkcount (MIN(YEAR(?bd)) AS ?birth)
   (GROUP_CONCAT(DISTINCT ?occEn;separator=" | ") AS ?occsEn)
   (GROUP_CONCAT(DISTINCT ?occCs;separator=" | ") AS ?occsCs)
   (GROUP_CONCAT(DISTINCT ?ctryEn;separator=" | ") AS ?ctry)
@@ -230,12 +236,12 @@ SELECT ?person ?birth ?linkcount
 WHERE {
   VALUES ?person { ${ids.map(q=>"wd:"+q).join(" ")} }
   ?person wdt:P31 wd:Q5 ; wikibase:sitelinks ?linkcount .
-  OPTIONAL { ?person wdt:P569 ?bd. BIND(YEAR(?bd) AS ?birth) }
+  OPTIONAL { ?person wdt:P569 ?bd. }   # víc dat narození → MIN; dřív GROUP BY ?birth zdvojil osobu
   OPTIONAL { ?person wdt:P106 ?o. ?o rdfs:label ?occEn. FILTER(LANG(?occEn)="en") }
   OPTIONAL { ?person wdt:P106 ?o2. ?o2 rdfs:label ?occCs. FILTER(LANG(?occCs)="cs") }
   OPTIONAL { ?person wdt:P27 ?c. ?c rdfs:label ?ctryEn. FILTER(LANG(?ctryEn)="en")
              OPTIONAL { ?c wdt:P1549 ?demEn. FILTER(LANG(?demEn)="en") } }
-} GROUP BY ?person ?birth ?linkcount
+} GROUP BY ?person ?linkcount
 ORDER BY DESC(?linkcount)`);
   return rows.map(b=>{
     const qid=b.person.value.split("/").pop();
@@ -266,10 +272,13 @@ KNOWN FOR: <one notable work, role, or achievement>`;
 async function askModel(model,prompt,key){
   const r=await fetch(OPENROUTER,{ method:"POST",
     headers:{ "Authorization":"Bearer "+key, "Content-Type":"application/json" },
-    body:JSON.stringify({ model, temperature:0, max_tokens:300, messages:[{role:"user",content:prompt}] }) });
+    body:JSON.stringify({ model, temperature:0, max_tokens:2000, messages:[{role:"user",content:prompt}] }) });
   if(!r.ok){ const t=await r.text().catch(()=>""); throw new Error("HTTP "+r.status+(t?" "+t.slice(0,80):"")); }
-  const j=await r.json();
-  return j.choices?.[0]?.message?.content||"";
+  // max_tokens zahrnuje i „přemýšlení" reasoning modelů; prázdná/useknutá odpověď = výpadek, ne „nezná"
+  const ch=(await r.json()).choices?.[0]; const text=ch?.message?.content||"";
+  if(!text.trim()) throw new Error("prázdná odpověď");
+  if(ch?.finish_reason==="length") throw new Error("useknutá odpověď (max_tokens)");
+  return text;
 }
 
 /* ---------- verifikace odpovědi -> 0/1/2 ---------- */
