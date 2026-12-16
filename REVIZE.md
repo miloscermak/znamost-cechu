@@ -4,7 +4,7 @@
 
 Revize našla dvě vady, které viditelně kazily veřejný web. Zbytek byly chyby v nástrojích a nesoulad v dokumentaci.
 
-- **LLM koeficient na webu je zkreslený dolů.** Limit `max_tokens: 300` zahrnuje i „přemýšlení" reasoning modelů. Gemini 3.1 Pro proto mělo useknutých 195 z 199 odpovědí, ze 108 zmizel řádek s národností. GPT‑5.5 a DeepSeek vrátily 19× prázdnou odpověď, kterou nástroj počítal jako „nezná". Zasaženo je 114 z 200 lidí. Kód je opravený, ale data se musí přepočítat. Přeměřit stačí 130 odpovědí, ostatní zůstanou v cache.
+- **LLM koeficient na webu je zkreslený dolů.** Limit `max_tokens: 300` zahrnuje i „přemýšlení" reasoning modelů. Gemini 3.1 Pro proto mělo useknutých 195 z 199 odpovědí, ze 108 zmizel řádek s národností. GPT‑5.5 a DeepSeek vrátily 19× prázdnou odpověď, kterou nástroj počítal jako „nezná". Zasaženo je 114 z 200 lidí. Kód je opravený a data jsou 16. 12. 2026 přepočítaná (viz bod 1).
 - **František Straka byl v žebříčku dvakrát.** Má na Wikidatech dvě data narození. Druhá kopie neměla profesi, všechny modely dostaly 0 a Straka vedl kartu „Zná Wikipedie, ne AI". V `data.json` je odstraněný, generátor už duplicity nepustí.
 
 Zbytek oprav je v sekci „Opraveno". Rozhodnutí, která jsou na tobě, jsou seřazená podle dopadu v sekci „K rozhodnutí".
@@ -54,6 +54,7 @@ Známá zkreslení dat: sportovci mají díky mezinárodní kariéře hodně ciz
 | seed | chyběla pojistka proti jménu „Q…" | doplněna |
 | web | na telefonu se ze tabulky ukázalo jen pořadí, jméno a skóre z dat. Sloupce „Z modelů" a „Rozdíl", tedy pointa celého webu, byly useknuté | na mobilu jen čísla, bez pruhů a koleček |
 | web | lepkavá hlavička tabulky nefungovala (`overflow:hidden`) | `overflow:clip` |
+| generátor, top500llm, llmfight | slovník oborů neznal kosmonauta, koulaře, mezzosopranistku ani preláta. Vladimír Remek (11. místo) dostal 6/10, přestože všech sedm odpovědí bylo správně. Fibingerová 4/10, Kožená 9/10, Graubner 6/10 | doplněno, nově obor `kosmonautika`. Přepočet z cache, bez nových dotazů: Remek 10, Fibingerová 8, Kožená 10, Graubner 8 |
 | generátor | osobní e-mail v User-Agentu ve veřejném repu | URL repa, vlastní kontakt přes `UA_CONTACT` |
 | dokumentace | `ve-vahach-seed.html` neexistuje (soubor je `wiki500seed.html`). „Počet jazyků Wikipedie" byl ve skutečnosti počet sitelinků. `max_tokens` a další | opraveno v CLAUDE.md, README a protokolu |
 
@@ -63,8 +64,11 @@ Známá zkreslení dat: sportovci mají díky mezinárodní kariéře hodně ciz
 
 Seřazeno podle dopadu. U každé položky je doporučení.
 
-### 1. Přepočítat data webu (vysoký dopad, levné)
-Kód je opravený, ale `public/data.json` pořád nese useknuté odpovědi. Doporučuji `node build-data.mjs` se stávající `.llm-cache.json` a se smazanou `.pool-cache.json`, aby se do čtenosti dostala opravená logika. Nový pool může přinést nová jména, ta se změří celá. Odhad: 130 přeměřených odpovědí plus nováčci.
+### 1. Přepočítat data webu — hotovo 16. 12. 2026
+Přepočteno s novým poolem a starou LLM cache (zkopírovanou z `~/ai/llmfight`). Modely dostaly 187 placených dotazů: 124 přeměřených vadných odpovědí a 63 pro 9 nováčků v top 200 (8 lidí vypadlo, mezi nimi Robert Lang). Čtenost u 72 lidí napoprvé selhala na limitu Wikimedie, druhý pomalejší pokus prošel u všech.
+- Gemini dalo „poznal napůl" 1× místo 101×, GPT‑5.5 nulu 2× místo 10×, DeepSeek 3× místo 12×.
+- Koeficient 10 má 143 lidí místo 132. Nikomu koeficient neklesl, 35 lidem stoupl (největší skok: Jiří Novotný 2 → 9).
+- Rozsah skóre z dat v top 200 je 474–926.
 
 ### 2. Stropy wikifightu jsou nízko (vysoký dopad na zábavu)
 `REF.ids = 60`, ale Gott má 142 identifikátorů, Čapek 233, Musk 297, Trump 484. Kdo má přes 60, má hlavní složku trvalé osy (37,5 % celého skóre) na maximu. U sitelinků (strop 250) a čtenosti (strop 300 000 zobrazení) se navíc stropu dotkne každá světová celebrita. Trump × Musk tak vyjde 1000 : 988 a rozhoduje skoro jen náhoda. **Návrh:** `sitelinks 350, ids 500, statements 1000, pv 3 000 000`. Čísla klesnou, zato se rozliší i vrchol.
@@ -79,7 +83,7 @@ Všechny nástroje berou `all-agents`, tedy i vyhledávací roboty a automaty. U
 `wikiNorm = composite/100` je percentil v poolu 500. Top 200 má proto skóre 484–942, kdežto LLM koeficient je ze 132 z 200 případů 10. Karta „Zná AI víc" tak ve skutečnosti ukazuje lidi z konce žebříčku, které modely znají. To není objev, ale artefakt škály. **Návrh:** rozdíl počítat z pořadí (percentil v rámci zveřejněných 200 pro obě metriky), nebo kartu „Zná AI víc" do přepočtu skrýt.
 
 ### 6. Blocklist jmen (už v otevřených úkolech, ale hoří)
-Nikita Denise je na webu čtvrtá na kartě „Zná Wikipedie, ne AI", web ji tedy aktivně vystavuje. Doporučuji seznam QID k vynechání v `build-data.mjs` a v exportu `top500llm`.
+Po přepočtu je na kartě „Zná Wikipedie, ne AI" Nikita Denise druhá a Daniella Rush pátá, web je tedy aktivně vystavuje. Doporučuji seznam QID k vynechání v `build-data.mjs` a v exportu `top500llm`.
 
 ### 7. Prázdná profese = 0
 Když člověk nemá na Wikidatech profesi (P106), auto-verifikace nemá s čím porovnat a všechny modely dostanou 0. Teď se to v top 200 neděje, ale u nových lidí může. **Návrh:** takového člověka označit „neověřitelné" a nezapočítat.
@@ -99,3 +103,6 @@ Načítání fontů z Google posílá IP návštěvníků do USA. Soud v Mnichov
 - `top500llm` nechá změřenou osobu v paměti i s nedostupnými modely a do obnovení stránky ji znovu nezměří.
 - `llmfight` má pořád jen prefixové hledání. Fulltext jako ve wikifightu by potřeboval jména ze SPARQL (prompt nesmí dostat QID).
 - `wikifight.html` teď existuje dvakrát: tady a v samostatném projektu `../wikifight`. Rozhodnout, která verze je kanonická.
+
+### 12. Slovenská národnost dostane jen půl bodu
+Po přepočtu vedou kartu „Zná Wikipedie, ne AI" Július Bielik (1.) a Jozef Chovanec (3.). Modely je znají jako fotbalisty, jen napíšou „Slovak": oba se narodili na Slovensku a mají české občanství. Auto-verifikace bere národnost jen jako `czech|česk|bohemia` (`Czechoslovak` projde), takže „Slovak" dá 1 místo 2. Karta pak ukazuje artefakt, ne mezeru ve znalosti. **Návrh:** uznat „Slovak", když má člověk na Wikidatech místo narození na Slovensku nebo občanství Československa (Q33946). Stačí přidat P19/P27 do dekoračního dotazu a přegenerovat z cache, bez nových dotazů na modely.

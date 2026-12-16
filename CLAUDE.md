@@ -55,11 +55,10 @@ Přesné vzorce, konstanty a rozhodnutí jsou v `PREDAVACI-PROTOKOL.md`.
 
 Úplný seznam s čísly a doporučeními je v **`REVIZE.md`** (revize 12/2026). Nejdůležitější:
 
-- **Přepočítat `public/data.json`** — publikovaný LLM koeficient je zkreslený useknutými
-  odpověďmi (`max_tokens: 300`). Kód je opravený, stačí `node build-data.mjs` se smazanou
-  `.pool-cache.json` (LLM cache nechat — přeměří se jen vadné odpovědi).
 - **Blocklist jmen pro web** — některá datově silná jména nemusí být vhodná pro publikaci
-  (např. Nikita Denise, je na kartě „Zná Wikipedie, ne AI"); přidat seznam QID k vynechání při exportu.
+  (např. Nikita Denise a Daniella Rush, jsou na kartě „Zná Wikipedie, ne AI"); přidat seznam QID k vynechání při exportu.
+- **Slovenská národnost** (REVIZE.md, bod 12) — Bielik a Chovanec vedou kartu jen proto, že je modely
+  označí za Slováky; návrh uznat „Slovak" podle místa narození / československého občanství.
 - **Metodická rozhodnutí** (REVIZE.md, body 2–5, 8–9): stropy wikifightu, sitelinky vs. jen Wikipedie,
   čtenost bez botů (`user`), výpočet „Rozdílu" z pořadí, větší pool, remízy v percentilech.
 - **Samostatné projekty pro propagaci workshopů/přednášek** — `wikifight` (zábava, zdarma) a
