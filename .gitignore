@@ -5,3 +5,6 @@
 .llm-cache.json
 .pool-cache.json
 .build.log
+
+# samostatný projekt wikifight má vlastní git (github.com/miloscermak/wikifight)
+wikifight/
