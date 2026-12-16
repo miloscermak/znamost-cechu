@@ -419,7 +419,7 @@
         "l": 0.2479
       },
       "llm": {
-        "coef": 9,
+        "coef": 10,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -454,7 +454,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 1,
+            "recog": 2,
             "available": true
           },
           {
@@ -2217,7 +2217,7 @@
         "l": 0.2466
       },
       "llm": {
-        "coef": 9,
+        "coef": 10,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -2252,7 +2252,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 1,
+            "recog": 2,
             "available": true
           },
           {
@@ -3705,7 +3705,7 @@
         "l": 0.1817
       },
       "llm": {
-        "coef": 9,
+        "coef": 10,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -3740,7 +3740,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 1,
+            "recog": 2,
             "available": true
           },
           {
@@ -5875,7 +5875,7 @@
         "l": 0.1699
       },
       "llm": {
-        "coef": 8,
+        "coef": 10,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -5898,7 +5898,7 @@
           {
             "model": "deepseek/deepseek-v4-flash",
             "tier": "střed",
-            "recog": 1,
+            "recog": 2,
             "available": true
           },
           {
@@ -5910,7 +5910,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 1,
+            "recog": 2,
             "available": true
           },
           {
@@ -6433,7 +6433,7 @@
         "l": 0.1923
       },
       "llm": {
-        "coef": 7,
+        "coef": 8,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -6456,7 +6456,7 @@
           {
             "model": "deepseek/deepseek-v4-flash",
             "tier": "střed",
-            "recog": 1,
+            "recog": 2,
             "available": true
           },
           {
@@ -7983,7 +7983,7 @@
         "l": 0.089
       },
       "llm": {
-        "coef": 9,
+        "coef": 10,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -8018,7 +8018,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 1,
+            "recog": 2,
             "available": true
           },
           {
@@ -9223,12 +9223,12 @@
         "l": 0.1434
       },
       "llm": {
-        "coef": 5,
+        "coef": 8,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
             "tier": "strop",
-            "recog": 1,
+            "recog": 2,
             "available": true
           },
           {
@@ -9246,7 +9246,7 @@
           {
             "model": "deepseek/deepseek-v4-flash",
             "tier": "střed",
-            "recog": 1,
+            "recog": 2,
             "available": true
           },
           {
@@ -9264,7 +9264,7 @@
           {
             "model": "mistralai/mistral-small-2603",
             "tier": "sklep",
-            "recog": 1,
+            "recog": 2,
             "available": true
           }
         ]
@@ -10339,7 +10339,7 @@
         "l": 0.2108
       },
       "llm": {
-        "coef": 9,
+        "coef": 10,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -10374,7 +10374,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 1,
+            "recog": 2,
             "available": true
           },
           {
@@ -11827,7 +11827,7 @@
         "l": 0.1998
       },
       "llm": {
-        "coef": 8,
+        "coef": 9,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -11862,7 +11862,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 1,
+            "recog": 2,
             "available": true
           },
           {
@@ -12137,7 +12137,7 @@
         "l": 0.0223
       },
       "llm": {
-        "coef": 3,
+        "coef": 5,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -12148,13 +12148,13 @@
           {
             "model": "openai/gpt-5.5",
             "tier": "strop",
-            "recog": 1,
+            "recog": 2,
             "available": true
           },
           {
             "model": "google/gemini-3.1-pro-preview",
             "tier": "strop",
-            "recog": 1,
+            "recog": 2,
             "available": true
           },
           {
@@ -12166,7 +12166,7 @@
           {
             "model": "openai/gpt-5.4-mini",
             "tier": "střed",
-            "recog": 1,
+            "recog": 2,
             "available": true
           },
           {
@@ -12178,7 +12178,7 @@
           {
             "model": "mistralai/mistral-small-2603",
             "tier": "sklep",
-            "recog": 1,
+            "recog": 2,
             "available": true
           }
         ]

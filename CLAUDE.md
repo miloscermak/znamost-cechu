@@ -42,6 +42,8 @@ Přesné vzorce, konstanty a rozhodnutí jsou v `PREDAVACI-PROTOKOL.md`.
 - **OpenRouter:** jen hlavičky `Authorization` + `Content-Type` (minimalizace preflightu), `temperature:0`, `max_tokens:2000` (počítá se do něj i „přemýšlení" reasoning modelů; při 300 Gemini usekávalo skoro každou odpověď). Prázdná nebo useknutá odpověď (`finish_reason: length`) = model **nedostupný**, ne „nezná". Slugy modelů se mění — jsou v editovatelném bloku `PANEL`; neplatný slug se projeví jako tečkované kolečko / přeškrtnutý model.
 - **`FIELDS` (mapa profesí) je ve třech kopiích** — `build-data.mjs`, `top500llm.html`, `llmfight.html`. Měnit vždy všechny tři.
 - **Seed nesmí pocházet z LLM** (kruhové zkreslení) — kandidáti vždy z Wikidat/pageviews.
+- **Žádný blocklist jmen** (rozhodnuto 12/2026) — žebříček je čistě datový, nikoho ručně nevyřazujeme.
+- **Slovenská národnost se při auto-verifikaci uznává** jako česká (do 1993 jeden stát) — ve všech třech nástrojích s LLM.
 
 ## Nasazení
 
@@ -55,10 +57,6 @@ Přesné vzorce, konstanty a rozhodnutí jsou v `PREDAVACI-PROTOKOL.md`.
 
 Úplný seznam s čísly a doporučeními je v **`REVIZE.md`** (revize 12/2026). Nejdůležitější:
 
-- **Blocklist jmen pro web** — některá datově silná jména nemusí být vhodná pro publikaci
-  (např. Nikita Denise a Daniella Rush, jsou na kartě „Zná Wikipedie, ne AI"); přidat seznam QID k vynechání při exportu.
-- **Slovenská národnost** (REVIZE.md, bod 12) — Bielik a Chovanec vedou kartu jen proto, že je modely
-  označí za Slováky; návrh uznat „Slovak" podle místa narození / československého občanství.
 - **Metodická rozhodnutí** (REVIZE.md, body 2–5, 8–9): stropy wikifightu, sitelinky vs. jen Wikipedie,
   čtenost bez botů (`user`), výpočet „Rozdílu" z pořadí, větší pool, remízy v percentilech.
 - **Samostatné projekty pro propagaci workshopů/přednášek** — `wikifight` (zábava, zdarma) a

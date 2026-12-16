@@ -99,7 +99,7 @@ Bez drahého soudce; porovnává se s ground truth z Wikidat:
 - **0** = `UNKNOWN`, nebo profese nesedí (= konfabulace).
 
 - **profMatch:** dvojjazyčná mapa oborů (`FIELDS`: politika, sport, hudba, film, věda, literatura, žurnalistika, byznys, umění). Odpověď i Wikidata profese se převedou na množinu oborů; shoda = neprázdný průnik. (Tolerantní vůči „writer ↔ spisovatel ↔ novelist".)
-- **natMatch:** v `top500llm` (celý pool jsou čeští občané) stačí `/czech|česk|bohemia/i`. V `llmfight` (libovolná národnost) se porovnává s názvem země + demonymem (`P1549`) z Wikidat.
+- **natMatch:** v `top500llm` a `build-data` (celý pool jsou čeští občané) stačí `/czech|česk|bohemia|slovak|slovensk/i` — slovenská národnost se uznává taky (do 1993 jeden stát, řada lidí se narodila na Slovensku). V `llmfight` (libovolná národnost) se porovnává s názvem země + demonymem (`P1549`) z Wikidat a česká ↔ slovenská záměna se uznává.
 
 ### Vzorec skóre
 

@@ -82,8 +82,8 @@ Všechny nástroje berou `all-agents`, tedy i vyhledávací roboty a automaty. U
 ### 5. „Rozdíl" na webu míchá dvě nesrovnatelné škály
 `wikiNorm = composite/100` je percentil v poolu 500. Top 200 má proto skóre 484–942, kdežto LLM koeficient je ze 132 z 200 případů 10. Karta „Zná AI víc" tak ve skutečnosti ukazuje lidi z konce žebříčku, které modely znají. To není objev, ale artefakt škály. **Návrh:** rozdíl počítat z pořadí (percentil v rámci zveřejněných 200 pro obě metriky), nebo kartu „Zná AI víc" do přepočtu skrýt.
 
-### 6. Blocklist jmen (už v otevřených úkolech, ale hoří)
-Po přepočtu je na kartě „Zná Wikipedie, ne AI" Nikita Denise druhá a Daniella Rush pátá, web je tedy aktivně vystavuje. Doporučuji seznam QID k vynechání v `build-data.mjs` a v exportu `top500llm`.
+### 6. Blocklist jmen — rozhodnuto 16. 12. 2026: nepřidávat
+Žebříček zůstává čistě datový, nikoho ručně nevyřazujeme. Na kartě „Zná Wikipedie, ne AI" jsou proto Nikita Denise (1.), Daniella Rush (3.) a Dolly Buster (4.).
 
 ### 7. Prázdná profese = 0
 Když člověk nemá na Wikidatech profesi (P106), auto-verifikace nemá s čím porovnat a všechny modely dostanou 0. Teď se to v top 200 neděje, ale u nových lidí může. **Návrh:** takového člověka označit „neověřitelné" a nezapočítat.
@@ -104,5 +104,7 @@ Načítání fontů z Google posílá IP návštěvníků do USA. Soud v Mnichov
 - `llmfight` má pořád jen prefixové hledání. Fulltext jako ve wikifightu by potřeboval jména ze SPARQL (prompt nesmí dostat QID).
 - `wikifight.html` teď existuje dvakrát: tady a v samostatném projektu `../wikifight`. Rozhodnout, která verze je kanonická.
 
-### 12. Slovenská národnost dostane jen půl bodu
+### 12. Slovenská národnost — hotovo 16. 12. 2026
 Po přepočtu vedou kartu „Zná Wikipedie, ne AI" Július Bielik (1.) a Jozef Chovanec (3.). Modely je znají jako fotbalisty, jen napíšou „Slovak": oba se narodili na Slovensku a mají české občanství. Auto-verifikace bere národnost jen jako `czech|česk|bohemia` (`Czechoslovak` projde), takže „Slovak" dá 1 místo 2. Karta pak ukazuje artefakt, ne mezeru ve znalosti. **Návrh:** uznat „Slovak", když má člověk na Wikidatech místo narození na Slovensku nebo občanství Československa (Q33946). Stačí přidat P19/P27 do dekoračního dotazu a přegenerovat z cache, bez nových dotazů na modely.
+
+**Rozhodnutí:** „Slovak" se uznává vždy, bez podmínky na místo narození (jednodušší, do roku 1993 jeden stát). V `build-data` a `top500llm` je regex `czech|česk|bohemia|slovak|slovensk`, v `llmfight` se česká a slovenská národnost zastupují navzájem. Přegenerováno z cache, 0 nových dotazů. Koeficient stoupl 10 lidem: Chovanec 5 → 8, Bielik 3 → 5 (dva modely si ho pletou se střihačem a hercem, jeden ho nezná), Kováč 8 → 10, dalších 7 lidí o bod. Body navíc tak dostalo i 8 lidí, které jeden nebo dva modely označily za Slováky většinou zjevně omylem (Ujfaluši, Kováč, Gudas, Ajvaz, Vrba a další). To je cena za jednoduchost.
