@@ -61,9 +61,10 @@ Přesné vzorce, konstanty a rozhodnutí jsou v `PREDAVACI-PROTOKOL.md`.
 - **Metodická rozhodnutí** (REVIZE.md, body 2–5, 8–9): stropy wikifightu, sitelinky vs. jen Wikipedie,
   čtenost bez botů (`user`), výpočet „Rozdílu" z pořadí, větší pool, remízy v percentilech.
 - **Samostatné projekty pro propagaci workshopů/přednášek** — `wikifight` (zábava, zdarma) a
-  `llmfight` (placené → jen s rozpočtovým stropem do vyčerpání). Wikifight už má vlastní
-  složku `../wikifight` (vlastní git + CLAUDE.md, příprava na testovací nasazení);
-  `wikifight.html` tady zůstává jako vývojová verze.
+  `llmfight` (placené → jen s rozpočtovým stropem do vyčerpání). **Wikifight je hotový** ve vnořené
+  složce `wikifight/` (vlastní git → github.com/miloscermak/wikifight, Netlify `wikifightcz`,
+  https://wikifightcz.netlify.app; jen žijící Češi, wikiscore 1–100 + souboj). Tohle repo ji
+  ignoruje. `wikifight.html` tady zůstává jako stará mezinárodní vývojová verze, `~/ai/wikifight` je zastaralá.
 - Mřížka model × osobnost (plná vizualizace) — odloženo.
 - Volitelně soudce-model místo auto-verifikace (přesnější u „klíčového díla").
 - Ruční doplnění online-native lidí (influenceři bez článku na Wikipedii).
