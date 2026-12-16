@@ -52,8 +52,8 @@ const CACHE_POOL = ".pool-cache.json";
 const FIELDS = {
   politika:["politik","politič","ministr","preziden","senátor","poslan","diplomat","guvernér","politician","minister","president","senator","governor","statesman","mp "],
   sport:["sport","fotbal","hokej","tenis","atlet","lyžař","závodník","trenér","brankář","football","soccer","hockey","tennis","athlete","ski","player","coach","olympic","cyclist","boxer",
-    "šach","chess","judo","judist","judoka","zápas","wrestl","snowboard","brusl","skater","skating","rychlobrusl","kanoist","canoe","kayak","veslař","rower","horolez","mountaineer","climb","lezec","biatlon","biathlon","gymnast","plav","swimmer","běžec","runner","oštěp","javelin","disk","discus","skok","jump","střelec","shooter","kulturist","motocykl","racer","pilot","jezdec","rider"],
-  hudba:["hudb","zpěv","skladatel","kytar","klavír","dirigent","raper","music","singer","composer","guitar","pianist","rapper","conductor","band","songwriter","violinist","cellist","houslist","kontrabas","double-bass","jazz","opern","opera"],
+    "šach","chess","judo","judist","judoka","zápas","wrestl","snowboard","brusl","skater","skating","rychlobrusl","kanoist","canoe","kayak","veslař","rower","horolez","mountaineer","climb","lezec","biatlon","biathlon","gymnast","plav","swimmer","běžec","runner","oštěp","javelin","disk","discus","skok","jump","střelec","shooter","kulturist","motocykl","racer","pilot","jezdec","rider","shot put","koulař","thrower","vrhač"],
+  hudba:["hudb","zpěv","skladatel","kytar","klavír","dirigent","raper","music","singer","composer","guitar","pianist","rapper","conductor","band","songwriter","violinist","cellist","houslist","kontrabas","double-bass","jazz","opern","opera","soprano","soprán"],
   film:["herec","hereč","režisér","moderátor","komik","bavič","film","televiz","divadel","actor","actress","director","filmmaker","presenter","comedian","screenwriter","producer","television","theatre","theater",
     "taneč","tanec","balet","choreograf","dancer","ballet","choreographer"],
   veda:["věd","fyzik","chemik","biolog","matematik","historik","filozof","ekonom","lékař","profesor","sociolog","psycholog","právník","scien","physic","chemist","mathematic","historian","philosoph","econom","professor","researcher","academic","physician","doctor","lawyer","jurist",
@@ -63,7 +63,8 @@ const FIELDS = {
   byznys:["podnikatel","manažer","ředitel","investor","entrepreneur","businessman","businessperson","manager","ceo","founder","executive"],
   umeni:["malíř","sochař","výtvarník","fotograf","architekt","designér","painter","sculptor","architect","photographer","designer","artist","illustrator"],
   moda:["model","modelka","modeling","fashion model","supermodel","topmodel","miss","beauty pageant","kráska"],
-  nabozenstvi:["biskup","arcibiskup","kněz","farář","kardinál","bishop","archbishop","priest","cardinal","clergy","rabín","rabbi","duchovní","kazatel","preacher"],
+  nabozenstvi:["biskup","arcibiskup","kněz","farář","kardinál","bishop","archbishop","priest","cardinal","clergy","rabín","rabbi","duchovní","kazatel","preacher","prelate","prelát"],
+  kosmonautika:["kosmonaut","cosmonaut","astronaut"],
 };
 function fieldsOf(t) { t = (t || "").toLowerCase(); const o = new Set();
   for (const f in FIELDS) for (const k of FIELDS[f]) if (t.includes(k)) { o.add(f); break; }
