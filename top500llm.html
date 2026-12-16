@@ -358,7 +358,8 @@ function verify(text,p){ const raw=(text||"").trim();
   if(!prof && /unknown/i.test(raw)) return 0;
   const said=fieldsOf(prof||raw), truth=fieldsOf(p.occ); let pm=false;
   for(const f of said){ if(truth.has(f)){pm=true;break;} }
-  const nm=/czech|česk|bohemia/i.test(nat||raw);
+  // Slovenská národnost se uznává taky: do roku 1993 jeden stát a řada lidí z poolu se narodila na Slovensku
+  const nm=/czech|česk|bohemia|slovak|slovensk/i.test(nat||raw);
   return pm?(nm?2:1):0;
 }
 async function scoreLLM(p,key){

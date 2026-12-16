@@ -300,6 +300,8 @@ function verify(text,row){
   for(const tok of row.natTokens.split(/[|,]/).map(s=>s.trim()).filter(s=>s.length>3)){
     if(natText.includes(tok)){ natMatch=true; break; }
   }
+  // česká ↔ slovenská záměna se uznává (do roku 1993 jeden stát), stejně jako v build-data a top500llm
+  if(!natMatch && /czech|slovak/i.test(row.natTokens) && /czech|česk|slovak|slovensk/.test(natText)) natMatch=true;
   const recog = profMatch ? (natMatch?2:1) : 0;
   return {recog, prof:profText.trim(), nat:nat.trim(), knownfor:kf.trim()};
 }
