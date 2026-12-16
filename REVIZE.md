@@ -40,7 +40,7 @@ Známá zkreslení dat: sportovci mají díky mezinárodní kariéře hodně ciz
 |---|---|---|
 | wikifight | „Messi" ani „Havel" nenašly správného člověka: prefixové hledání je utopilo mezi hvězdokupami, městy a stránkami o příjmení | sloučeno s fulltextem omezeným na lidi (`haswbstatement:P31=Q5`) |
 | všechny | Lionel Messi a další se zobrazovali jako „Q615": label service bez jazyka `mul` | `"cs,mul,en"` |
-| všechny | 25 měsíců čtenosti místo 24, z toho poslední neúplný (běžící měsíc, uměle nízký) | 24 celých měsíců, končí minulým |
+| všechny | 25 měsíců čtenosti místo 24, z toho poslední neúplný (běžící měsíc, uměle nízký) | 24 celých měsíců, končí posledním dnem minulého (oprava konce na `…1130` 16. 12. 2026) |
 | všechny | výpadek čtenosti (429, Wikimedia od 2025 přísně omezuje dotazy) se tiše započítal jako nula. Ve wikifightu se nula navíc uložila do cache | výpadek ≠ nula. Wikifight ho ukáže, generátor zkusí znovu a pak skončí chybou, místo aby zapsal nuly |
 | wikifight | pruhy os se nikdy nevybarvily: výplň byla řádkový `<span>` se šířkou 0 px | `display:block` |
 | wikifight | výchozí volba brala jen počet jazyků: „Gott" vybral Gottfrieda Leibnize | nejdřív shoda jména/příjmení, pak jazyky |

@@ -31,7 +31,7 @@ Používá ho `wiki500seed.html` a `top500llm.html`. Tři osy:
 
 - **Globální** = `wikibase:sitelinks` — počet **všech** odkazů na projekty Wikimedia, tedy jazykové verze Wikipedie **plus** Wikicitáty, Wikizdroje, Commons atd. (Čapek: 110 sitelinků, ale 83 Wikipedií). Viz `REVIZE.md`.
 - **Trvalá** = `wikibase:identifiers` (autoritní ID: VIAF, GND, ISNI, ORCID, knihovní/oborové katalogy, IMDb…) jako primární signál + `wikibase:statements` jako doplněk. Tyto záznamy přiděluje instituce, ne dav → odolné vůči skandálu.
-- **Živá** = **medián** měsíční čtenosti cs.wikipedia za **24 celých měsíců** (ne součet — medián ignoruje jednorázové špičky). Rozsah končí minulým měsícem; běžící měsíc by API vrátilo neúplný.
+- **Živá** = **medián** měsíční čtenosti cs.wikipedia za **24 celých měsíců** (ne součet — medián ignoruje jednorázové špičky). Rozsah končí minulým měsícem; běžící měsíc by API vrátilo neúplný. Konec rozsahu je poslední den měsíce (`…1130`); s `…1101` API vrátí poslední měsíc jen za jeden den (chyba do 16. 12. 2026).
 
 ### Vzorec
 
