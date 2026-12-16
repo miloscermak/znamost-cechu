@@ -104,6 +104,19 @@
     td.rank,td.wiki,td.llm,td.gap{width:auto}
     .mix,.circles{display:none}
     .scoreval,.llmval{width:auto} }
+  /* Patička: box Inspiruj.se a podpis AIdventu 2026 (den 16). Vzor je v projektu babis
+     a v advent26 (snippety/aidvent-podpis.html). */
+  .credits{display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:20px 32px; margin-top:44px}
+  a.inspiruj{display:block; box-sizing:border-box; max-width:560px; margin:0; padding:22px 24px; background:#faf8f4; border:1px solid #e8e1d3; border-radius:16px; color:#1a1815; line-height:1.55; letter-spacing:normal; text-decoration:none}
+  .inspiruj-logo{display:inline-flex; align-items:center; font-size:22px; font-weight:500; letter-spacing:-.025em}
+  .inspiruj-logo svg{flex:none; width:15px; height:15px; margin:0 3px; fill:#c67700}
+  .inspiruj-text{display:block; margin-top:10px; font-size:14px}
+  a.inspiruj:focus-visible{outline:3px solid #c67700; outline-offset:3px}
+  a.aidvent-signature{display:inline-flex; align-items:center; gap:.55rem; max-inline-size:100%; min-block-size:2.65rem; box-sizing:border-box; padding:.3rem .65rem; border:1px solid #d2c8b6; border-radius:.35rem; background:#f3ecdc; color:#1c1a17; font:600 .8125rem/1.2 system-ui,sans-serif; letter-spacing:normal; text-align:left; text-decoration:none; text-transform:none; vertical-align:middle}
+  .aidvent-signature__mark{flex:none; color:#c4301c; font:italic 700 1.45rem/1 Caveat,"Segoe Print","Bradley Hand",cursive; transform:rotate(-8deg)}
+  .aidvent-signature__credit{display:block; margin-top:.12rem; color:#52473d; font-size:.75rem; font-weight:400}
+  a.aidvent-signature:hover .aidvent-signature__title{text-decoration:underline; text-underline-offset:.15em}
+  a.aidvent-signature:focus-visible{outline:2px solid #c4301c; outline-offset:2px}
   @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -151,6 +164,20 @@
       <div class="empty" id="empty" style="display:none">Nic neodpovídá filtru.</div>
     </div>
   </div>
+
+  <footer class="credits">
+    <a class="inspiruj" href="https://inspiruj.se" target="_blank" rel="noopener">
+      <span class="inspiruj-logo">inspiruj<svg width="15" height="15" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 2 C54 34 66 46 98 50 C66 54 54 66 50 98 C46 66 34 54 2 50 C34 46 46 34 50 2 Z"/></svg>se</span>
+      <span class="inspiruj-text">Tento web je projektem Inspiruj.se. Přemýšlíme, píšeme a mluvíme o&nbsp;tom, jak používat nebo nepoužívat AI. Od roku 2023 prošlo našimi masterclassy, workshopy a&nbsp;přednáškami přes 14&nbsp;000 lidí. Inspirujeme ty, kteří chtějí rozumět éře AI.</span>
+    </a>
+    <a class="aidvent-signature" href="https://aidvent.inspiruj.se/" target="_blank" rel="noopener">
+      <span class="aidvent-signature__mark" aria-hidden="true">AI</span>
+      <span>
+        <span class="aidvent-signature__title">AIdvent 2026 · den 16 <span aria-hidden="true">↗</span></span>
+        <span class="aidvent-signature__credit">Projekt Miloše Čermáka a Inspiruj.se</span>
+      </span>
+    </a>
+  </footer>
 </div>
 
 <script>
