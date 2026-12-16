@@ -338,9 +338,10 @@ SELECT DISTINCT ?person ?linkcount ?idcount ?stcount ?birth ?article WHERE {
 /* ---------- pageviews ---------- */
 function pvRange(){            // 24 celých měsíců; běžící měsíc API vrací neúplný → vynechat
   const now=new Date();
-  const end=new Date(Date.UTC(now.getUTCFullYear(),now.getUTCMonth()-1,1));
+  // konec = poslední den minulého měsíce; s „…01" by API vrátilo poslední měsíc jen za jeden den
+  const end=new Date(Date.UTC(now.getUTCFullYear(),now.getUTCMonth(),0));
   const start=new Date(Date.UTC(end.getUTCFullYear(),end.getUTCMonth()-23,1));
-  const fmt=d=>d.getUTCFullYear()+String(d.getUTCMonth()+1).padStart(2,"0")+"01";
+  const fmt=d=>d.getUTCFullYear()+String(d.getUTCMonth()+1).padStart(2,"0")+String(d.getUTCDate()).padStart(2,"0");
   return [fmt(start),fmt(end)];
 }
 async function fetchPV(title,from,to){

@@ -255,9 +255,10 @@ SELECT ?person ?personLabel ?personDescription
 } GROUP BY ?person ?personLabel ?personDescription`;
 
 /* 24 celých měsíců; běžící měsíc vynecháváme — API ho vrací neúplný a uměle nízký */
-function pvRange(){ const n=new Date(); const e=new Date(Date.UTC(n.getUTCFullYear(),n.getUTCMonth()-1,1));
+/* konec = poslední den minulého měsíce; s „…01" by API vrátilo poslední měsíc jen za jeden den */
+function pvRange(){ const n=new Date(); const e=new Date(Date.UTC(n.getUTCFullYear(),n.getUTCMonth(),0));
   const s=new Date(Date.UTC(e.getUTCFullYear(),e.getUTCMonth()-23,1));
-  const f=d=>d.getUTCFullYear()+String(d.getUTCMonth()+1).padStart(2,"0")+"01"; return [f(s),f(e)]; }
+  const f=d=>d.getUTCFullYear()+String(d.getUTCMonth()+1).padStart(2,"0")+String(d.getUTCDate()).padStart(2,"0"); return [f(s),f(e)]; }
 /* ok:false = výpadek (429/5xx/síť), ne nulová čtenost */
 async function fetchPV(title,from,to){
   try{ const r=await fetch(PV+encodeURIComponent(title)+"/monthly/"+from+"/"+to);
