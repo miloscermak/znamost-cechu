@@ -40,11 +40,11 @@
       "desc": "český politik",
       "title": "Miloš_Zeman",
       "sitelinks": 91,
-      "composite": 926,
+      "composite": 934,
       "parts": {
-        "g": 0.1874,
-        "dur": 0.4607,
-        "l": 0.2783
+        "g": 0.1889,
+        "dur": 0.4643,
+        "l": 0.2804
       },
       "llm": {
         "coef": 10,
@@ -104,9 +104,9 @@
       "sitelinks": 75,
       "composite": 923,
       "parts": {
-        "g": 0.1903,
-        "dur": 0.459,
-        "l": 0.2738
+        "g": 0.1905,
+        "dur": 0.4596,
+        "l": 0.273
       },
       "llm": {
         "coef": 10,
@@ -166,9 +166,9 @@
       "sitelinks": 65,
       "composite": 912,
       "parts": {
-        "g": 0.1869,
-        "dur": 0.45,
-        "l": 0.2747
+        "g": 0.1871,
+        "dur": 0.4502,
+        "l": 0.2749
       },
       "llm": {
         "coef": 10,
@@ -226,11 +226,11 @@
       "desc": "český politik a ekonom",
       "title": "Václav_Klaus",
       "sitelinks": 86,
-      "composite": 892,
+      "composite": 890,
       "parts": {
-        "g": 0.1792,
-        "dur": 0.4471,
-        "l": 0.2661
+        "g": 0.1788,
+        "dur": 0.4462,
+        "l": 0.265
       },
       "llm": {
         "coef": 10,
@@ -288,11 +288,11 @@
       "desc": "český lední hokejista",
       "title": "Jaromír_Jágr",
       "sitelinks": 44,
-      "composite": 873,
+      "composite": 870,
       "parts": {
-        "g": 0.1696,
-        "dur": 0.434,
-        "l": 0.2699
+        "g": 0.1685,
+        "dur": 0.4328,
+        "l": 0.2691
       },
       "llm": {
         "coef": 10,
@@ -350,11 +350,11 @@
       "desc": "český fotbalista a fotbalový trenér",
       "title": "Antonín_Panenka",
       "sitelinks": 48,
-      "composite": 855,
+      "composite": 853,
       "parts": {
-        "g": 0.1854,
-        "dur": 0.4325,
-        "l": 0.2374
+        "g": 0.185,
+        "dur": 0.4317,
+        "l": 0.2364
       },
       "llm": {
         "coef": 10,
@@ -412,11 +412,11 @@
       "desc": "český fotbalista",
       "title": "Tomáš_Ujfaluši",
       "sitelinks": 43,
-      "composite": 845,
+      "composite": 848,
       "parts": {
-        "g": 0.1781,
-        "dur": 0.419,
-        "l": 0.2479
+        "g": 0.1796,
+        "dur": 0.4206,
+        "l": 0.2477
       },
       "llm": {
         "coef": 10,
@@ -468,20 +468,20 @@
     },
     {
       "rank": 8,
-      "name": "Roman Šebrle",
-      "qid": "Q310015",
-      "birth": 1974,
-      "desc": "český golfista, moderátor a vícebojař",
-      "title": "Roman_Šebrle",
-      "sitelinks": 36,
-      "composite": 845,
+      "name": "Karel Roden",
+      "qid": "Q463683",
+      "birth": 1962,
+      "desc": "český herec",
+      "title": "Karel_Roden",
+      "sitelinks": 22,
+      "composite": 846,
       "parts": {
-        "g": 0.1684,
-        "dur": 0.4241,
-        "l": 0.2525
+        "g": 0.0908,
+        "dur": 0.4663,
+        "l": 0.2892
       },
       "llm": {
-        "coef": 10,
+        "coef": 8,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -516,7 +516,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 2,
+            "recog": 0,
             "available": true
           },
           {
@@ -536,11 +536,11 @@
       "desc": "český generál a politik",
       "title": "Petr_Pavel",
       "sitelinks": 71,
-      "composite": 844,
+      "composite": 842,
       "parts": {
-        "g": 0.1753,
-        "dur": 0.4032,
-        "l": 0.2652
+        "g": 0.175,
+        "dur": 0.4023,
+        "l": 0.2646
       },
       "llm": {
         "coef": 10,
@@ -592,20 +592,20 @@
     },
     {
       "rank": 10,
-      "name": "Karel Roden",
-      "qid": "Q463683",
-      "birth": 1962,
-      "desc": "český herec",
-      "title": "Karel_Roden",
-      "sitelinks": 22,
-      "composite": 844,
+      "name": "Roman Šebrle",
+      "qid": "Q310015",
+      "birth": 1974,
+      "desc": "český golfista, moderátor a vícebojař",
+      "title": "Roman_Šebrle",
+      "sitelinks": 36,
+      "composite": 841,
       "parts": {
-        "g": 0.0905,
-        "dur": 0.4644,
-        "l": 0.2894
+        "g": 0.1676,
+        "dur": 0.4231,
+        "l": 0.2507
       },
       "llm": {
-        "coef": 8,
+        "coef": 10,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -640,7 +640,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 0,
+            "recog": 2,
             "available": true
           },
           {
@@ -660,11 +660,11 @@
       "desc": "československý letec, kosmonaut a politik",
       "title": "Vladimír_Remek",
       "sitelinks": 33,
-      "composite": 819,
+      "composite": 821,
       "parts": {
-        "g": 0.1545,
-        "dur": 0.3942,
-        "l": 0.2707
+        "g": 0.156,
+        "dur": 0.3954,
+        "l": 0.2694
       },
       "llm": {
         "coef": 10,
@@ -722,11 +722,11 @@
       "desc": "český fotbalista",
       "title": "Milan_Baroš",
       "sitelinks": 59,
-      "composite": 808,
+      "composite": 811,
       "parts": {
-        "g": 0.168,
-        "dur": 0.4047,
-        "l": 0.2354
+        "g": 0.1686,
+        "dur": 0.4061,
+        "l": 0.2368
       },
       "llm": {
         "coef": 10,
@@ -778,20 +778,20 @@
     },
     {
       "rank": 13,
-      "name": "Dolly Buster",
-      "qid": "Q77589",
-      "birth": 1969,
-      "desc": "česká pornoherečka, režisérka a producentka",
-      "title": "Dolly_Buster",
-      "sitelinks": 23,
-      "composite": 808,
+      "name": "Jáchym Topol",
+      "qid": "Q471209",
+      "birth": 1962,
+      "desc": "český spisovatel a novinář",
+      "title": "Jáchym_Topol",
+      "sitelinks": 27,
+      "composite": 802,
       "parts": {
-        "g": 0.1014,
-        "dur": 0.4648,
-        "l": 0.2423
+        "g": 0.1233,
+        "dur": 0.4581,
+        "l": 0.2203
       },
       "llm": {
-        "coef": 8,
+        "coef": 10,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -820,13 +820,13 @@
           {
             "model": "openai/gpt-5.4-mini",
             "tier": "střed",
-            "recog": 1,
+            "recog": 2,
             "available": true
           },
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 1,
+            "recog": 2,
             "available": true
           },
           {
@@ -840,17 +840,17 @@
     },
     {
       "rank": 14,
-      "name": "Jáchym Topol",
-      "qid": "Q471209",
-      "birth": 1962,
-      "desc": "český spisovatel a novinář",
-      "title": "Jáchym_Topol",
-      "sitelinks": 27,
-      "composite": 804,
+      "name": "Tomáš Rosický",
+      "qid": "Q29162",
+      "birth": 1980,
+      "desc": "český fotbalista",
+      "title": "Tomáš_Rosický",
+      "sitelinks": 62,
+      "composite": 800,
       "parts": {
-        "g": 0.1234,
-        "dur": 0.4584,
-        "l": 0.2227
+        "g": 0.1761,
+        "dur": 0.3946,
+        "l": 0.2295
       },
       "llm": {
         "coef": 10,
@@ -902,20 +902,20 @@
     },
     {
       "rank": 15,
-      "name": "Tomáš Rosický",
-      "qid": "Q29162",
-      "birth": 1980,
-      "desc": "český fotbalista",
-      "title": "Tomáš_Rosický",
-      "sitelinks": 62,
-      "composite": 797,
+      "name": "Dolly Buster",
+      "qid": "Q77589",
+      "birth": 1969,
+      "desc": "česká pornoherečka, režisérka a producentka",
+      "title": "Dolly_Buster",
+      "sitelinks": 23,
+      "composite": 799,
       "parts": {
-        "g": 0.1751,
-        "dur": 0.3925,
-        "l": 0.2293
+        "g": 0.0964,
+        "dur": 0.4645,
+        "l": 0.2381
       },
       "llm": {
-        "coef": 10,
+        "coef": 8,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -944,13 +944,13 @@
           {
             "model": "openai/gpt-5.4-mini",
             "tier": "střed",
-            "recog": 2,
+            "recog": 1,
             "available": true
           },
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 2,
+            "recog": 1,
             "available": true
           },
           {
@@ -970,11 +970,11 @@
       "desc": "český politik a politolog",
       "title": "Petr_Fiala",
       "sitelinks": 57,
-      "composite": 791,
+      "composite": 789,
       "parts": {
-        "g": 0.1603,
-        "dur": 0.3863,
-        "l": 0.2444
+        "g": 0.1598,
+        "dur": 0.3852,
+        "l": 0.2437
       },
       "llm": {
         "coef": 10,
@@ -1034,9 +1034,9 @@
       "sitelinks": 41,
       "composite": 786,
       "parts": {
-        "g": 0.1598,
-        "dur": 0.4037,
-        "l": 0.2222
+        "g": 0.1601,
+        "dur": 0.4045,
+        "l": 0.2211
       },
       "llm": {
         "coef": 10,
@@ -1088,17 +1088,17 @@
     },
     {
       "rank": 18,
-      "name": "Tomáš Halík",
-      "qid": "Q679516",
-      "birth": 1948,
-      "desc": "český filozof, psycholog, religionista, sociolog, teolog a římskokatolický duchovní",
-      "title": "Tomáš_Halík",
-      "sitelinks": 22,
+      "name": "Vladimír Šmicer",
+      "qid": "Q311342",
+      "birth": 1973,
+      "desc": "český fotbalista a fotbalový trenér",
+      "title": "Vladimír_Šmicer",
+      "sitelinks": 41,
       "composite": 785,
       "parts": {
-        "g": 0.0883,
-        "dur": 0.4563,
-        "l": 0.2404
+        "g": 0.1608,
+        "dur": 0.4011,
+        "l": 0.2235
       },
       "llm": {
         "coef": 10,
@@ -1150,17 +1150,17 @@
     },
     {
       "rank": 19,
-      "name": "Vladimír Šmicer",
-      "qid": "Q311342",
-      "birth": 1973,
-      "desc": "český fotbalista a fotbalový trenér",
-      "title": "Vladimír_Šmicer",
-      "sitelinks": 41,
-      "composite": 784,
+      "name": "Tomáš Halík",
+      "qid": "Q679516",
+      "birth": 1948,
+      "desc": "český filozof, psycholog, religionista, sociolog, teolog a římskokatolický duchovní",
+      "title": "Tomáš_Halík",
+      "sitelinks": 22,
+      "composite": 785,
       "parts": {
-        "g": 0.1607,
-        "dur": 0.4,
-        "l": 0.2228
+        "g": 0.0885,
+        "dur": 0.4574,
+        "l": 0.2393
       },
       "llm": {
         "coef": 10,
@@ -1212,17 +1212,17 @@
     },
     {
       "rank": 20,
-      "name": "Marta Kubišová",
-      "qid": "Q272424",
-      "birth": 1942,
-      "desc": "česká zpěvačka",
-      "title": "Marta_Kubišová",
-      "sitelinks": 27,
-      "composite": 780,
+      "name": "Patrik Berger",
+      "qid": "Q155924",
+      "birth": 1973,
+      "desc": "český fotbalista a fotbalový reprezentant",
+      "title": "Patrik_Berger",
+      "sitelinks": 38,
+      "composite": 784,
       "parts": {
-        "g": 0.1207,
-        "dur": 0.4125,
-        "l": 0.2467
+        "g": 0.1634,
+        "dur": 0.4034,
+        "l": 0.2169
       },
       "llm": {
         "coef": 10,
@@ -1274,20 +1274,20 @@
     },
     {
       "rank": 21,
-      "name": "Patrik Berger",
-      "qid": "Q155924",
-      "birth": 1973,
-      "desc": "český fotbalista a fotbalový reprezentant",
-      "title": "Patrik_Berger",
-      "sitelinks": 38,
-      "composite": 776,
+      "name": "Ewa Farna",
+      "qid": "Q242302",
+      "birth": 1993,
+      "desc": "polsko-česká zpěvačka",
+      "title": "Ewa_Farna",
+      "sitelinks": 54,
+      "composite": 781,
       "parts": {
-        "g": 0.1626,
-        "dur": 0.3994,
-        "l": 0.2137
+        "g": 0.16,
+        "dur": 0.3789,
+        "l": 0.2425
       },
       "llm": {
-        "coef": 10,
+        "coef": 9,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -1322,7 +1322,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 2,
+            "recog": 1,
             "available": true
           },
           {
@@ -1342,11 +1342,11 @@
       "desc": "manželka prezidenta Havla, herečka",
       "title": "Dagmar_Havlová",
       "sitelinks": 19,
-      "composite": 776,
+      "composite": 780,
       "parts": {
-        "g": 0.0592,
-        "dur": 0.4403,
-        "l": 0.2762
+        "g": 0.0598,
+        "dur": 0.442,
+        "l": 0.2779
       },
       "llm": {
         "coef": 8,
@@ -1404,11 +1404,11 @@
       "desc": "česká pornoherečka",
       "title": "Tarra_White",
       "sitelinks": 29,
-      "composite": 774,
+      "composite": 772,
       "parts": {
-        "g": 0.1331,
+        "g": 0.1338,
         "dur": 0.436,
-        "l": 0.2047
+        "l": 0.2019
       },
       "llm": {
         "coef": 8,
@@ -1460,130 +1460,6 @@
     },
     {
       "rank": 24,
-      "name": "Ewa Farna",
-      "qid": "Q242302",
-      "birth": 1993,
-      "desc": "polsko-česká zpěvačka",
-      "title": "Ewa_Farna",
-      "sitelinks": 54,
-      "composite": 772,
-      "parts": {
-        "g": 0.1579,
-        "dur": 0.3747,
-        "l": 0.2393
-      },
-      "llm": {
-        "coef": 9,
-        "models": [
-          {
-            "model": "anthropic/claude-opus-4.8",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.5",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemini-3.1-pro-preview",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "deepseek/deepseek-v4-flash",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.4-mini",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemma-3-12b-it",
-            "tier": "sklep",
-            "recog": 1,
-            "available": true
-          },
-          {
-            "model": "mistralai/mistral-small-2603",
-            "tier": "sklep",
-            "recog": 2,
-            "available": true
-          }
-        ]
-      }
-    },
-    {
-      "rank": 25,
-      "name": "Marek Jankulovski",
-      "qid": "Q200868",
-      "birth": 1977,
-      "desc": "český fotbalista, fotbalový reprezentant a olympionik",
-      "title": "Marek_Jankulovski",
-      "sitelinks": 47,
-      "composite": 772,
-      "parts": {
-        "g": 0.1765,
-        "dur": 0.399,
-        "l": 0.1965
-      },
-      "llm": {
-        "coef": 10,
-        "models": [
-          {
-            "model": "anthropic/claude-opus-4.8",
-            "tier": "strop",
-            "recog": 1,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.5",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemini-3.1-pro-preview",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "deepseek/deepseek-v4-flash",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.4-mini",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemma-3-12b-it",
-            "tier": "sklep",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "mistralai/mistral-small-2603",
-            "tier": "sklep",
-            "recog": 2,
-            "available": true
-          }
-        ]
-      }
-    },
-    {
-      "rank": 26,
       "name": "Little Caprice",
       "qid": "Q5977242",
       "birth": 1988,
@@ -1592,9 +1468,9 @@
       "sitelinks": 21,
       "composite": 769,
       "parts": {
-        "g": 0.0842,
-        "dur": 0.4426,
-        "l": 0.2424
+        "g": 0.086,
+        "dur": 0.4417,
+        "l": 0.2408
       },
       "llm": {
         "coef": 8,
@@ -1645,7 +1521,7 @@
       }
     },
     {
-      "rank": 27,
+      "rank": 25,
       "name": "Helena Vondráčková",
       "qid": "Q288578",
       "birth": 1947,
@@ -1654,9 +1530,133 @@
       "sitelinks": 22,
       "composite": 766,
       "parts": {
-        "g": 0.0882,
-        "dur": 0.416,
-        "l": 0.2614
+        "g": 0.0835,
+        "dur": 0.4194,
+        "l": 0.2635
+      },
+      "llm": {
+        "coef": 10,
+        "models": [
+          {
+            "model": "anthropic/claude-opus-4.8",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.5",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemini-3.1-pro-preview",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "deepseek/deepseek-v4-flash",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.4-mini",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemma-3-12b-it",
+            "tier": "sklep",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "mistralai/mistral-small-2603",
+            "tier": "sklep",
+            "recog": 2,
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "rank": 26,
+      "name": "Eva Herzigová",
+      "qid": "Q229509",
+      "birth": 1973,
+      "desc": "česká modelka",
+      "title": "Eva_Herzigová",
+      "sitelinks": 49,
+      "composite": 758,
+      "parts": {
+        "g": 0.1663,
+        "dur": 0.407,
+        "l": 0.1844
+      },
+      "llm": {
+        "coef": 10,
+        "models": [
+          {
+            "model": "anthropic/claude-opus-4.8",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.5",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemini-3.1-pro-preview",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "deepseek/deepseek-v4-flash",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.4-mini",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemma-3-12b-it",
+            "tier": "sklep",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "mistralai/mistral-small-2603",
+            "tier": "sklep",
+            "recog": 2,
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "rank": 27,
+      "name": "Anna Geislerová",
+      "qid": "Q440954",
+      "birth": 1976,
+      "desc": "česká herečka",
+      "title": "Anna_Geislerová",
+      "sitelinks": 19,
+      "composite": 758,
+      "parts": {
+        "g": 0.0479,
+        "dur": 0.4419,
+        "l": 0.2678
       },
       "llm": {
         "coef": 10,
@@ -1708,20 +1708,20 @@
     },
     {
       "rank": 28,
-      "name": "Michal Viewegh",
-      "qid": "Q723275",
-      "birth": 1962,
-      "desc": "český romanopisec",
-      "title": "Michal_Viewegh",
-      "sitelinks": 21,
-      "composite": 761,
+      "name": "Andrej Babiš",
+      "qid": "Q10819807",
+      "birth": 1954,
+      "desc": "český politik a podnikatel slovenského původu",
+      "title": "Andrej_Babiš",
+      "sitelinks": 68,
+      "composite": 757,
       "parts": {
-        "g": 0.0782,
-        "dur": 0.439,
-        "l": 0.244
+        "g": 0.1548,
+        "dur": 0.3682,
+        "l": 0.234
       },
       "llm": {
-        "coef": 8,
+        "coef": 10,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -1756,7 +1756,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 0,
+            "recog": 2,
             "available": true
           },
           {
@@ -1770,17 +1770,17 @@
     },
     {
       "rank": 29,
-      "name": "Andrej Babiš",
-      "qid": "Q10819807",
-      "birth": 1954,
-      "desc": "český politik a podnikatel slovenského původu",
-      "title": "Andrej_Babiš",
-      "sitelinks": 68,
-      "composite": 758,
+      "name": "Jiří Paroubek",
+      "qid": "Q161671",
+      "birth": 1952,
+      "desc": "český politik",
+      "title": "Jiří_Paroubek",
+      "sitelinks": 34,
+      "composite": 757,
       "parts": {
-        "g": 0.1549,
-        "dur": 0.3685,
-        "l": 0.2342
+        "g": 0.1421,
+        "dur": 0.3801,
+        "l": 0.2343
       },
       "llm": {
         "coef": 10,
@@ -1832,20 +1832,20 @@
     },
     {
       "rank": 30,
-      "name": "Eva Herzigová",
-      "qid": "Q229509",
-      "birth": 1973,
-      "desc": "česká modelka",
-      "title": "Eva_Herzigová",
-      "sitelinks": 49,
-      "composite": 758,
+      "name": "Michal Viewegh",
+      "qid": "Q723275",
+      "birth": 1962,
+      "desc": "český romanopisec",
+      "title": "Michal_Viewegh",
+      "sitelinks": 21,
+      "composite": 756,
       "parts": {
-        "g": 0.1659,
-        "dur": 0.407,
-        "l": 0.185
+        "g": 0.0748,
+        "dur": 0.4387,
+        "l": 0.2422
       },
       "llm": {
-        "coef": 10,
+        "coef": 8,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -1880,7 +1880,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 2,
+            "recog": 0,
             "available": true
           },
           {
@@ -1894,17 +1894,17 @@
     },
     {
       "rank": 31,
-      "name": "Jiří Paroubek",
-      "qid": "Q161671",
-      "birth": 1952,
-      "desc": "český politik",
-      "title": "Jiří_Paroubek",
-      "sitelinks": 34,
-      "composite": 758,
+      "name": "Dominik Hašek",
+      "qid": "Q312695",
+      "birth": 1965,
+      "desc": "český hokejista, narozen v roce 1965",
+      "title": "Dominik_Hašek",
+      "sitelinks": 39,
+      "composite": 752,
       "parts": {
-        "g": 0.1432,
-        "dur": 0.3801,
-        "l": 0.2348
+        "g": 0.1458,
+        "dur": 0.3762,
+        "l": 0.2295
       },
       "llm": {
         "coef": 10,
@@ -1962,11 +1962,11 @@
       "desc": "český hudební skladatel, malíř, profesor a vysokoškolský pedagog",
       "title": "Vladimír_Franz",
       "sitelinks": 26,
-      "composite": 755,
+      "composite": 752,
       "parts": {
-        "g": 0.125,
-        "dur": 0.3968,
-        "l": 0.2334
+        "g": 0.1246,
+        "dur": 0.3966,
+        "l": 0.231
       },
       "llm": {
         "coef": 8,
@@ -2018,17 +2018,17 @@
     },
     {
       "rank": 33,
-      "name": "Dominik Hašek",
-      "qid": "Q312695",
-      "birth": 1965,
-      "desc": "český hokejista, narozen v roce 1965",
-      "title": "Dominik_Hašek",
-      "sitelinks": 39,
-      "composite": 749,
+      "name": "Petr Nečas",
+      "qid": "Q35786",
+      "birth": 1964,
+      "desc": "český politik",
+      "title": "Petr_Nečas",
+      "sitelinks": 54,
+      "composite": 745,
       "parts": {
-        "g": 0.1457,
-        "dur": 0.3742,
-        "l": 0.2288
+        "g": 0.1701,
+        "dur": 0.3361,
+        "l": 0.2384
       },
       "llm": {
         "coef": 10,
@@ -2080,17 +2080,17 @@
     },
     {
       "rank": 34,
-      "name": "Anna Geislerová",
-      "qid": "Q440954",
-      "birth": 1976,
-      "desc": "česká herečka",
-      "title": "Anna_Geislerová",
-      "sitelinks": 19,
+      "name": "Marta Kubišová",
+      "qid": "Q272424",
+      "birth": 1942,
+      "desc": "česká zpěvačka",
+      "title": "Marta_Kubišová",
+      "sitelinks": 27,
       "composite": 745,
       "parts": {
-        "g": 0.0448,
-        "dur": 0.4361,
-        "l": 0.2637
+        "g": 0.1128,
+        "dur": 0.3951,
+        "l": 0.2373
       },
       "llm": {
         "coef": 10,
@@ -2148,10 +2148,10 @@
       "desc": "český fotbalista, fotbalový reprezentant, podnikatel a sportovní funkcionář",
       "title": "Karel_Poborský",
       "sitelinks": 48,
-      "composite": 741,
+      "composite": 742,
       "parts": {
-        "g": 0.1614,
-        "dur": 0.3597,
+        "g": 0.1625,
+        "dur": 0.3604,
         "l": 0.2195
       },
       "llm": {
@@ -2210,11 +2210,11 @@
       "desc": "český herec, moderátor, snowboardista, tanečník a zpěvák",
       "title": "Ben_Cristovao",
       "sitelinks": 30,
-      "composite": 739,
+      "composite": 741,
       "parts": {
-        "g": 0.1265,
-        "dur": 0.3657,
-        "l": 0.2466
+        "g": 0.1278,
+        "dur": 0.3665,
+        "l": 0.2471
       },
       "llm": {
         "coef": 10,
@@ -2266,20 +2266,20 @@
     },
     {
       "rank": 37,
-      "name": "Petr Nečas",
-      "qid": "Q35786",
-      "birth": 1964,
-      "desc": "český politik",
-      "title": "Petr_Nečas",
-      "sitelinks": 54,
-      "composite": 737,
+      "name": "Jan Hammer",
+      "qid": "Q366671",
+      "birth": 1948,
+      "desc": "český hudební skladatel",
+      "title": "Jan_Hammer",
+      "sitelinks": 32,
+      "composite": 739,
       "parts": {
-        "g": 0.1686,
-        "dur": 0.3331,
-        "l": 0.2352
+        "g": 0.1341,
+        "dur": 0.4186,
+        "l": 0.1861
       },
       "llm": {
-        "coef": 10,
+        "coef": 9,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -2314,7 +2314,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 2,
+            "recog": 1,
             "available": true
           },
           {
@@ -2328,17 +2328,17 @@
     },
     {
       "rank": 38,
-      "name": "Tomáš Vaclík",
-      "qid": "Q1556977",
-      "birth": 1989,
-      "desc": "český fotbalový brankář",
-      "title": "Tomáš_Vaclík",
-      "sitelinks": 37,
-      "composite": 730,
+      "name": "Tomáš Berdych",
+      "qid": "Q193665",
+      "birth": 1985,
+      "desc": "český tenista",
+      "title": "Tomáš_Berdych",
+      "sitelinks": 48,
+      "composite": 738,
       "parts": {
-        "g": 0.1595,
-        "dur": 0.3683,
-        "l": 0.2026
+        "g": 0.1593,
+        "dur": 0.3509,
+        "l": 0.2277
       },
       "llm": {
         "coef": 10,
@@ -2390,17 +2390,17 @@
     },
     {
       "rank": 39,
-      "name": "Tomáš Souček",
-      "qid": "Q20860081",
-      "birth": 1995,
-      "desc": "český fotbalista",
-      "title": "Tomáš_Souček",
-      "sitelinks": 42,
-      "composite": 729,
+      "name": "Tomáš Vaclík",
+      "qid": "Q1556977",
+      "birth": 1989,
+      "desc": "český fotbalový brankář",
+      "title": "Tomáš_Vaclík",
+      "sitelinks": 37,
+      "composite": 727,
       "parts": {
-        "g": 0.166,
-        "dur": 0.354,
-        "l": 0.2091
+        "g": 0.1606,
+        "dur": 0.3673,
+        "l": 0.1991
       },
       "llm": {
         "coef": 10,
@@ -2452,20 +2452,20 @@
     },
     {
       "rank": 40,
-      "name": "Jan Hammer",
-      "qid": "Q366671",
-      "birth": 1948,
-      "desc": "český hudební skladatel",
-      "title": "Jan_Hammer",
-      "sitelinks": 32,
-      "composite": 728,
+      "name": "David Lafata",
+      "qid": "Q334430",
+      "birth": 1981,
+      "desc": "český fotbalista",
+      "title": "David_Lafata",
+      "sitelinks": 35,
+      "composite": 727,
       "parts": {
-        "g": 0.1315,
-        "dur": 0.4147,
-        "l": 0.1813
+        "g": 0.1672,
+        "dur": 0.3612,
+        "l": 0.1985
       },
       "llm": {
-        "coef": 9,
+        "coef": 10,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -2500,7 +2500,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 1,
+            "recog": 2,
             "available": true
           },
           {
@@ -2514,17 +2514,17 @@
     },
     {
       "rank": 41,
-      "name": "David Lafata",
-      "qid": "Q334430",
-      "birth": 1981,
+      "name": "Tomáš Souček",
+      "qid": "Q20860081",
+      "birth": 1995,
       "desc": "český fotbalista",
-      "title": "David_Lafata",
-      "sitelinks": 35,
-      "composite": 727,
+      "title": "Tomáš_Souček",
+      "sitelinks": 42,
+      "composite": 726,
       "parts": {
-        "g": 0.1647,
-        "dur": 0.361,
-        "l": 0.2014
+        "g": 0.1656,
+        "dur": 0.353,
+        "l": 0.2069
       },
       "llm": {
         "coef": 10,
@@ -2584,9 +2584,9 @@
       "sitelinks": 45,
       "composite": 724,
       "parts": {
-        "g": 0.1614,
-        "dur": 0.3856,
-        "l": 0.1772
+        "g": 0.1616,
+        "dur": 0.3861,
+        "l": 0.1759
       },
       "llm": {
         "coef": 10,
@@ -2644,11 +2644,11 @@
       "desc": "český lezec",
       "title": "Adam_Ondra",
       "sitelinks": 24,
-      "composite": 722,
+      "composite": 724,
       "parts": {
-        "g": 0.1074,
-        "dur": 0.3912,
-        "l": 0.2237
+        "g": 0.1088,
+        "dur": 0.3927,
+        "l": 0.2224
       },
       "llm": {
         "coef": 10,
@@ -2700,17 +2700,17 @@
     },
     {
       "rank": 44,
-      "name": "Zdeněk Svěrák",
-      "qid": "Q169065",
-      "birth": 1936,
-      "desc": "český herec, dramatik a scenárista",
-      "title": "Zdeněk_Svěrák",
-      "sitelinks": 26,
-      "composite": 720,
+      "name": "Zdeněk Grygera",
+      "qid": "Q168997",
+      "birth": 1980,
+      "desc": "český fotbalista a fotbalový reprezentant",
+      "title": "Zdeněk_Grygera",
+      "sitelinks": 42,
+      "composite": 721,
       "parts": {
-        "g": 0.0999,
-        "dur": 0.3873,
-        "l": 0.2326
+        "g": 0.1774,
+        "dur": 0.3996,
+        "l": 0.1436
       },
       "llm": {
         "coef": 10,
@@ -2768,11 +2768,11 @@
       "desc": "český benžista, hudební skladatel, humorista, komik, textař, vynálezce a zpěvák",
       "title": "Ivan_Mládek",
       "sitelinks": 18,
-      "composite": 720,
+      "composite": 721,
       "parts": {
-        "g": 0.0357,
-        "dur": 0.4211,
-        "l": 0.2632
+        "g": 0.0354,
+        "dur": 0.4222,
+        "l": 0.2633
       },
       "llm": {
         "coef": 10,
@@ -2824,17 +2824,17 @@
     },
     {
       "rank": 46,
-      "name": "Zdeněk Grygera",
-      "qid": "Q168997",
-      "birth": 1980,
-      "desc": "český fotbalista a fotbalový reprezentant",
-      "title": "Zdeněk_Grygera",
-      "sitelinks": 42,
-      "composite": 718,
+      "name": "Zdeněk Svěrák",
+      "qid": "Q169065",
+      "birth": 1936,
+      "desc": "český herec, dramatik a scenárista",
+      "title": "Zdeněk_Svěrák",
+      "sitelinks": 26,
+      "composite": 719,
       "parts": {
-        "g": 0.1768,
-        "dur": 0.3981,
-        "l": 0.1431
+        "g": 0.0967,
+        "dur": 0.3885,
+        "l": 0.2333
       },
       "llm": {
         "coef": 10,
@@ -2886,17 +2886,79 @@
     },
     {
       "rank": 47,
-      "name": "Tomáš Berdych",
-      "qid": "Q193665",
-      "birth": 1985,
-      "desc": "český tenista",
-      "title": "Tomáš_Berdych",
-      "sitelinks": 48,
-      "composite": 717,
+      "name": "Marek Jankulovski",
+      "qid": "Q200868",
+      "birth": 1977,
+      "desc": "český fotbalista, fotbalový reprezentant a olympionik",
+      "title": "Marek_Jankulovski",
+      "sitelinks": 47,
+      "composite": 713,
       "parts": {
-        "g": 0.1556,
-        "dur": 0.3428,
-        "l": 0.219
+        "g": 0.163,
+        "dur": 0.3685,
+        "l": 0.1815
+      },
+      "llm": {
+        "coef": 10,
+        "models": [
+          {
+            "model": "anthropic/claude-opus-4.8",
+            "tier": "strop",
+            "recog": 1,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.5",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemini-3.1-pro-preview",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "deepseek/deepseek-v4-flash",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.4-mini",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemma-3-12b-it",
+            "tier": "sklep",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "mistralai/mistral-small-2603",
+            "tier": "sklep",
+            "recog": 2,
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "rank": 48,
+      "name": "Jan Svěrák",
+      "qid": "Q504463",
+      "birth": 1965,
+      "desc": "český filmový režisér, herec a scenárista",
+      "title": "Jan_Svěrák",
+      "sitelinks": 31,
+      "composite": 713,
+      "parts": {
+        "g": 0.1202,
+        "dur": 0.3838,
+        "l": 0.2085
       },
       "llm": {
         "coef": 10,
@@ -2947,18 +3009,18 @@
       }
     },
     {
-      "rank": 48,
+      "rank": 49,
       "name": "Silvia Saint",
       "qid": "Q487141",
       "birth": 1976,
       "desc": "česká pornoherečka",
       "title": "Silvia_Saint",
       "sitelinks": 51,
-      "composite": 714,
+      "composite": 711,
       "parts": {
-        "g": 0.1576,
-        "dur": 0.3698,
-        "l": 0.1866
+        "g": 0.1574,
+        "dur": 0.3684,
+        "l": 0.1854
       },
       "llm": {
         "coef": 9,
@@ -3009,80 +3071,18 @@
       }
     },
     {
-      "rank": 49,
+      "rank": 50,
       "name": "Petra Kvitová",
       "qid": "Q30812",
       "birth": 1990,
       "desc": "česká tenistka",
       "title": "Petra_Kvitová",
       "sitelinks": 64,
-      "composite": 712,
+      "composite": 710,
       "parts": {
-        "g": 0.1532,
-        "dur": 0.3448,
-        "l": 0.2143
-      },
-      "llm": {
-        "coef": 10,
-        "models": [
-          {
-            "model": "anthropic/claude-opus-4.8",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.5",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemini-3.1-pro-preview",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "deepseek/deepseek-v4-flash",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.4-mini",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemma-3-12b-it",
-            "tier": "sklep",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "mistralai/mistral-small-2603",
-            "tier": "sklep",
-            "recog": 2,
-            "available": true
-          }
-        ]
-      }
-    },
-    {
-      "rank": 50,
-      "name": "Jan Svěrák",
-      "qid": "Q504463",
-      "birth": 1965,
-      "desc": "český filmový režisér, herec a scenárista",
-      "title": "Jan_Svěrák",
-      "sitelinks": 31,
-      "composite": 705,
-      "parts": {
-        "g": 0.1191,
-        "dur": 0.3803,
-        "l": 0.2057
+        "g": 0.1528,
+        "dur": 0.3439,
+        "l": 0.2128
       },
       "llm": {
         "coef": 10,
@@ -3134,17 +3134,17 @@
     },
     {
       "rank": 51,
-      "name": "Vladimír Růžička",
-      "qid": "Q1336392",
-      "birth": 1963,
-      "desc": "český lední hokejista a hokejový trenér",
-      "title": "Vladimír_Růžička",
-      "sitelinks": 21,
-      "composite": 703,
+      "name": "Mirek Topolánek",
+      "qid": "Q155880",
+      "birth": 1956,
+      "desc": "český politik",
+      "title": "Mirek_Topolánek",
+      "sitelinks": 54,
+      "composite": 706,
       "parts": {
-        "g": 0.0801,
-        "dur": 0.3733,
-        "l": 0.2498
+        "g": 0.1526,
+        "dur": 0.3291,
+        "l": 0.2246
       },
       "llm": {
         "coef": 10,
@@ -3196,17 +3196,17 @@
     },
     {
       "rank": 52,
-      "name": "Mirek Topolánek",
-      "qid": "Q155880",
-      "birth": 1956,
-      "desc": "český politik",
-      "title": "Mirek_Topolánek",
-      "sitelinks": 54,
-      "composite": 700,
+      "name": "Vladimír Růžička",
+      "qid": "Q1336392",
+      "birth": 1963,
+      "desc": "český lední hokejista a hokejový trenér",
+      "title": "Vladimír_Růžička",
+      "sitelinks": 21,
+      "composite": 705,
       "parts": {
-        "g": 0.1518,
-        "dur": 0.3269,
-        "l": 0.2216
+        "g": 0.0814,
+        "dur": 0.3741,
+        "l": 0.2491
       },
       "llm": {
         "coef": 10,
@@ -3264,11 +3264,11 @@
       "desc": "český sochař a výtvarník",
       "title": "David_Černý",
       "sitelinks": 30,
-      "composite": 697,
+      "composite": 699,
       "parts": {
-        "g": 0.1182,
-        "dur": 0.3725,
-        "l": 0.2061
+        "g": 0.1204,
+        "dur": 0.3733,
+        "l": 0.2051
       },
       "llm": {
         "coef": 10,
@@ -3320,79 +3320,17 @@
     },
     {
       "rank": 54,
-      "name": "Theodor Gebre Selassie",
-      "qid": "Q299750",
-      "birth": 1986,
+      "name": "David Limberský",
+      "qid": "Q334393",
+      "birth": 1983,
       "desc": "český fotbalista",
-      "title": "Theodor_Gebre_Selassie",
-      "sitelinks": 40,
-      "composite": 694,
+      "title": "David_Limberský",
+      "sitelinks": 34,
+      "composite": 697,
       "parts": {
-        "g": 0.1744,
-        "dur": 0.3757,
-        "l": 0.1439
-      },
-      "llm": {
-        "coef": 9,
-        "models": [
-          {
-            "model": "anthropic/claude-opus-4.8",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.5",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemini-3.1-pro-preview",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "deepseek/deepseek-v4-flash",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.4-mini",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemma-3-12b-it",
-            "tier": "sklep",
-            "recog": 1,
-            "available": true
-          },
-          {
-            "model": "mistralai/mistral-small-2603",
-            "tier": "sklep",
-            "recog": 2,
-            "available": true
-          }
-        ]
-      }
-    },
-    {
-      "rank": 55,
-      "name": "Tomáš Zdechovský",
-      "qid": "Q12059351",
-      "birth": 1979,
-      "desc": "český politik, aktivista, básník a publicista",
-      "title": "Tomáš_Zdechovský",
-      "sitelinks": 28,
-      "composite": 694,
-      "parts": {
-        "g": 0.1346,
-        "dur": 0.295,
-        "l": 0.2646
+        "g": 0.1577,
+        "dur": 0.3472,
+        "l": 0.1923
       },
       "llm": {
         "coef": 10,
@@ -3443,18 +3381,80 @@
       }
     },
     {
-      "rank": 56,
-      "name": "Vladimír Coufal",
-      "qid": "Q15113326",
-      "birth": 1992,
+      "rank": 55,
+      "name": "Theodor Gebre Selassie",
+      "qid": "Q299750",
+      "birth": 1986,
       "desc": "český fotbalista",
-      "title": "Vladimír_Coufal",
-      "sitelinks": 38,
-      "composite": 693,
+      "title": "Theodor_Gebre_Selassie",
+      "sitelinks": 40,
+      "composite": 694,
       "parts": {
-        "g": 0.167,
-        "dur": 0.3343,
-        "l": 0.1913
+        "g": 0.175,
+        "dur": 0.3771,
+        "l": 0.1421
+      },
+      "llm": {
+        "coef": 9,
+        "models": [
+          {
+            "model": "anthropic/claude-opus-4.8",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.5",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemini-3.1-pro-preview",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "deepseek/deepseek-v4-flash",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.4-mini",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemma-3-12b-it",
+            "tier": "sklep",
+            "recog": 1,
+            "available": true
+          },
+          {
+            "model": "mistralai/mistral-small-2603",
+            "tier": "sklep",
+            "recog": 2,
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "rank": 56,
+      "name": "Tomáš Zdechovský",
+      "qid": "Q12059351",
+      "birth": 1979,
+      "desc": "český politik, aktivista, básník a publicista",
+      "title": "Tomáš_Zdechovský",
+      "sitelinks": 28,
+      "composite": 694,
+      "parts": {
+        "g": 0.1346,
+        "dur": 0.2955,
+        "l": 0.2634
       },
       "llm": {
         "coef": 10,
@@ -3506,20 +3506,20 @@
     },
     {
       "rank": 57,
-      "name": "David Limberský",
-      "qid": "Q334393",
-      "birth": 1983,
-      "desc": "český fotbalista",
-      "title": "David_Limberský",
-      "sitelinks": 34,
+      "name": "Patrik Ouředník",
+      "qid": "Q439209",
+      "birth": 1957,
+      "desc": "český archivář, básník, literární teoretik, překladatel a romanopisec",
+      "title": "Patrik_Ouředník",
+      "sitelinks": 32,
       "composite": 693,
       "parts": {
-        "g": 0.1558,
-        "dur": 0.3457,
-        "l": 0.1915
+        "g": 0.1494,
+        "dur": 0.453,
+        "l": 0.0904
       },
       "llm": {
-        "coef": 10,
+        "coef": 8,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -3554,7 +3554,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 2,
+            "recog": 0,
             "available": true
           },
           {
@@ -3568,17 +3568,17 @@
     },
     {
       "rank": 58,
-      "name": "Jan Koller",
-      "qid": "Q152340",
-      "birth": 1973,
-      "desc": "český fotbalista, fotbalový reprezentant a fotbalový trenér",
-      "title": "Jan_Koller",
-      "sitelinks": 50,
-      "composite": 690,
+      "name": "Patrik Schick",
+      "qid": "Q16910257",
+      "birth": 1996,
+      "desc": "český profesionální fotbalista",
+      "title": "Patrik_Schick",
+      "sitelinks": 51,
+      "composite": 692,
       "parts": {
-        "g": 0.1529,
-        "dur": 0.321,
-        "l": 0.2159
+        "g": 0.1604,
+        "dur": 0.317,
+        "l": 0.2146
       },
       "llm": {
         "coef": 10,
@@ -3630,17 +3630,17 @@
     },
     {
       "rank": 59,
-      "name": "Patrik Schick",
-      "qid": "Q16910257",
-      "birth": 1996,
-      "desc": "český profesionální fotbalista",
-      "title": "Patrik_Schick",
-      "sitelinks": 51,
-      "composite": 689,
+      "name": "Jana Cova",
+      "qid": "Q233166",
+      "birth": 1980,
+      "desc": "česká pornoherečka",
+      "title": "Jana_Cova",
+      "sitelinks": 26,
+      "composite": 692,
       "parts": {
-        "g": 0.1596,
-        "dur": 0.3154,
-        "l": 0.214
+        "g": 0.1265,
+        "dur": 0.3811,
+        "l": 0.1844
       },
       "llm": {
         "coef": 10,
@@ -3692,17 +3692,17 @@
     },
     {
       "rank": 60,
-      "name": "Jana Cova",
-      "qid": "Q233166",
-      "birth": 1980,
-      "desc": "česká pornoherečka",
-      "title": "Jana_Cova",
-      "sitelinks": 26,
-      "composite": 688,
+      "name": "Martina Navrátilová",
+      "qid": "Q54545",
+      "birth": 1956,
+      "desc": "americká tenistka české národnosti",
+      "title": "Martina_Navrátilová",
+      "sitelinks": 98,
+      "composite": 691,
       "parts": {
-        "g": 0.1252,
-        "dur": 0.3809,
-        "l": 0.1817
+        "g": 0.1448,
+        "dur": 0.3617,
+        "l": 0.1844
       },
       "llm": {
         "coef": 10,
@@ -3754,17 +3754,17 @@
     },
     {
       "rank": 61,
-      "name": "Jan Saudek",
-      "qid": "Q287703",
-      "birth": 1935,
-      "desc": "český fotograf",
-      "title": "Jan_Saudek",
-      "sitelinks": 26,
-      "composite": 687,
+      "name": "Jan Koller",
+      "qid": "Q152340",
+      "birth": 1973,
+      "desc": "český fotbalista, fotbalový reprezentant a fotbalový trenér",
+      "title": "Jan_Koller",
+      "sitelinks": 50,
+      "composite": 691,
       "parts": {
-        "g": 0.0992,
-        "dur": 0.384,
-        "l": 0.2036
+        "g": 0.1535,
+        "dur": 0.3216,
+        "l": 0.2162
       },
       "llm": {
         "coef": 10,
@@ -3816,17 +3816,17 @@
     },
     {
       "rank": 62,
-      "name": "Jaroslav Rudiš",
-      "qid": "Q322551",
-      "birth": 1972,
-      "desc": "český komiksový scenárista, novinář a spisovatel",
-      "title": "Jaroslav_Rudiš",
-      "sitelinks": 17,
-      "composite": 684,
+      "name": "Vladimír Coufal",
+      "qid": "Q15113326",
+      "birth": 1992,
+      "desc": "český fotbalista",
+      "title": "Vladimír_Coufal",
+      "sitelinks": 38,
+      "composite": 689,
       "parts": {
-        "g": 0.0108,
-        "dur": 0.4613,
-        "l": 0.2122
+        "g": 0.1668,
+        "dur": 0.3336,
+        "l": 0.1888
       },
       "llm": {
         "coef": 10,
@@ -3878,17 +3878,17 @@
     },
     {
       "rank": 63,
-      "name": "Jarmila Kratochvílová",
-      "qid": "Q233683",
-      "birth": 1951,
-      "desc": "československá běžkyně",
-      "title": "Jarmila_Kratochvílová",
-      "sitelinks": 38,
-      "composite": 683,
+      "name": "Alex Král",
+      "qid": "Q29963119",
+      "birth": 1998,
+      "desc": "český fotbalista",
+      "title": "Alex_Král",
+      "sitelinks": 33,
+      "composite": 684,
       "parts": {
-        "g": 0.1398,
-        "dur": 0.3286,
-        "l": 0.2144
+        "g": 0.1522,
+        "dur": 0.3469,
+        "l": 0.1846
       },
       "llm": {
         "coef": 10,
@@ -3940,17 +3940,17 @@
     },
     {
       "rank": 64,
-      "name": "Martina Navrátilová",
-      "qid": "Q54545",
-      "birth": 1956,
-      "desc": "americká tenistka české národnosti",
-      "title": "Martina_Navrátilová",
-      "sitelinks": 98,
-      "composite": 681,
+      "name": "Jarmila Kratochvílová",
+      "qid": "Q233683",
+      "birth": 1951,
+      "desc": "československá běžkyně",
+      "title": "Jarmila_Kratochvílová",
+      "sitelinks": 38,
+      "composite": 683,
       "parts": {
-        "g": 0.1441,
-        "dur": 0.3599,
-        "l": 0.1765
+        "g": 0.1407,
+        "dur": 0.3286,
+        "l": 0.214
       },
       "llm": {
         "coef": 10,
@@ -4002,20 +4002,20 @@
     },
     {
       "rank": 65,
-      "name": "Patrik Ouředník",
-      "qid": "Q439209",
-      "birth": 1957,
-      "desc": "český archivář, básník, literární teoretik, překladatel a romanopisec",
-      "title": "Patrik_Ouředník",
-      "sitelinks": 32,
-      "composite": 681,
+      "name": "Jan Saudek",
+      "qid": "Q287703",
+      "birth": 1935,
+      "desc": "český fotograf",
+      "title": "Jan_Saudek",
+      "sitelinks": 26,
+      "composite": 683,
       "parts": {
-        "g": 0.147,
-        "dur": 0.4467,
-        "l": 0.0874
+        "g": 0.0962,
+        "dur": 0.3843,
+        "l": 0.2028
       },
       "llm": {
-        "coef": 8,
+        "coef": 10,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -4050,7 +4050,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 0,
+            "recog": 2,
             "available": true
           },
           {
@@ -4064,17 +4064,17 @@
     },
     {
       "rank": 66,
-      "name": "Josef Koudelka",
-      "qid": "Q918352",
-      "birth": 1938,
-      "desc": "český fotograf",
-      "title": "Josef_Koudelka",
-      "sitelinks": 30,
+      "name": "Jiří Lábus",
+      "qid": "Q1417643",
+      "birth": 1950,
+      "desc": "český herec",
+      "title": "Jiří_Lábus",
+      "sitelinks": 17,
       "composite": 681,
       "parts": {
-        "g": 0.1291,
-        "dur": 0.4334,
-        "l": 0.1189
+        "g": 0.0114,
+        "dur": 0.417,
+        "l": 0.2522
       },
       "llm": {
         "coef": 10,
@@ -4126,17 +4126,17 @@
     },
     {
       "rank": 67,
-      "name": "Alex Král",
-      "qid": "Q29963119",
-      "birth": 1998,
-      "desc": "český fotbalista",
-      "title": "Alex_Král",
-      "sitelinks": 33,
-      "composite": 677,
+      "name": "Josef Koudelka",
+      "qid": "Q918352",
+      "birth": 1938,
+      "desc": "český fotograf",
+      "title": "Josef_Koudelka",
+      "sitelinks": 30,
+      "composite": 674,
       "parts": {
-        "g": 0.1502,
-        "dur": 0.3431,
-        "l": 0.1837
+        "g": 0.1272,
+        "dur": 0.434,
+        "l": 0.1133
       },
       "llm": {
         "coef": 10,
@@ -4188,17 +4188,17 @@
     },
     {
       "rank": 68,
-      "name": "Tomáš Satoranský",
-      "qid": "Q966111",
-      "birth": 1991,
-      "desc": "český basketbalista",
-      "title": "Tomáš_Satoranský",
-      "sitelinks": 31,
-      "composite": 676,
+      "name": "Bohuslav Sobotka",
+      "qid": "Q890971",
+      "birth": 1971,
+      "desc": "český politik",
+      "title": "Bohuslav_Sobotka",
+      "sitelinks": 48,
+      "composite": 673,
       "parts": {
-        "g": 0.1396,
-        "dur": 0.334,
-        "l": 0.2022
+        "g": 0.1574,
+        "dur": 0.2987,
+        "l": 0.2166
       },
       "llm": {
         "coef": 10,
@@ -4250,20 +4250,20 @@
     },
     {
       "rank": 69,
-      "name": "Karolína Plíšková",
-      "qid": "Q289365",
-      "birth": 1992,
-      "desc": "česká tenistka",
-      "title": "Karolína_Plíšková",
-      "sitelinks": 51,
-      "composite": 674,
+      "name": "Gabriela Gunčíková",
+      "qid": "Q3496995",
+      "birth": 1993,
+      "desc": "česká zpěvačka",
+      "title": "Gabriela_Gunčíková",
+      "sitelinks": 37,
+      "composite": 673,
       "parts": {
-        "g": 0.165,
-        "dur": 0.2881,
-        "l": 0.2212
+        "g": 0.1551,
+        "dur": 0.298,
+        "l": 0.2203
       },
       "llm": {
-        "coef": 10,
+        "coef": 8,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -4298,7 +4298,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 2,
+            "recog": 0,
             "available": true
           },
           {
@@ -4312,17 +4312,17 @@
     },
     {
       "rank": 70,
-      "name": "Bohuslav Sobotka",
-      "qid": "Q890971",
-      "birth": 1971,
-      "desc": "český politik",
-      "title": "Bohuslav_Sobotka",
-      "sitelinks": 48,
-      "composite": 673,
+      "name": "Karolína Plíšková",
+      "qid": "Q289365",
+      "birth": 1992,
+      "desc": "česká tenistka",
+      "title": "Karolína_Plíšková",
+      "sitelinks": 51,
+      "composite": 672,
       "parts": {
-        "g": 0.1581,
-        "dur": 0.2981,
-        "l": 0.2171
+        "g": 0.1646,
+        "dur": 0.2887,
+        "l": 0.2191
       },
       "llm": {
         "coef": 10,
@@ -4374,17 +4374,17 @@
     },
     {
       "rank": 71,
-      "name": "Jiří Lábus",
-      "qid": "Q1417643",
-      "birth": 1950,
-      "desc": "český herec",
-      "title": "Jiří_Lábus",
+      "name": "Jaroslav Rudiš",
+      "qid": "Q322551",
+      "birth": 1972,
+      "desc": "český komiksový scenárista, novinář a spisovatel",
+      "title": "Jaroslav_Rudiš",
       "sitelinks": 17,
-      "composite": 673,
+      "composite": 671,
       "parts": {
-        "g": 0.0137,
-        "dur": 0.4118,
-        "l": 0.2475
+        "g": 0.0068,
+        "dur": 0.4564,
+        "l": 0.2076
       },
       "llm": {
         "coef": 10,
@@ -4436,79 +4436,17 @@
     },
     {
       "rank": 72,
-      "name": "Gabriela Gunčíková",
-      "qid": "Q3496995",
-      "birth": 1993,
-      "desc": "česká zpěvačka",
-      "title": "Gabriela_Gunčíková",
-      "sitelinks": 37,
-      "composite": 672,
-      "parts": {
-        "g": 0.1534,
-        "dur": 0.2967,
-        "l": 0.2216
-      },
-      "llm": {
-        "coef": 8,
-        "models": [
-          {
-            "model": "anthropic/claude-opus-4.8",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.5",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemini-3.1-pro-preview",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "deepseek/deepseek-v4-flash",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.4-mini",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemma-3-12b-it",
-            "tier": "sklep",
-            "recog": 0,
-            "available": true
-          },
-          {
-            "model": "mistralai/mistral-small-2603",
-            "tier": "sklep",
-            "recog": 2,
-            "available": true
-          }
-        ]
-      }
-    },
-    {
-      "rank": 73,
       "name": "Magdalena Kožená",
       "qid": "Q240430",
       "birth": 1973,
       "desc": "česká operní pěvkyně",
       "title": "Magdalena_Kožená",
       "sitelinks": 24,
-      "composite": 670,
+      "composite": 667,
       "parts": {
-        "g": 0.0979,
+        "g": 0.0972,
         "dur": 0.4243,
-        "l": 0.1474
+        "l": 0.1458
       },
       "llm": {
         "coef": 10,
@@ -4559,18 +4497,80 @@
       }
     },
     {
-      "rank": 74,
+      "rank": 73,
       "name": "Bořek Dočkal",
       "qid": "Q388835",
       "birth": 1988,
       "desc": "český vítěz Českého Superpoháru, fotbalista a fotbalový reprezentant",
       "title": "Bořek_Dočkal",
       "sitelinks": 33,
-      "composite": 657,
+      "composite": 661,
       "parts": {
-        "g": 0.1531,
-        "dur": 0.3709,
-        "l": 0.1331
+        "g": 0.1541,
+        "dur": 0.3725,
+        "l": 0.134
+      },
+      "llm": {
+        "coef": 8,
+        "models": [
+          {
+            "model": "anthropic/claude-opus-4.8",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.5",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemini-3.1-pro-preview",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "deepseek/deepseek-v4-flash",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.4-mini",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemma-3-12b-it",
+            "tier": "sklep",
+            "recog": 0,
+            "available": true
+          },
+          {
+            "model": "mistralai/mistral-small-2603",
+            "tier": "sklep",
+            "recog": 2,
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "rank": 74,
+      "name": "Marek Heinz",
+      "qid": "Q312920",
+      "birth": 1977,
+      "desc": "český fotbalista, fotbalový reprezentant a olympionik",
+      "title": "Marek_Heinz",
+      "sitelinks": 33,
+      "composite": 650,
+      "parts": {
+        "g": 0.1421,
+        "dur": 0.3858,
+        "l": 0.1223
       },
       "llm": {
         "coef": 8,
@@ -4622,17 +4622,17 @@
     },
     {
       "rank": 75,
-      "name": "David Rozehnal",
-      "qid": "Q298484",
-      "birth": 1980,
-      "desc": "český fotbalista a fotbalový reprezentant",
-      "title": "David_Rozehnal",
-      "sitelinks": 35,
-      "composite": 655,
+      "name": "Olga Schoberová",
+      "qid": "Q462654",
+      "birth": 1943,
+      "desc": "česká herečka",
+      "title": "Olga_Schoberová",
+      "sitelinks": 18,
+      "composite": 650,
       "parts": {
-        "g": 0.1657,
-        "dur": 0.382,
-        "l": 0.107
+        "g": 0.0195,
+        "dur": 0.394,
+        "l": 0.2368
       },
       "llm": {
         "coef": 10,
@@ -4684,20 +4684,20 @@
     },
     {
       "rank": 76,
-      "name": "Marek Heinz",
-      "qid": "Q312920",
-      "birth": 1977,
-      "desc": "český fotbalista, fotbalový reprezentant a olympionik",
-      "title": "Marek_Heinz",
-      "sitelinks": 33,
-      "composite": 655,
+      "name": "David Rozehnal",
+      "qid": "Q298484",
+      "birth": 1980,
+      "desc": "český fotbalista a fotbalový reprezentant",
+      "title": "David_Rozehnal",
+      "sitelinks": 35,
+      "composite": 649,
       "parts": {
-        "g": 0.1434,
-        "dur": 0.3853,
-        "l": 0.126
+        "g": 0.1634,
+        "dur": 0.3803,
+        "l": 0.105
       },
       "llm": {
-        "coef": 8,
+        "coef": 10,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -4732,7 +4732,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 0,
+            "recog": 2,
             "available": true
           },
           {
@@ -4746,17 +4746,17 @@
     },
     {
       "rank": 77,
-      "name": "Olga Schoberová",
-      "qid": "Q462654",
-      "birth": 1943,
-      "desc": "česká herečka",
-      "title": "Olga_Schoberová",
-      "sitelinks": 18,
-      "composite": 653,
+      "name": "Jan Železný",
+      "qid": "Q193187",
+      "birth": 1966,
+      "desc": "český trenér atletiky, oštěpař a sportovní funkcionář, učitel",
+      "title": "Jan_Železný",
+      "sitelinks": 52,
+      "composite": 646,
       "parts": {
-        "g": 0.0199,
-        "dur": 0.395,
-        "l": 0.2384
+        "g": 0.1437,
+        "dur": 0.3192,
+        "l": 0.1829
       },
       "llm": {
         "coef": 10,
@@ -4808,17 +4808,17 @@
     },
     {
       "rank": 78,
-      "name": "Jan Železný",
-      "qid": "Q193187",
-      "birth": 1966,
-      "desc": "český trenér atletiky, oštěpař a sportovní funkcionář, učitel",
-      "title": "Jan_Železný",
-      "sitelinks": 52,
-      "composite": 648,
+      "name": "Martina Sáblíková",
+      "qid": "Q231036",
+      "birth": 1987,
+      "desc": "česká rychlobruslařka a cyklistka",
+      "title": "Martina_Sáblíková",
+      "sitelinks": 37,
+      "composite": 644,
       "parts": {
-        "g": 0.1437,
-        "dur": 0.3192,
-        "l": 0.1851
+        "g": 0.1233,
+        "dur": 0.3225,
+        "l": 0.1987
       },
       "llm": {
         "coef": 10,
@@ -4870,20 +4870,20 @@
     },
     {
       "rank": 79,
-      "name": "Martina Sáblíková",
-      "qid": "Q231036",
-      "birth": 1987,
-      "desc": "česká rychlobruslařka a cyklistka",
-      "title": "Martina_Sáblíková",
-      "sitelinks": 37,
-      "composite": 645,
+      "name": "Martin Jiránek",
+      "qid": "Q249209",
+      "birth": 1979,
+      "desc": "český fotbalista a fotbalový reprezentant",
+      "title": "Martin_Jiránek",
+      "sitelinks": 33,
+      "composite": 644,
       "parts": {
-        "g": 0.1223,
-        "dur": 0.3228,
-        "l": 0.2001
+        "g": 0.1526,
+        "dur": 0.376,
+        "l": 0.1156
       },
       "llm": {
-        "coef": 10,
+        "coef": 8,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -4918,7 +4918,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 2,
+            "recog": 0,
             "available": true
           },
           {
@@ -4932,17 +4932,17 @@
     },
     {
       "rank": 80,
-      "name": "Václav Neckář",
-      "qid": "Q475090",
-      "birth": 1943,
-      "desc": "český zpěvák a herec",
-      "title": "Václav_Neckář",
-      "sitelinks": 17,
-      "composite": 643,
+      "name": "Jaromír Nohavica",
+      "qid": "Q942232",
+      "birth": 1953,
+      "desc": "český folkový písničkář, textař, libretista, zpěvák, skladatel a kytarista",
+      "title": "Jaromír_Nohavica",
+      "sitelinks": 19,
+      "composite": 644,
       "parts": {
-        "g": 0.002,
-        "dur": 0.3993,
-        "l": 0.2412
+        "g": 0.0397,
+        "dur": 0.3753,
+        "l": 0.2293
       },
       "llm": {
         "coef": 10,
@@ -4994,20 +4994,20 @@
     },
     {
       "rank": 81,
-      "name": "Martin Jiránek",
-      "qid": "Q249209",
-      "birth": 1979,
-      "desc": "český fotbalista a fotbalový reprezentant",
-      "title": "Martin_Jiránek",
-      "sitelinks": 33,
-      "composite": 642,
+      "name": "Věra Jourová",
+      "qid": "Q12001809",
+      "birth": 1964,
+      "desc": "česká politička, podnikatelka, právnička a vysokoškolská pedagožka",
+      "title": "Věra_Jourová",
+      "sitelinks": 35,
+      "composite": 643,
       "parts": {
-        "g": 0.1506,
-        "dur": 0.3734,
-        "l": 0.1176
+        "g": 0.1381,
+        "dur": 0.3066,
+        "l": 0.1982
       },
       "llm": {
-        "coef": 8,
+        "coef": 10,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -5042,7 +5042,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 0,
+            "recog": 2,
             "available": true
           },
           {
@@ -5056,17 +5056,17 @@
     },
     {
       "rank": 82,
-      "name": "Jaromír Nohavica",
-      "qid": "Q942232",
-      "birth": 1953,
-      "desc": "český folkový písničkář, textař, libretista, zpěvák, skladatel a kytarista",
-      "title": "Jaromír_Nohavica",
-      "sitelinks": 19,
-      "composite": 639,
+      "name": "Václav Neckář",
+      "qid": "Q475090",
+      "birth": 1943,
+      "desc": "český zpěvák a herec",
+      "title": "Václav_Neckář",
+      "sitelinks": 17,
+      "composite": 642,
       "parts": {
-        "g": 0.0353,
-        "dur": 0.3742,
-        "l": 0.2296
+        "g": 0.0037,
+        "dur": 0.3984,
+        "l": 0.2397
       },
       "llm": {
         "coef": 10,
@@ -5118,17 +5118,17 @@
     },
     {
       "rank": 83,
-      "name": "Věra Jourová",
-      "qid": "Q12001809",
-      "birth": 1964,
-      "desc": "česká politička, podnikatelka, právnička a vysokoškolská pedagožka",
-      "title": "Věra_Jourová",
-      "sitelinks": 35,
+      "name": "Matěj Vydra",
+      "qid": "Q10735",
+      "birth": 1992,
+      "desc": "český fotbalista a fotbalový reprezentant",
+      "title": "Matěj_Vydra",
+      "sitelinks": 33,
       "composite": 637,
       "parts": {
-        "g": 0.1352,
-        "dur": 0.3043,
-        "l": 0.1974
+        "g": 0.1438,
+        "dur": 0.3651,
+        "l": 0.1285
       },
       "llm": {
         "coef": 10,
@@ -5180,17 +5180,17 @@
     },
     {
       "rank": 84,
-      "name": "Jiří Drahoš",
-      "qid": "Q12025103",
-      "birth": 1949,
-      "desc": "český chemik a politik",
-      "title": "Jiří_Drahoš",
-      "sitelinks": 20,
-      "composite": 635,
+      "name": "David Jarolím",
+      "qid": "Q155440",
+      "birth": 1979,
+      "desc": "český fotbalista a trenér",
+      "title": "David_Jarolím",
+      "sitelinks": 36,
+      "composite": 634,
       "parts": {
-        "g": 0.0665,
-        "dur": 0.3687,
-        "l": 0.2
+        "g": 0.164,
+        "dur": 0.3342,
+        "l": 0.1358
       },
       "llm": {
         "coef": 10,
@@ -5242,17 +5242,17 @@
     },
     {
       "rank": 85,
-      "name": "David Jarolím",
-      "qid": "Q155440",
+      "name": "Petra Němcová",
+      "qid": "Q235496",
       "birth": 1979,
-      "desc": "český fotbalista a trenér",
-      "title": "David_Jarolím",
-      "sitelinks": 36,
-      "composite": 633,
+      "desc": "česká modelka, filantropka a veganka",
+      "title": "Petra_Němcová",
+      "sitelinks": 32,
+      "composite": 634,
       "parts": {
-        "g": 0.1639,
-        "dur": 0.3334,
-        "l": 0.1354
+        "g": 0.1298,
+        "dur": 0.3389,
+        "l": 0.1654
       },
       "llm": {
         "coef": 10,
@@ -5304,17 +5304,17 @@
     },
     {
       "rank": 86,
-      "name": "Petra Němcová",
-      "qid": "Q235496",
-      "birth": 1979,
-      "desc": "česká modelka, filantropka a veganka",
-      "title": "Petra_Němcová",
-      "sitelinks": 32,
-      "composite": 629,
+      "name": "Jiří Drahoš",
+      "qid": "Q12025103",
+      "birth": 1949,
+      "desc": "český chemik a politik",
+      "title": "Jiří_Drahoš",
+      "sitelinks": 20,
+      "composite": 634,
       "parts": {
-        "g": 0.1281,
-        "dur": 0.3362,
-        "l": 0.1647
+        "g": 0.0655,
+        "dur": 0.3692,
+        "l": 0.1992
       },
       "llm": {
         "coef": 10,
@@ -5372,11 +5372,11 @@
       "desc": "český fotbalista a fotbalový reprezentant",
       "title": "Jiří_Jarošík",
       "sitelinks": 26,
-      "composite": 627,
+      "composite": 629,
       "parts": {
-        "g": 0.1199,
-        "dur": 0.3844,
-        "l": 0.1225
+        "g": 0.1211,
+        "dur": 0.3851,
+        "l": 0.1224
       },
       "llm": {
         "coef": 10,
@@ -5428,17 +5428,17 @@
     },
     {
       "rank": 88,
-      "name": "Ester Ledecká",
-      "qid": "Q12424417",
-      "birth": 1995,
-      "desc": "česká alpská lyžařka a snowboardistka",
-      "title": "Ester_Ledecká",
-      "sitelinks": 45,
-      "composite": 626,
+      "name": "Jan Hřebejk",
+      "qid": "Q1681872",
+      "birth": 1967,
+      "desc": "český filmový, televizní a divadelní režisér",
+      "title": "Jan_Hřebejk",
+      "sitelinks": 20,
+      "composite": 629,
       "parts": {
-        "g": 0.1363,
-        "dur": 0.2878,
-        "l": 0.2018
+        "g": 0.0583,
+        "dur": 0.3759,
+        "l": 0.1951
       },
       "llm": {
         "coef": 10,
@@ -5490,20 +5490,20 @@
     },
     {
       "rank": 89,
-      "name": "Helena Fibingerová",
-      "qid": "Q241057",
-      "birth": 1949,
-      "desc": "československá koulařka",
-      "title": "Helena_Fibingerová",
-      "sitelinks": 30,
-      "composite": 625,
+      "name": "Patrik Eliáš",
+      "qid": "Q283100",
+      "birth": 1976,
+      "desc": "český lední hokejista",
+      "title": "Patrik_Eliáš",
+      "sitelinks": 22,
+      "composite": 626,
       "parts": {
-        "g": 0.13,
-        "dur": 0.277,
-        "l": 0.2184
+        "g": 0.0888,
+        "dur": 0.2972,
+        "l": 0.2403
       },
       "llm": {
-        "coef": 8,
+        "coef": 10,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -5538,7 +5538,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 0,
+            "recog": 2,
             "available": true
           },
           {
@@ -5552,17 +5552,17 @@
     },
     {
       "rank": 90,
-      "name": "Tomáš Pekhart",
-      "qid": "Q313938",
-      "birth": 1989,
+      "name": "Milan Petržela",
+      "qid": "Q354623",
+      "birth": 1983,
       "desc": "český fotbalista a fotbalový reprezentant",
-      "title": "Tomáš_Pekhart",
-      "sitelinks": 34,
-      "composite": 624,
+      "title": "Milan_Petržela",
+      "sitelinks": 25,
+      "composite": 625,
       "parts": {
-        "g": 0.1493,
-        "dur": 0.3707,
-        "l": 0.1037
+        "g": 0.1128,
+        "dur": 0.3336,
+        "l": 0.1783
       },
       "llm": {
         "coef": 10,
@@ -5614,17 +5614,17 @@
     },
     {
       "rank": 91,
-      "name": "Tomáš Necid",
-      "qid": "Q299736",
-      "birth": 1989,
-      "desc": "český fotbalista a fotbalový reprezentant",
-      "title": "Tomáš_Necid",
-      "sitelinks": 43,
+      "name": "Ester Ledecká",
+      "qid": "Q12424417",
+      "birth": 1995,
+      "desc": "česká alpská lyžařka a snowboardistka",
+      "title": "Ester_Ledecká",
+      "sitelinks": 45,
       "composite": 623,
       "parts": {
-        "g": 0.1687,
-        "dur": 0.3467,
-        "l": 0.1072
+        "g": 0.1358,
+        "dur": 0.2868,
+        "l": 0.2002
       },
       "llm": {
         "coef": 10,
@@ -5676,17 +5676,17 @@
     },
     {
       "rank": 92,
-      "name": "Lucie Vondráčková",
-      "qid": "Q2569624",
-      "birth": 1980,
-      "desc": "česká dabérka, herečka, zpěvačka",
-      "title": "Lucie_Vondráčková",
-      "sitelinks": 21,
+      "name": "Tomáš Pekhart",
+      "qid": "Q313938",
+      "birth": 1989,
+      "desc": "český fotbalista a fotbalový reprezentant",
+      "title": "Tomáš_Pekhart",
+      "sitelinks": 34,
       "composite": 623,
       "parts": {
-        "g": 0.0684,
-        "dur": 0.3261,
-        "l": 0.2284
+        "g": 0.149,
+        "dur": 0.371,
+        "l": 0.1035
       },
       "llm": {
         "coef": 10,
@@ -5738,20 +5738,20 @@
     },
     {
       "rank": 93,
-      "name": "Patrik Eliáš",
-      "qid": "Q283100",
-      "birth": 1976,
-      "desc": "český lední hokejista",
-      "title": "Patrik_Eliáš",
-      "sitelinks": 22,
-      "composite": 622,
+      "name": "Helena Fibingerová",
+      "qid": "Q241057",
+      "birth": 1949,
+      "desc": "československá koulařka",
+      "title": "Helena_Fibingerová",
+      "sitelinks": 30,
+      "composite": 623,
       "parts": {
-        "g": 0.0935,
-        "dur": 0.2936,
-        "l": 0.2351
+        "g": 0.1297,
+        "dur": 0.2771,
+        "l": 0.2159
       },
       "llm": {
-        "coef": 10,
+        "coef": 8,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -5786,7 +5786,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 2,
+            "recog": 0,
             "available": true
           },
           {
@@ -5800,17 +5800,17 @@
     },
     {
       "rank": 94,
-      "name": "Iva Bittová",
-      "qid": "Q271706",
-      "birth": 1958,
-      "desc": "česká zpěvačka, houslistka a herečka",
-      "title": "Iva_Bittová",
-      "sitelinks": 17,
-      "composite": 620,
+      "name": "Adam Hložek",
+      "qid": "Q59782306",
+      "birth": 2002,
+      "desc": "český fotbalista",
+      "title": "Adam_Hložek",
+      "sitelinks": 38,
+      "composite": 622,
       "parts": {
-        "g": 0.008,
-        "dur": 0.4138,
-        "l": 0.1977
+        "g": 0.1573,
+        "dur": 0.2795,
+        "l": 0.1851
       },
       "llm": {
         "coef": 10,
@@ -5862,17 +5862,17 @@
     },
     {
       "rank": 95,
-      "name": "Radoslav Kováč",
-      "qid": "Q299604",
-      "birth": 1979,
-      "desc": "český fotbalista a fotbalový trenér",
-      "title": "Radoslav_Kováč",
-      "sitelinks": 35,
-      "composite": 618,
+      "name": "Lucie Vondráčková",
+      "qid": "Q2569624",
+      "birth": 1980,
+      "desc": "česká dabérka, herečka, zpěvačka",
+      "title": "Lucie_Vondráčková",
+      "sitelinks": 21,
+      "composite": 622,
       "parts": {
-        "g": 0.1253,
-        "dur": 0.3224,
-        "l": 0.1699
+        "g": 0.0676,
+        "dur": 0.3264,
+        "l": 0.2276
       },
       "llm": {
         "coef": 10,
@@ -5930,11 +5930,11 @@
       "desc": "český politik",
       "title": "Tomio_Okamura",
       "sitelinks": 23,
-      "composite": 618,
+      "composite": 621,
       "parts": {
-        "g": 0.0849,
-        "dur": 0.298,
-        "l": 0.2351
+        "g": 0.0867,
+        "dur": 0.2987,
+        "l": 0.2356
       },
       "llm": {
         "coef": 9,
@@ -5986,17 +5986,17 @@
     },
     {
       "rank": 97,
-      "name": "Jaromír Blažek",
-      "qid": "Q313178",
-      "birth": 1972,
-      "desc": "český fotbalový reprezentant, brankář",
-      "title": "Jaromír_Blažek",
-      "sitelinks": 31,
-      "composite": 617,
+      "name": "Barbora Špotáková",
+      "qid": "Q6419",
+      "birth": 1981,
+      "desc": "česká oštěpařka a vícebojařka",
+      "title": "Barbora_Špotáková",
+      "sitelinks": 39,
+      "composite": 619,
       "parts": {
-        "g": 0.1517,
-        "dur": 0.3393,
-        "l": 0.1261
+        "g": 0.1384,
+        "dur": 0.3043,
+        "l": 0.1759
       },
       "llm": {
         "coef": 10,
@@ -6048,17 +6048,17 @@
     },
     {
       "rank": 98,
-      "name": "Barbora Špotáková",
-      "qid": "Q6419",
-      "birth": 1981,
-      "desc": "česká oštěpařka a vícebojařka",
-      "title": "Barbora_Špotáková",
-      "sitelinks": 39,
-      "composite": 616,
+      "name": "Kateřina Siniaková",
+      "qid": "Q3720044",
+      "birth": 1996,
+      "desc": "česká tenistka",
+      "title": "Kateřina_Siniaková",
+      "sitelinks": 36,
+      "composite": 619,
       "parts": {
-        "g": 0.138,
-        "dur": 0.3033,
-        "l": 0.1745
+        "g": 0.1384,
+        "dur": 0.2528,
+        "l": 0.2281
       },
       "llm": {
         "coef": 10,
@@ -6110,17 +6110,17 @@
     },
     {
       "rank": 99,
-      "name": "Tomáš Řepka",
-      "qid": "Q706379",
-      "birth": 1974,
-      "desc": "český fotbalista a fotbalový reprezentant",
-      "title": "Tomáš_Řepka",
-      "sitelinks": 20,
-      "composite": 616,
+      "name": "Radoslav Kováč",
+      "qid": "Q299604",
+      "birth": 1979,
+      "desc": "český fotbalista a fotbalový trenér",
+      "title": "Radoslav_Kováč",
+      "sitelinks": 35,
+      "composite": 619,
       "parts": {
-        "g": 0.054,
-        "dur": 0.3451,
-        "l": 0.2165
+        "g": 0.1254,
+        "dur": 0.3234,
+        "l": 0.17
       },
       "llm": {
         "coef": 10,
@@ -6172,17 +6172,17 @@
     },
     {
       "rank": 100,
-      "name": "Jan Hřebejk",
-      "qid": "Q1681872",
-      "birth": 1967,
-      "desc": "český filmový, televizní a divadelní režisér",
-      "title": "Jan_Hřebejk",
-      "sitelinks": 20,
-      "composite": 614,
+      "name": "Tomáš Necid",
+      "qid": "Q299736",
+      "birth": 1989,
+      "desc": "český fotbalista a fotbalový reprezentant",
+      "title": "Tomáš_Necid",
+      "sitelinks": 43,
+      "composite": 618,
       "parts": {
-        "g": 0.0511,
-        "dur": 0.3715,
-        "l": 0.1913
+        "g": 0.1683,
+        "dur": 0.3467,
+        "l": 0.1033
       },
       "llm": {
         "coef": 10,
@@ -6234,17 +6234,17 @@
     },
     {
       "rank": 101,
-      "name": "Milan Petržela",
-      "qid": "Q354623",
-      "birth": 1983,
-      "desc": "český fotbalista a fotbalový reprezentant",
-      "title": "Milan_Petržela",
-      "sitelinks": 25,
-      "composite": 613,
+      "name": "Jaromír Blažek",
+      "qid": "Q313178",
+      "birth": 1972,
+      "desc": "český fotbalový reprezentant, brankář",
+      "title": "Jaromír_Blažek",
+      "sitelinks": 31,
+      "composite": 617,
       "parts": {
-        "g": 0.1074,
-        "dur": 0.329,
-        "l": 0.1768
+        "g": 0.1514,
+        "dur": 0.3402,
+        "l": 0.1256
       },
       "llm": {
         "coef": 10,
@@ -6296,17 +6296,17 @@
     },
     {
       "rank": 102,
-      "name": "Matěj Vydra",
-      "qid": "Q10735",
-      "birth": 1992,
-      "desc": "český fotbalista a fotbalový reprezentant",
-      "title": "Matěj_Vydra",
-      "sitelinks": 33,
-      "composite": 612,
+      "name": "Tomáš Satoranský",
+      "qid": "Q966111",
+      "birth": 1991,
+      "desc": "český basketbalista",
+      "title": "Tomáš_Satoranský",
+      "sitelinks": 31,
+      "composite": 615,
       "parts": {
-        "g": 0.1402,
-        "dur": 0.3559,
-        "l": 0.1158
+        "g": 0.1276,
+        "dur": 0.3036,
+        "l": 0.1838
       },
       "llm": {
         "coef": 10,
@@ -6358,20 +6358,20 @@
     },
     {
       "rank": 103,
-      "name": "Markéta Irglová",
-      "qid": "Q235737",
-      "birth": 1988,
-      "desc": "česká skladatelka, zpěvačka a herečka",
-      "title": "Markéta_Irglová",
-      "sitelinks": 30,
-      "composite": 612,
+      "name": "Tomáš Řepka",
+      "qid": "Q706379",
+      "birth": 1974,
+      "desc": "český fotbalista a fotbalový reprezentant",
+      "title": "Tomáš_Řepka",
+      "sitelinks": 20,
+      "composite": 615,
       "parts": {
-        "g": 0.1042,
-        "dur": 0.348,
-        "l": 0.1598
+        "g": 0.0519,
+        "dur": 0.3461,
+        "l": 0.2167
       },
       "llm": {
-        "coef": 9,
+        "coef": 10,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -6406,7 +6406,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 1,
+            "recog": 2,
             "available": true
           },
           {
@@ -6420,20 +6420,20 @@
     },
     {
       "rank": 104,
-      "name": "Pavel Horváth",
-      "qid": "Q31377",
-      "birth": 1975,
-      "desc": "český fotbalista a fotbalový reprezentant",
-      "title": "Pavel_Horváth",
-      "sitelinks": 45,
-      "composite": 611,
+      "name": "Jan Fischer",
+      "qid": "Q193675",
+      "birth": 1951,
+      "desc": "český politik a ekonom",
+      "title": "Jan_Fischer",
+      "sitelinks": 49,
+      "composite": 613,
       "parts": {
-        "g": 0.137,
-        "dur": 0.2812,
-        "l": 0.1923
+        "g": 0.1643,
+        "dur": 0.2505,
+        "l": 0.1986
       },
       "llm": {
-        "coef": 8,
+        "coef": 10,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -6468,7 +6468,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 0,
+            "recog": 2,
             "available": true
           },
           {
@@ -6482,17 +6482,17 @@
     },
     {
       "rank": 105,
-      "name": "Jakub Jankto",
-      "qid": "Q17487711",
-      "birth": 1996,
-      "desc": "český fotbalista",
-      "title": "Jakub_Jankto",
-      "sitelinks": 35,
-      "composite": 609,
+      "name": "Iva Bittová",
+      "qid": "Q271706",
+      "birth": 1958,
+      "desc": "česká zpěvačka, houslistka a herečka",
+      "title": "Iva_Bittová",
+      "sitelinks": 17,
+      "composite": 613,
       "parts": {
-        "g": 0.1425,
-        "dur": 0.3442,
-        "l": 0.1227
+        "g": 0.0017,
+        "dur": 0.4138,
+        "l": 0.1972
       },
       "llm": {
         "coef": 10,
@@ -6544,20 +6544,20 @@
     },
     {
       "rank": 106,
-      "name": "Jan Fischer",
-      "qid": "Q193675",
-      "birth": 1951,
-      "desc": "český politik a ekonom",
-      "title": "Jan_Fischer",
-      "sitelinks": 49,
-      "composite": 608,
+      "name": "Pavel Horváth",
+      "qid": "Q31377",
+      "birth": 1975,
+      "desc": "český fotbalista a fotbalový reprezentant",
+      "title": "Pavel_Horváth",
+      "sitelinks": 45,
+      "composite": 611,
       "parts": {
-        "g": 0.1633,
-        "dur": 0.2482,
-        "l": 0.1963
+        "g": 0.137,
+        "dur": 0.2812,
+        "l": 0.1932
       },
       "llm": {
-        "coef": 10,
+        "coef": 8,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -6592,7 +6592,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 2,
+            "recog": 0,
             "available": true
           },
           {
@@ -6606,20 +6606,20 @@
     },
     {
       "rank": 107,
-      "name": "Kateřina Siniaková",
-      "qid": "Q3720044",
-      "birth": 1996,
-      "desc": "česká tenistka",
-      "title": "Kateřina_Siniaková",
-      "sitelinks": 36,
-      "composite": 608,
+      "name": "Markéta Irglová",
+      "qid": "Q235737",
+      "birth": 1988,
+      "desc": "česká skladatelka, zpěvačka a herečka",
+      "title": "Markéta_Irglová",
+      "sitelinks": 30,
+      "composite": 611,
       "parts": {
-        "g": 0.1357,
-        "dur": 0.249,
-        "l": 0.2233
+        "g": 0.1047,
+        "dur": 0.3477,
+        "l": 0.1588
       },
       "llm": {
-        "coef": 10,
+        "coef": 9,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -6654,7 +6654,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 2,
+            "recog": 1,
             "available": true
           },
           {
@@ -6668,17 +6668,17 @@
     },
     {
       "rank": 108,
-      "name": "Antonín Barák",
-      "qid": "Q21293144",
-      "birth": 1994,
-      "desc": "český fotbalista",
-      "title": "Antonín_Barák",
-      "sitelinks": 33,
-      "composite": 608,
+      "name": "Barbora Strýcová",
+      "qid": "Q230353",
+      "birth": 1986,
+      "desc": "česká olympionička a tenistka",
+      "title": "Barbora_Strýcová",
+      "sitelinks": 39,
+      "composite": 610,
       "parts": {
-        "g": 0.1613,
-        "dur": 0.2932,
-        "l": 0.1535
+        "g": 0.1476,
+        "dur": 0.2529,
+        "l": 0.209
       },
       "llm": {
         "coef": 10,
@@ -6736,11 +6736,11 @@
       "desc": "český fotbalista",
       "title": "Tomáš_Kalas",
       "sitelinks": 35,
-      "composite": 607,
+      "composite": 608,
       "parts": {
-        "g": 0.1534,
-        "dur": 0.3727,
-        "l": 0.0814
+        "g": 0.1541,
+        "dur": 0.3731,
+        "l": 0.0808
       },
       "llm": {
         "coef": 10,
@@ -6792,17 +6792,17 @@
     },
     {
       "rank": 110,
-      "name": "Barbora Strýcová",
-      "qid": "Q230353",
-      "birth": 1986,
-      "desc": "česká olympionička a tenistka",
-      "title": "Barbora_Strýcová",
-      "sitelinks": 39,
-      "composite": 606,
+      "name": "Marta Jandová",
+      "qid": "Q470233",
+      "birth": 1974,
+      "desc": "česká zpěvačka a herečka",
+      "title": "Marta_Jandová",
+      "sitelinks": 29,
+      "composite": 607,
       "parts": {
-        "g": 0.1465,
-        "dur": 0.2515,
-        "l": 0.2084
+        "g": 0.1046,
+        "dur": 0.3064,
+        "l": 0.1957
       },
       "llm": {
         "coef": 10,
@@ -6854,17 +6854,17 @@
     },
     {
       "rank": 111,
-      "name": "Adam Hložek",
-      "qid": "Q59782306",
-      "birth": 2002,
-      "desc": "český fotbalista",
-      "title": "Adam_Hložek",
-      "sitelinks": 38,
-      "composite": 606,
+      "name": "Michal Kadlec",
+      "qid": "Q294990",
+      "birth": 1984,
+      "desc": "český fotbalista a fotbalový reprezentant",
+      "title": "Michal_Kadlec",
+      "sitelinks": 43,
+      "composite": 604,
       "parts": {
-        "g": 0.1544,
-        "dur": 0.2737,
-        "l": 0.1775
+        "g": 0.1679,
+        "dur": 0.3115,
+        "l": 0.1248
       },
       "llm": {
         "coef": 10,
@@ -6916,17 +6916,17 @@
     },
     {
       "rank": 112,
-      "name": "Marta Jandová",
-      "qid": "Q470233",
-      "birth": 1974,
-      "desc": "česká zpěvačka a herečka",
-      "title": "Marta_Jandová",
-      "sitelinks": 29,
-      "composite": 604,
+      "name": "Jakub Jankto",
+      "qid": "Q17487711",
+      "birth": 1996,
+      "desc": "český fotbalista",
+      "title": "Jakub_Jankto",
+      "sitelinks": 35,
+      "composite": 603,
       "parts": {
-        "g": 0.1045,
-        "dur": 0.3054,
-        "l": 0.1937
+        "g": 0.1418,
+        "dur": 0.3432,
+        "l": 0.1177
       },
       "llm": {
         "coef": 10,
@@ -6978,17 +6978,17 @@
     },
     {
       "rank": 113,
-      "name": "Jiří Štajner",
-      "qid": "Q241932",
-      "birth": 1976,
-      "desc": "český fotbalista a fotbalový reprezentant",
-      "title": "Jiří_Štajner",
-      "sitelinks": 25,
+      "name": "Antonín Barák",
+      "qid": "Q21293144",
+      "birth": 1994,
+      "desc": "český fotbalista",
+      "title": "Antonín_Barák",
+      "sitelinks": 33,
       "composite": 603,
       "parts": {
-        "g": 0.1153,
-        "dur": 0.3854,
-        "l": 0.1027
+        "g": 0.1606,
+        "dur": 0.2941,
+        "l": 0.1488
       },
       "llm": {
         "coef": 10,
@@ -7040,17 +7040,17 @@
     },
     {
       "rank": 114,
-      "name": "Michal Kadlec",
-      "qid": "Q294990",
-      "birth": 1984,
+      "name": "Jiří Štajner",
+      "qid": "Q241932",
+      "birth": 1976,
       "desc": "český fotbalista a fotbalový reprezentant",
-      "title": "Michal_Kadlec",
-      "sitelinks": 43,
-      "composite": 601,
+      "title": "Jiří_Štajner",
+      "sitelinks": 25,
+      "composite": 603,
       "parts": {
-        "g": 0.1676,
-        "dur": 0.309,
-        "l": 0.1243
+        "g": 0.1165,
+        "dur": 0.3856,
+        "l": 0.101
       },
       "llm": {
         "coef": 10,
@@ -7108,11 +7108,11 @@
       "desc": "český basketbalista",
       "title": "Jan_Veselý_(basketbalista)",
       "sitelinks": 32,
-      "composite": 601,
+      "composite": 602,
       "parts": {
-        "g": 0.1504,
-        "dur": 0.3233,
-        "l": 0.1271
+        "g": 0.1511,
+        "dur": 0.3246,
+        "l": 0.1267
       },
       "llm": {
         "coef": 10,
@@ -7170,11 +7170,11 @@
       "desc": "český fotbalista",
       "title": "Vladimír_Darida",
       "sitelinks": 44,
-      "composite": 598,
+      "composite": 601,
       "parts": {
-        "g": 0.1499,
-        "dur": 0.2744,
-        "l": 0.1737
+        "g": 0.1498,
+        "dur": 0.2754,
+        "l": 0.1754
       },
       "llm": {
         "coef": 10,
@@ -7226,17 +7226,17 @@
     },
     {
       "rank": 117,
-      "name": "Roman Hubník",
-      "qid": "Q313952",
-      "birth": 1984,
-      "desc": "český fotbalista",
-      "title": "Roman_Hubník",
-      "sitelinks": 33,
+      "name": "Helena Suková",
+      "qid": "Q229151",
+      "birth": 1965,
+      "desc": "česká tenistka a psycholožka",
+      "title": "Helena_Suková",
+      "sitelinks": 37,
       "composite": 597,
       "parts": {
-        "g": 0.1468,
-        "dur": 0.3573,
-        "l": 0.0932
+        "g": 0.1304,
+        "dur": 0.3186,
+        "l": 0.1484
       },
       "llm": {
         "coef": 10,
@@ -7288,25 +7288,25 @@
     },
     {
       "rank": 118,
-      "name": "Nessa Devil",
-      "qid": "Q58737",
-      "birth": 1988,
-      "desc": "česká pornoherečka",
-      "title": "Nessa_Devil",
-      "sitelinks": 18,
-      "composite": 595,
+      "name": "Milan Hnilička",
+      "qid": "Q1934256",
+      "birth": 1973,
+      "desc": "český hokejový brankář a politik",
+      "title": "Milan_Hnilička",
+      "sitelinks": 19,
+      "composite": 596,
       "parts": {
-        "g": 0.0423,
-        "dur": 0.3428,
-        "l": 0.2098
+        "g": 0.0501,
+        "dur": 0.3838,
+        "l": 0.1626
       },
       "llm": {
-        "coef": 7,
+        "coef": 10,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
             "tier": "strop",
-            "recog": 0,
+            "recog": 2,
             "available": true
           },
           {
@@ -7324,7 +7324,7 @@
           {
             "model": "deepseek/deepseek-v4-flash",
             "tier": "střed",
-            "recog": 0,
+            "recog": 2,
             "available": true
           },
           {
@@ -7336,7 +7336,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 1,
+            "recog": 2,
             "available": true
           },
           {
@@ -7350,17 +7350,17 @@
     },
     {
       "rank": 119,
-      "name": "Taťána Kuchařová",
-      "qid": "Q153431",
-      "birth": 1987,
-      "desc": "česká MISS ČR, herečka a modelka",
-      "title": "Taťána_Kuchařová",
-      "sitelinks": 28,
-      "composite": 592,
+      "name": "Vratislav Lokvenc",
+      "qid": "Q315791",
+      "birth": 1973,
+      "desc": "český fotbalista a fotbalový reprezentant",
+      "title": "Vratislav_Lokvenc",
+      "sitelinks": 35,
+      "composite": 595,
       "parts": {
-        "g": 0.1268,
-        "dur": 0.2168,
-        "l": 0.2482
+        "g": 0.1636,
+        "dur": 0.3013,
+        "l": 0.1298
       },
       "llm": {
         "coef": 10,
@@ -7412,17 +7412,17 @@
     },
     {
       "rank": 120,
-      "name": "Vratislav Lokvenc",
-      "qid": "Q315791",
-      "birth": 1973,
-      "desc": "český fotbalista a fotbalový reprezentant",
-      "title": "Vratislav_Lokvenc",
-      "sitelinks": 35,
-      "composite": 591,
+      "name": "Roman Hubník",
+      "qid": "Q313952",
+      "birth": 1984,
+      "desc": "český fotbalista",
+      "title": "Roman_Hubník",
+      "sitelinks": 33,
+      "composite": 593,
       "parts": {
-        "g": 0.1643,
-        "dur": 0.2996,
-        "l": 0.1276
+        "g": 0.1454,
+        "dur": 0.3555,
+        "l": 0.0921
       },
       "llm": {
         "coef": 10,
@@ -7474,25 +7474,25 @@
     },
     {
       "rank": 121,
-      "name": "Gabriela Soukalová",
-      "qid": "Q771410",
-      "birth": 1989,
-      "desc": "česká biatlonistka a moderátorka",
-      "title": "Gabriela_Soukalová",
-      "sitelinks": 34,
-      "composite": 590,
+      "name": "Nessa Devil",
+      "qid": "Q58737",
+      "birth": 1988,
+      "desc": "česká pornoherečka",
+      "title": "Nessa_Devil",
+      "sitelinks": 18,
+      "composite": 592,
       "parts": {
-        "g": 0.1236,
-        "dur": 0.2508,
-        "l": 0.2156
+        "g": 0.0419,
+        "dur": 0.3426,
+        "l": 0.2078
       },
       "llm": {
-        "coef": 10,
+        "coef": 7,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
             "tier": "strop",
-            "recog": 2,
+            "recog": 0,
             "available": true
           },
           {
@@ -7510,7 +7510,7 @@
           {
             "model": "deepseek/deepseek-v4-flash",
             "tier": "střed",
-            "recog": 2,
+            "recog": 0,
             "available": true
           },
           {
@@ -7522,7 +7522,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 2,
+            "recog": 1,
             "available": true
           },
           {
@@ -7544,9 +7544,9 @@
       "sitelinks": 33,
       "composite": 590,
       "parts": {
-        "g": 0.1517,
-        "dur": 0.3999,
-        "l": 0.0383
+        "g": 0.1509,
+        "dur": 0.4017,
+        "l": 0.0379
       },
       "llm": {
         "coef": 10,
@@ -7598,25 +7598,25 @@
     },
     {
       "rank": 123,
-      "name": "Jan Laštůvka",
-      "qid": "Q314126",
-      "birth": 1982,
-      "desc": "český fotbalista a fotbalový reprezentant",
-      "title": "Jan_Laštůvka",
-      "sitelinks": 31,
-      "composite": 589,
+      "name": "Taťána Kuchařová",
+      "qid": "Q153431",
+      "birth": 1987,
+      "desc": "česká MISS ČR, herečka a modelka",
+      "title": "Taťána_Kuchařová",
+      "sitelinks": 28,
+      "composite": 590,
       "parts": {
-        "g": 0.1508,
-        "dur": 0.3646,
-        "l": 0.0732
+        "g": 0.1244,
+        "dur": 0.2178,
+        "l": 0.2474
       },
       "llm": {
-        "coef": 7,
+        "coef": 10,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
             "tier": "strop",
-            "recog": 0,
+            "recog": 2,
             "available": true
           },
           {
@@ -7646,7 +7646,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 0,
+            "recog": 2,
             "available": true
           },
           {
@@ -7660,17 +7660,17 @@
     },
     {
       "rank": 124,
-      "name": "David Pastrňák",
-      "qid": "Q16224594",
-      "birth": 1996,
-      "desc": "český hokejový útočník",
-      "title": "David_Pastrňák",
-      "sitelinks": 26,
-      "composite": 588,
+      "name": "Gabriela Soukalová",
+      "qid": "Q771410",
+      "birth": 1989,
+      "desc": "česká biatlonistka a moderátorka",
+      "title": "Gabriela_Soukalová",
+      "sitelinks": 34,
+      "composite": 589,
       "parts": {
-        "g": 0.0928,
-        "dur": 0.2838,
-        "l": 0.2116
+        "g": 0.1233,
+        "dur": 0.2514,
+        "l": 0.2146
       },
       "llm": {
         "coef": 10,
@@ -7722,17 +7722,17 @@
     },
     {
       "rank": 125,
-      "name": "Milan Hnilička",
-      "qid": "Q1934256",
-      "birth": 1973,
-      "desc": "český hokejový brankář a politik",
-      "title": "Milan_Hnilička",
-      "sitelinks": 19,
-      "composite": 588,
+      "name": "David Pastrňák",
+      "qid": "Q16224594",
+      "birth": 1996,
+      "desc": "český hokejový útočník",
+      "title": "David_Pastrňák",
+      "sitelinks": 26,
+      "composite": 589,
       "parts": {
-        "g": 0.0463,
-        "dur": 0.3808,
-        "l": 0.1607
+        "g": 0.0941,
+        "dur": 0.2833,
+        "l": 0.2112
       },
       "llm": {
         "coef": 10,
@@ -7784,25 +7784,25 @@
     },
     {
       "rank": 126,
-      "name": "Helena Suková",
-      "qid": "Q229151",
-      "birth": 1965,
-      "desc": "česká tenistka a psycholožka",
-      "title": "Helena_Suková",
-      "sitelinks": 37,
-      "composite": 587,
+      "name": "Jan Laštůvka",
+      "qid": "Q314126",
+      "birth": 1982,
+      "desc": "český fotbalista a fotbalový reprezentant",
+      "title": "Jan_Laštůvka",
+      "sitelinks": 31,
+      "composite": 588,
       "parts": {
-        "g": 0.1285,
-        "dur": 0.3155,
-        "l": 0.1433
+        "g": 0.1506,
+        "dur": 0.3651,
+        "l": 0.0721
       },
       "llm": {
-        "coef": 10,
+        "coef": 7,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
             "tier": "strop",
-            "recog": 2,
+            "recog": 0,
             "available": true
           },
           {
@@ -7832,7 +7832,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 2,
+            "recog": 0,
             "available": true
           },
           {
@@ -7846,17 +7846,17 @@
     },
     {
       "rank": 127,
-      "name": "Klára Issová",
-      "qid": "Q299394",
-      "birth": 1979,
-      "desc": "česká herečka a dabérka",
-      "title": "Klára_Issová",
-      "sitelinks": 17,
-      "composite": 587,
+      "name": "Michal Ajvaz",
+      "qid": "Q712079",
+      "birth": 1949,
+      "desc": "český překladatel a romanopisec",
+      "title": "Michal_Ajvaz",
+      "sitelinks": 19,
+      "composite": 584,
       "parts": {
-        "g": 0.0082,
-        "dur": 0.3477,
-        "l": 0.2313
+        "g": 0.0465,
+        "dur": 0.4474,
+        "l": 0.0899
       },
       "llm": {
         "coef": 10,
@@ -7908,17 +7908,17 @@
     },
     {
       "rank": 128,
-      "name": "David Navara",
-      "qid": "Q465524",
-      "birth": 1985,
-      "desc": "český šachista",
-      "title": "David_Navara",
-      "sitelinks": 30,
-      "composite": 584,
+      "name": "Klára Issová",
+      "qid": "Q299394",
+      "birth": 1979,
+      "desc": "česká herečka a dabérka",
+      "title": "Klára_Issová",
+      "sitelinks": 17,
+      "composite": 583,
       "parts": {
-        "g": 0.1317,
-        "dur": 0.2843,
-        "l": 0.1678
+        "g": 0.0026,
+        "dur": 0.3488,
+        "l": 0.232
       },
       "llm": {
         "coef": 10,
@@ -7970,17 +7970,17 @@
     },
     {
       "rank": 129,
-      "name": "Michal Ajvaz",
-      "qid": "Q712079",
-      "birth": 1949,
-      "desc": "český překladatel a romanopisec",
-      "title": "Michal_Ajvaz",
-      "sitelinks": 19,
-      "composite": 580,
+      "name": "Michal Bílek",
+      "qid": "Q380115",
+      "birth": 1965,
+      "desc": "český fotbalista, fotbalový reprezentant a fotbalový trenér",
+      "title": "Michal_Bílek",
+      "sitelinks": 28,
+      "composite": 582,
       "parts": {
-        "g": 0.0452,
-        "dur": 0.4458,
-        "l": 0.089
+        "g": 0.1257,
+        "dur": 0.2927,
+        "l": 0.1635
       },
       "llm": {
         "coef": 10,
@@ -8038,11 +8038,11 @@
       "desc": "český fotbalista a reprezentant",
       "title": "Petr_Jiráček",
       "sitelinks": 44,
-      "composite": 578,
+      "composite": 581,
       "parts": {
-        "g": 0.1792,
-        "dur": 0.3022,
-        "l": 0.097
+        "g": 0.1807,
+        "dur": 0.304,
+        "l": 0.0962
       },
       "llm": {
         "coef": 8,
@@ -8094,17 +8094,17 @@
     },
     {
       "rank": 131,
-      "name": "Barbora Krejčíková",
-      "qid": "Q11052500",
-      "birth": 1995,
-      "desc": "česká tenistka",
-      "title": "Barbora_Krejčíková",
-      "sitelinks": 44,
-      "composite": 578,
+      "name": "David Navara",
+      "qid": "Q465524",
+      "birth": 1985,
+      "desc": "český šachista",
+      "title": "David_Navara",
+      "sitelinks": 30,
+      "composite": 581,
       "parts": {
-        "g": 0.1369,
-        "dur": 0.255,
-        "l": 0.1862
+        "g": 0.1297,
+        "dur": 0.2854,
+        "l": 0.1664
       },
       "llm": {
         "coef": 10,
@@ -8162,11 +8162,11 @@
       "desc": "slovenská pornoherečka a režisérka",
       "title": "Nikita_Denise",
       "sitelinks": 25,
-      "composite": 578,
+      "composite": 580,
       "parts": {
-        "g": 0.1173,
-        "dur": 0.3991,
-        "l": 0.0616
+        "g": 0.1187,
+        "dur": 0.3998,
+        "l": 0.0611
       },
       "llm": {
         "coef": 5,
@@ -8218,79 +8218,17 @@
     },
     {
       "rank": 133,
-      "name": "Tereza Kerndlová",
-      "qid": "Q203446",
-      "birth": 1986,
-      "desc": "česká zpěvačka",
-      "title": "Tereza_Kerndlová",
-      "sitelinks": 27,
+      "name": "Barbora Krejčíková",
+      "qid": "Q11052500",
+      "birth": 1995,
+      "desc": "česká tenistka",
+      "title": "Barbora_Krejčíková",
+      "sitelinks": 44,
       "composite": 577,
       "parts": {
-        "g": 0.1073,
-        "dur": 0.2553,
-        "l": 0.214
-      },
-      "llm": {
-        "coef": 8,
-        "models": [
-          {
-            "model": "anthropic/claude-opus-4.8",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.5",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemini-3.1-pro-preview",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "deepseek/deepseek-v4-flash",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.4-mini",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemma-3-12b-it",
-            "tier": "sklep",
-            "recog": 0,
-            "available": true
-          },
-          {
-            "model": "mistralai/mistral-small-2603",
-            "tier": "sklep",
-            "recog": 2,
-            "available": true
-          }
-        ]
-      }
-    },
-    {
-      "rank": 134,
-      "name": "Petr Korda",
-      "qid": "Q312717",
-      "birth": 1968,
-      "desc": "český tenisový trenér a tenista",
-      "title": "Petr_Korda",
-      "sitelinks": 37,
-      "composite": 574,
-      "parts": {
-        "g": 0.1642,
-        "dur": 0.2105,
-        "l": 0.1992
+        "g": 0.1373,
+        "dur": 0.2559,
+        "l": 0.1842
       },
       "llm": {
         "coef": 10,
@@ -8341,18 +8279,80 @@
       }
     },
     {
-      "rank": 135,
-      "name": "Ivan Hašek",
-      "qid": "Q31376",
-      "birth": 1963,
-      "desc": "český fotbalista, fotbalový reprezentant, fotbalový trenér a sportovní funkcionář",
-      "title": "Ivan_Hašek",
-      "sitelinks": 49,
-      "composite": 573,
+      "rank": 134,
+      "name": "Tomáš Hübschman",
+      "qid": "Q299717",
+      "birth": 1981,
+      "desc": "český fotbalista a fotbalový reprezentant",
+      "title": "Tomáš_Hübschman",
+      "sitelinks": 39,
+      "composite": 577,
       "parts": {
-        "g": 0.15,
-        "dur": 0.2606,
-        "l": 0.1627
+        "g": 0.1547,
+        "dur": 0.3312,
+        "l": 0.0908
+      },
+      "llm": {
+        "coef": 8,
+        "models": [
+          {
+            "model": "anthropic/claude-opus-4.8",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.5",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemini-3.1-pro-preview",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "deepseek/deepseek-v4-flash",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.4-mini",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemma-3-12b-it",
+            "tier": "sklep",
+            "recog": 0,
+            "available": true
+          },
+          {
+            "model": "mistralai/mistral-small-2603",
+            "tier": "sklep",
+            "recog": 2,
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "rank": 135,
+      "name": "Libor Kozák",
+      "qid": "Q175989",
+      "birth": 1989,
+      "desc": "český fotbalista a fotbalový reprezentant",
+      "title": "Libor_Kozák",
+      "sitelinks": 30,
+      "composite": 575,
+      "parts": {
+        "g": 0.1285,
+        "dur": 0.3448,
+        "l": 0.1014
       },
       "llm": {
         "coef": 10,
@@ -8404,20 +8404,20 @@
     },
     {
       "rank": 136,
-      "name": "Mikolas Josef",
-      "qid": "Q43571872",
-      "birth": 1995,
-      "desc": "český zpěvák",
-      "title": "Mikolas_Josef",
-      "sitelinks": 32,
-      "composite": 573,
+      "name": "Tereza Kerndlová",
+      "qid": "Q203446",
+      "birth": 1986,
+      "desc": "česká zpěvačka",
+      "title": "Tereza_Kerndlová",
+      "sitelinks": 27,
+      "composite": 574,
       "parts": {
-        "g": 0.1274,
-        "dur": 0.2778,
-        "l": 0.1682
+        "g": 0.1071,
+        "dur": 0.2553,
+        "l": 0.212
       },
       "llm": {
-        "coef": 10,
+        "coef": 8,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -8452,7 +8452,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 2,
+            "recog": 0,
             "available": true
           },
           {
@@ -8466,17 +8466,17 @@
     },
     {
       "rank": 137,
-      "name": "Libor Kozák",
-      "qid": "Q175989",
-      "birth": 1989,
-      "desc": "český fotbalista a fotbalový reprezentant",
-      "title": "Libor_Kozák",
-      "sitelinks": 30,
+      "name": "Petr Korda",
+      "qid": "Q312717",
+      "birth": 1968,
+      "desc": "český tenisový trenér a tenista",
+      "title": "Petr_Korda",
+      "sitelinks": 37,
       "composite": 573,
       "parts": {
-        "g": 0.1281,
-        "dur": 0.3438,
-        "l": 0.1012
+        "g": 0.1623,
+        "dur": 0.2112,
+        "l": 0.1992
       },
       "llm": {
         "coef": 10,
@@ -8528,17 +8528,17 @@
     },
     {
       "rank": 138,
-      "name": "Michal Bílek",
-      "qid": "Q380115",
-      "birth": 1965,
-      "desc": "český fotbalista, fotbalový reprezentant a fotbalový trenér",
-      "title": "Michal_Bílek",
-      "sitelinks": 28,
-      "composite": 573,
+      "name": "Lucie Šafářová",
+      "qid": "Q228989",
+      "birth": 1987,
+      "desc": "česká tenistka",
+      "title": "Lucie_Šafářová",
+      "sitelinks": 41,
+      "composite": 571,
       "parts": {
-        "g": 0.1234,
-        "dur": 0.2899,
-        "l": 0.1595
+        "g": 0.1382,
+        "dur": 0.2503,
+        "l": 0.1824
       },
       "llm": {
         "coef": 10,
@@ -8590,17 +8590,17 @@
     },
     {
       "rank": 139,
-      "name": "Markéta Vondroušová",
-      "qid": "Q18918709",
-      "birth": 1999,
-      "desc": "česká tenistka",
-      "title": "Markéta_Vondroušová",
-      "sitelinks": 44,
-      "composite": 572,
+      "name": "Ivan Hašek",
+      "qid": "Q31376",
+      "birth": 1963,
+      "desc": "český fotbalista, fotbalový reprezentant, fotbalový trenér a sportovní funkcionář",
+      "title": "Ivan_Hašek",
+      "sitelinks": 49,
+      "composite": 570,
       "parts": {
-        "g": 0.1503,
-        "dur": 0.2217,
-        "l": 0.2002
+        "g": 0.1494,
+        "dur": 0.2602,
+        "l": 0.1607
       },
       "llm": {
         "coef": 10,
@@ -8652,636 +8652,16 @@
     },
     {
       "rank": 140,
-      "name": "Lucie Šafářová",
-      "qid": "Q228989",
-      "birth": 1987,
-      "desc": "česká tenistka",
-      "title": "Lucie_Šafářová",
-      "sitelinks": 41,
-      "composite": 572,
+      "name": "Mikolas Josef",
+      "qid": "Q43571872",
+      "birth": 1995,
+      "desc": "český zpěvák",
+      "title": "Mikolas_Josef",
+      "sitelinks": 32,
+      "composite": 570,
       "parts": {
-        "g": 0.138,
-        "dur": 0.2499,
-        "l": 0.184
-      },
-      "llm": {
-        "coef": 10,
-        "models": [
-          {
-            "model": "anthropic/claude-opus-4.8",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.5",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemini-3.1-pro-preview",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "deepseek/deepseek-v4-flash",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.4-mini",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemma-3-12b-it",
-            "tier": "sklep",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "mistralai/mistral-small-2603",
-            "tier": "sklep",
-            "recog": 2,
-            "available": true
-          }
-        ]
-      }
-    },
-    {
-      "rank": 141,
-      "name": "Tomáš Hübschman",
-      "qid": "Q299717",
-      "birth": 1981,
-      "desc": "český fotbalista a fotbalový reprezentant",
-      "title": "Tomáš_Hübschman",
-      "sitelinks": 39,
-      "composite": 568,
-      "parts": {
-        "g": 0.1532,
-        "dur": 0.3273,
-        "l": 0.0877
-      },
-      "llm": {
-        "coef": 8,
-        "models": [
-          {
-            "model": "anthropic/claude-opus-4.8",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.5",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemini-3.1-pro-preview",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "deepseek/deepseek-v4-flash",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.4-mini",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemma-3-12b-it",
-            "tier": "sklep",
-            "recog": 0,
-            "available": true
-          },
-          {
-            "model": "mistralai/mistral-small-2603",
-            "tier": "sklep",
-            "recog": 2,
-            "available": true
-          }
-        ]
-      }
-    },
-    {
-      "rank": 142,
-      "name": "Václav Kadlec",
-      "qid": "Q718443",
-      "birth": 1992,
-      "desc": "český fotbalista",
-      "title": "Václav_Kadlec_(fotbalista)",
-      "sitelinks": 25,
-      "composite": 568,
-      "parts": {
-        "g": 0.1053,
-        "dur": 0.3069,
-        "l": 0.1558
-      },
-      "llm": {
-        "coef": 10,
-        "models": [
-          {
-            "model": "anthropic/claude-opus-4.8",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.5",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemini-3.1-pro-preview",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "deepseek/deepseek-v4-flash",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.4-mini",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemma-3-12b-it",
-            "tier": "sklep",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "mistralai/mistral-small-2603",
-            "tier": "sklep",
-            "recog": 2,
-            "available": true
-          }
-        ]
-      }
-    },
-    {
-      "rank": 143,
-      "name": "Martin Fenin",
-      "qid": "Q314238",
-      "birth": 1987,
-      "desc": "český fotbalista a fotbalový reprezentant",
-      "title": "Martin_Fenin",
-      "sitelinks": 27,
-      "composite": 566,
-      "parts": {
-        "g": 0.1022,
-        "dur": 0.2837,
-        "l": 0.1806
-      },
-      "llm": {
-        "coef": 8,
-        "models": [
-          {
-            "model": "anthropic/claude-opus-4.8",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.5",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemini-3.1-pro-preview",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "deepseek/deepseek-v4-flash",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.4-mini",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemma-3-12b-it",
-            "tier": "sklep",
-            "recog": 0,
-            "available": true
-          },
-          {
-            "model": "mistralai/mistral-small-2603",
-            "tier": "sklep",
-            "recog": 2,
-            "available": true
-          }
-        ]
-      }
-    },
-    {
-      "rank": 144,
-      "name": "Václav Noid Bárta",
-      "qid": "Q13593995",
-      "birth": 1980,
-      "desc": "český dabér, herec, textař a zpěvák",
-      "title": "Václav_Noid_Bárta",
-      "sitelinks": 25,
-      "composite": 565,
-      "parts": {
-        "g": 0.0961,
-        "dur": 0.2373,
-        "l": 0.2317
-      },
-      "llm": {
-        "coef": 10,
-        "models": [
-          {
-            "model": "anthropic/claude-opus-4.8",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.5",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemini-3.1-pro-preview",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "deepseek/deepseek-v4-flash",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.4-mini",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemma-3-12b-it",
-            "tier": "sklep",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "mistralai/mistral-small-2603",
-            "tier": "sklep",
-            "recog": 2,
-            "available": true
-          }
-        ]
-      }
-    },
-    {
-      "rank": 145,
-      "name": "Jaroslav Plašil",
-      "qid": "Q193717",
-      "birth": 1982,
-      "desc": "český fotbalista a fotbalový reprezentant",
-      "title": "Jaroslav_Plašil",
-      "sitelinks": 49,
-      "composite": 564,
-      "parts": {
-        "g": 0.175,
-        "dur": 0.2821,
-        "l": 0.1064
-      },
-      "llm": {
-        "coef": 9,
-        "models": [
-          {
-            "model": "anthropic/claude-opus-4.8",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.5",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemini-3.1-pro-preview",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "deepseek/deepseek-v4-flash",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.4-mini",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemma-3-12b-it",
-            "tier": "sklep",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "mistralai/mistral-small-2603",
-            "tier": "sklep",
-            "recog": 1,
-            "available": true
-          }
-        ]
-      }
-    },
-    {
-      "rank": 146,
-      "name": "Libor Sionko",
-      "qid": "Q297595",
-      "birth": 1977,
-      "desc": "český fotbalista, reprezentant a olympionik",
-      "title": "Libor_Sionko",
-      "sitelinks": 35,
-      "composite": 561,
-      "parts": {
-        "g": 0.1643,
-        "dur": 0.3171,
-        "l": 0.0792
-      },
-      "llm": {
-        "coef": 8,
-        "models": [
-          {
-            "model": "anthropic/claude-opus-4.8",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.5",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemini-3.1-pro-preview",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "deepseek/deepseek-v4-flash",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.4-mini",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemma-3-12b-it",
-            "tier": "sklep",
-            "recog": 0,
-            "available": true
-          },
-          {
-            "model": "mistralai/mistral-small-2603",
-            "tier": "sklep",
-            "recog": 2,
-            "available": true
-          }
-        ]
-      }
-    },
-    {
-      "rank": 147,
-      "name": "Tomáš Sivok",
-      "qid": "Q299762",
-      "birth": 1983,
-      "desc": "český fotbalista a fotbalový reprezentant",
-      "title": "Tomáš_Sivok",
-      "sitelinks": 37,
-      "composite": 560,
-      "parts": {
-        "g": 0.1544,
-        "dur": 0.319,
-        "l": 0.0867
-      },
-      "llm": {
-        "coef": 10,
-        "models": [
-          {
-            "model": "anthropic/claude-opus-4.8",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.5",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemini-3.1-pro-preview",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "deepseek/deepseek-v4-flash",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.4-mini",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemma-3-12b-it",
-            "tier": "sklep",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "mistralai/mistral-small-2603",
-            "tier": "sklep",
-            "recog": 2,
-            "available": true
-          }
-        ]
-      }
-    },
-    {
-      "rank": 148,
-      "name": "Monica Sweetheart",
-      "qid": "Q233598",
-      "birth": 1981,
-      "desc": "česká pornoherečka",
-      "title": "Monica_Sweetheart",
-      "sitelinks": 25,
-      "composite": 559,
-      "parts": {
-        "g": 0.092,
-        "dur": 0.2982,
-        "l": 0.1684
-      },
-      "llm": {
-        "coef": 9,
-        "models": [
-          {
-            "model": "anthropic/claude-opus-4.8",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.5",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemini-3.1-pro-preview",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "deepseek/deepseek-v4-flash",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.4-mini",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemma-3-12b-it",
-            "tier": "sklep",
-            "recog": 1,
-            "available": true
-          },
-          {
-            "model": "mistralai/mistral-small-2603",
-            "tier": "sklep",
-            "recog": 2,
-            "available": true
-          }
-        ]
-      }
-    },
-    {
-      "rank": 149,
-      "name": "Jozef Chovanec",
-      "qid": "Q465962",
-      "birth": 1960,
-      "desc": "český fotbalista a fotbalový trenér",
-      "title": "Jozef_Chovanec",
-      "sitelinks": 23,
-      "composite": 558,
-      "parts": {
-        "g": 0.0881,
-        "dur": 0.3261,
-        "l": 0.1434
-      },
-      "llm": {
-        "coef": 8,
-        "models": [
-          {
-            "model": "anthropic/claude-opus-4.8",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.5",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemini-3.1-pro-preview",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "deepseek/deepseek-v4-flash",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.4-mini",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemma-3-12b-it",
-            "tier": "sklep",
-            "recog": 0,
-            "available": true
-          },
-          {
-            "model": "mistralai/mistral-small-2603",
-            "tier": "sklep",
-            "recog": 2,
-            "available": true
-          }
-        ]
-      }
-    },
-    {
-      "rank": 150,
-      "name": "Václav Černý",
-      "qid": "Q19588392",
-      "birth": 1997,
-      "desc": "český fotbalista (* 1997)",
-      "title": "Václav_Černý_(fotbalista,_1997)",
-      "sitelinks": 29,
-      "composite": 555,
-      "parts": {
-        "g": 0.1209,
-        "dur": 0.2678,
+        "g": 0.127,
+        "dur": 0.2774,
         "l": 0.1661
       },
       "llm": {
@@ -9333,18 +8713,18 @@
       }
     },
     {
-      "rank": 151,
-      "name": "Petr Zelenka",
-      "qid": "Q600222",
-      "birth": 1967,
-      "desc": "český divadelní režisér, dramatik, režisér a scenárista",
-      "title": "Petr_Zelenka",
-      "sitelinks": 18,
-      "composite": 553,
+      "rank": 141,
+      "name": "Martin Fenin",
+      "qid": "Q314238",
+      "birth": 1987,
+      "desc": "český fotbalista a fotbalový reprezentant",
+      "title": "Martin_Fenin",
+      "sitelinks": 27,
+      "composite": 570,
       "parts": {
-        "g": 0.0195,
-        "dur": 0.3907,
-        "l": 0.1426
+        "g": 0.1013,
+        "dur": 0.2855,
+        "l": 0.1827
       },
       "llm": {
         "coef": 8,
@@ -9395,18 +8775,638 @@
       }
     },
     {
-      "rank": 152,
-      "name": "Tomáš Skuhravý",
-      "qid": "Q444293",
-      "birth": 1965,
+      "rank": 142,
+      "name": "Markéta Vondroušová",
+      "qid": "Q18918709",
+      "birth": 1999,
+      "desc": "česká tenistka",
+      "title": "Markéta_Vondroušová",
+      "sitelinks": 44,
+      "composite": 569,
+      "parts": {
+        "g": 0.1499,
+        "dur": 0.2216,
+        "l": 0.1972
+      },
+      "llm": {
+        "coef": 10,
+        "models": [
+          {
+            "model": "anthropic/claude-opus-4.8",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.5",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemini-3.1-pro-preview",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "deepseek/deepseek-v4-flash",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.4-mini",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemma-3-12b-it",
+            "tier": "sklep",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "mistralai/mistral-small-2603",
+            "tier": "sklep",
+            "recog": 2,
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "rank": 143,
+      "name": "Václav Kadlec",
+      "qid": "Q718443",
+      "birth": 1992,
+      "desc": "český fotbalista",
+      "title": "Václav_Kadlec_(fotbalista)",
+      "sitelinks": 25,
+      "composite": 566,
+      "parts": {
+        "g": 0.1041,
+        "dur": 0.3069,
+        "l": 0.155
+      },
+      "llm": {
+        "coef": 10,
+        "models": [
+          {
+            "model": "anthropic/claude-opus-4.8",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.5",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemini-3.1-pro-preview",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "deepseek/deepseek-v4-flash",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.4-mini",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemma-3-12b-it",
+            "tier": "sklep",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "mistralai/mistral-small-2603",
+            "tier": "sklep",
+            "recog": 2,
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "rank": 144,
+      "name": "Václav Noid Bárta",
+      "qid": "Q13593995",
+      "birth": 1980,
+      "desc": "český dabér, herec, textař a zpěvák",
+      "title": "Václav_Noid_Bárta",
+      "sitelinks": 25,
+      "composite": 566,
+      "parts": {
+        "g": 0.0962,
+        "dur": 0.2382,
+        "l": 0.2318
+      },
+      "llm": {
+        "coef": 10,
+        "models": [
+          {
+            "model": "anthropic/claude-opus-4.8",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.5",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemini-3.1-pro-preview",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "deepseek/deepseek-v4-flash",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.4-mini",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemma-3-12b-it",
+            "tier": "sklep",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "mistralai/mistral-small-2603",
+            "tier": "sklep",
+            "recog": 2,
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "rank": 145,
+      "name": "Jozef Chovanec",
+      "qid": "Q465962",
+      "birth": 1960,
+      "desc": "český fotbalista a fotbalový trenér",
+      "title": "Jozef_Chovanec",
+      "sitelinks": 23,
+      "composite": 563,
+      "parts": {
+        "g": 0.0879,
+        "dur": 0.328,
+        "l": 0.1468
+      },
+      "llm": {
+        "coef": 8,
+        "models": [
+          {
+            "model": "anthropic/claude-opus-4.8",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.5",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemini-3.1-pro-preview",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "deepseek/deepseek-v4-flash",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.4-mini",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemma-3-12b-it",
+            "tier": "sklep",
+            "recog": 0,
+            "available": true
+          },
+          {
+            "model": "mistralai/mistral-small-2603",
+            "tier": "sklep",
+            "recog": 2,
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "rank": 146,
+      "name": "František Straka",
+      "qid": "Q1354129",
+      "birth": 1958,
+      "desc": "český fotbalista a fotbalový trenér",
+      "title": "František_Straka",
+      "sitelinks": 18,
+      "composite": 560,
+      "parts": {
+        "g": 0.0332,
+        "dur": 0.2964,
+        "l": 0.2308
+      },
+      "llm": {
+        "coef": 8,
+        "models": [
+          {
+            "model": "anthropic/claude-opus-4.8",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.5",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemini-3.1-pro-preview",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "deepseek/deepseek-v4-flash",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.4-mini",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemma-3-12b-it",
+            "tier": "sklep",
+            "recog": 0,
+            "available": true
+          },
+          {
+            "model": "mistralai/mistral-small-2603",
+            "tier": "sklep",
+            "recog": 2,
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "rank": 147,
+      "name": "Jaroslav Plašil",
+      "qid": "Q193717",
+      "birth": 1982,
       "desc": "český fotbalista a fotbalový reprezentant",
-      "title": "Tomáš_Skuhravý",
-      "sitelinks": 34,
+      "title": "Jaroslav_Plašil",
+      "sitelinks": 49,
+      "composite": 558,
+      "parts": {
+        "g": 0.1742,
+        "dur": 0.2821,
+        "l": 0.1017
+      },
+      "llm": {
+        "coef": 9,
+        "models": [
+          {
+            "model": "anthropic/claude-opus-4.8",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.5",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemini-3.1-pro-preview",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "deepseek/deepseek-v4-flash",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.4-mini",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemma-3-12b-it",
+            "tier": "sklep",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "mistralai/mistral-small-2603",
+            "tier": "sklep",
+            "recog": 1,
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "rank": 148,
+      "name": "Jiří Rusnok",
+      "qid": "Q12025475",
+      "birth": 1960,
+      "desc": "český ekonom a politik",
+      "title": "Jiří_Rusnok",
+      "sitelinks": 36,
+      "composite": 557,
+      "parts": {
+        "g": 0.1529,
+        "dur": 0.1876,
+        "l": 0.2164
+      },
+      "llm": {
+        "coef": 10,
+        "models": [
+          {
+            "model": "anthropic/claude-opus-4.8",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.5",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemini-3.1-pro-preview",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "deepseek/deepseek-v4-flash",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.4-mini",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemma-3-12b-it",
+            "tier": "sklep",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "mistralai/mistral-small-2603",
+            "tier": "sklep",
+            "recog": 2,
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "rank": 149,
+      "name": "Libor Sionko",
+      "qid": "Q297595",
+      "birth": 1977,
+      "desc": "český fotbalista, reprezentant a olympionik",
+      "title": "Libor_Sionko",
+      "sitelinks": 35,
+      "composite": 557,
+      "parts": {
+        "g": 0.1623,
+        "dur": 0.3179,
+        "l": 0.0768
+      },
+      "llm": {
+        "coef": 8,
+        "models": [
+          {
+            "model": "anthropic/claude-opus-4.8",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.5",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemini-3.1-pro-preview",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "deepseek/deepseek-v4-flash",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.4-mini",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemma-3-12b-it",
+            "tier": "sklep",
+            "recog": 0,
+            "available": true
+          },
+          {
+            "model": "mistralai/mistral-small-2603",
+            "tier": "sklep",
+            "recog": 2,
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "rank": 150,
+      "name": "Monica Sweetheart",
+      "qid": "Q233598",
+      "birth": 1981,
+      "desc": "česká pornoherečka",
+      "title": "Monica_Sweetheart",
+      "sitelinks": 25,
+      "composite": 555,
+      "parts": {
+        "g": 0.0923,
+        "dur": 0.2964,
+        "l": 0.1668
+      },
+      "llm": {
+        "coef": 9,
+        "models": [
+          {
+            "model": "anthropic/claude-opus-4.8",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.5",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemini-3.1-pro-preview",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "deepseek/deepseek-v4-flash",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.4-mini",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemma-3-12b-it",
+            "tier": "sklep",
+            "recog": 1,
+            "available": true
+          },
+          {
+            "model": "mistralai/mistral-small-2603",
+            "tier": "sklep",
+            "recog": 2,
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "rank": 151,
+      "name": "Václav Černý",
+      "qid": "Q19588392",
+      "birth": 1997,
+      "desc": "český fotbalista (* 1997)",
+      "title": "Václav_Černý_(fotbalista,_1997)",
+      "sitelinks": 29,
       "composite": 552,
       "parts": {
-        "g": 0.1328,
-        "dur": 0.2387,
-        "l": 0.18
+        "g": 0.1205,
+        "dur": 0.2677,
+        "l": 0.1635
+      },
+      "llm": {
+        "coef": 10,
+        "models": [
+          {
+            "model": "anthropic/claude-opus-4.8",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.5",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemini-3.1-pro-preview",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "deepseek/deepseek-v4-flash",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.4-mini",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemma-3-12b-it",
+            "tier": "sklep",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "mistralai/mistral-small-2603",
+            "tier": "sklep",
+            "recog": 2,
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "rank": 152,
+      "name": "Petr Zelenka",
+      "qid": "Q600222",
+      "birth": 1967,
+      "desc": "český divadelní režisér, dramatik, režisér a scenárista",
+      "title": "Petr_Zelenka",
+      "sitelinks": 18,
+      "composite": 550,
+      "parts": {
+        "g": 0.0179,
+        "dur": 0.391,
+        "l": 0.1412
       },
       "llm": {
         "coef": 8,
@@ -9458,20 +9458,20 @@
     },
     {
       "rank": 153,
-      "name": "František Straka",
-      "qid": "Q1354129",
-      "birth": 1958,
-      "desc": "český fotbalista a fotbalový trenér",
-      "title": "František_Straka",
-      "sitelinks": 18,
-      "composite": 552,
+      "name": "Jiří Holík",
+      "qid": "Q1029029",
+      "birth": 1944,
+      "desc": "český hokejista",
+      "title": "Jiří_Holík",
+      "sitelinks": 20,
+      "composite": 547,
       "parts": {
-        "g": 0.0296,
-        "dur": 0.2932,
-        "l": 0.2294
+        "g": 0.0654,
+        "dur": 0.3049,
+        "l": 0.1768
       },
       "llm": {
-        "coef": 8,
+        "coef": 10,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -9506,7 +9506,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 0,
+            "recog": 2,
             "available": true
           },
           {
@@ -9520,17 +9520,17 @@
     },
     {
       "rank": 154,
-      "name": "Jiří Rusnok",
-      "qid": "Q12025475",
-      "birth": 1960,
-      "desc": "český ekonom a politik",
-      "title": "Jiří_Rusnok",
-      "sitelinks": 36,
-      "composite": 549,
+      "name": "Jiří Šlégr",
+      "qid": "Q722971",
+      "birth": 1971,
+      "desc": "český hokejista a politik",
+      "title": "Jiří_Šlégr",
+      "sitelinks": 22,
+      "composite": 540,
       "parts": {
-        "g": 0.1517,
-        "dur": 0.185,
-        "l": 0.2126
+        "g": 0.0755,
+        "dur": 0.2654,
+        "l": 0.1992
       },
       "llm": {
         "coef": 10,
@@ -9582,17 +9582,17 @@
     },
     {
       "rank": 155,
-      "name": "Jiří Šlégr",
-      "qid": "Q722971",
-      "birth": 1971,
-      "desc": "český hokejista a politik",
-      "title": "Jiří_Šlégr",
-      "sitelinks": 22,
-      "composite": 545,
+      "name": "Václav Pilař",
+      "qid": "Q215800",
+      "birth": 1988,
+      "desc": "český fotbalista",
+      "title": "Václav_Pilař",
+      "sitelinks": 43,
+      "composite": 537,
       "parts": {
-        "g": 0.0777,
-        "dur": 0.2658,
-        "l": 0.2014
+        "g": 0.1622,
+        "dur": 0.2588,
+        "l": 0.1158
       },
       "llm": {
         "coef": 10,
@@ -9644,20 +9644,20 @@
     },
     {
       "rank": 156,
-      "name": "Jiří Holík",
-      "qid": "Q1029029",
-      "birth": 1944,
-      "desc": "český hokejista",
-      "title": "Jiří_Holík",
-      "sitelinks": 20,
-      "composite": 541,
+      "name": "Tomáš Skuhravý",
+      "qid": "Q444293",
+      "birth": 1965,
+      "desc": "český fotbalista a fotbalový reprezentant",
+      "title": "Tomáš_Skuhravý",
+      "sitelinks": 34,
+      "composite": 536,
       "parts": {
-        "g": 0.0612,
-        "dur": 0.3024,
-        "l": 0.1769
+        "g": 0.1287,
+        "dur": 0.2303,
+        "l": 0.1774
       },
       "llm": {
-        "coef": 10,
+        "coef": 8,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -9692,7 +9692,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 2,
+            "recog": 0,
             "available": true
           },
           {
@@ -9712,11 +9712,11 @@
       "desc": "český taneční choreograf",
       "title": "Jiří_Kylián",
       "sitelinks": 21,
-      "composite": 535,
+      "composite": 536,
       "parts": {
-        "g": 0.067,
-        "dur": 0.4059,
-        "l": 0.0623
+        "g": 0.0694,
+        "dur": 0.4062,
+        "l": 0.0603
       },
       "llm": {
         "coef": 10,
@@ -9768,17 +9768,17 @@
     },
     {
       "rank": 158,
-      "name": "Miroslav Vitouš",
-      "qid": "Q558162",
-      "birth": 1947,
-      "desc": "český jazzový kontrabasista a baskytarista",
-      "title": "Miroslav_Vitouš",
-      "sitelinks": 27,
-      "composite": 533,
+      "name": "Martin Straka",
+      "qid": "Q1341901",
+      "birth": 1972,
+      "desc": "český lední hokejista a podnikatel",
+      "title": "Martin_Straka_(lední_hokejista)",
+      "sitelinks": 19,
+      "composite": 535,
       "parts": {
-        "g": 0.1056,
-        "dur": 0.3787,
-        "l": 0.0487
+        "g": 0.0501,
+        "dur": 0.328,
+        "l": 0.1568
       },
       "llm": {
         "coef": 10,
@@ -9838,9 +9838,9 @@
       "sitelinks": 18,
       "composite": 533,
       "parts": {
-        "g": 0.0331,
-        "dur": 0.424,
-        "l": 0.0756
+        "g": 0.0336,
+        "dur": 0.4256,
+        "l": 0.0737
       },
       "llm": {
         "coef": 7,
@@ -9892,20 +9892,20 @@
     },
     {
       "rank": 160,
-      "name": "Ondřej Čelůstka",
-      "qid": "Q384227",
-      "birth": 1989,
-      "desc": "český fotbalista a fotbalový reprezentant",
-      "title": "Ondřej_Čelůstka",
+      "name": "Tomáš Koubek",
+      "qid": "Q3496583",
+      "birth": 1992,
+      "desc": "český fotbalista",
+      "title": "Tomáš_Koubek",
       "sitelinks": 28,
-      "composite": 532,
+      "composite": 530,
       "parts": {
-        "g": 0.1165,
-        "dur": 0.3309,
-        "l": 0.0846
+        "g": 0.1266,
+        "dur": 0.2959,
+        "l": 0.1077
       },
       "llm": {
-        "coef": 8,
+        "coef": 10,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -9940,7 +9940,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 0,
+            "recog": 2,
             "available": true
           },
           {
@@ -9954,17 +9954,17 @@
     },
     {
       "rank": 161,
-      "name": "Václav Pilař",
-      "qid": "Q215800",
-      "birth": 1988,
-      "desc": "český fotbalista",
-      "title": "Václav_Pilař",
-      "sitelinks": 43,
-      "composite": 529,
+      "name": "Miroslav Vitouš",
+      "qid": "Q558162",
+      "birth": 1947,
+      "desc": "český jazzový kontrabasista a baskytarista",
+      "title": "Miroslav_Vitouš",
+      "sitelinks": 27,
+      "composite": 528,
       "parts": {
-        "g": 0.1602,
-        "dur": 0.256,
-        "l": 0.1133
+        "g": 0.1035,
+        "dur": 0.3782,
+        "l": 0.0462
       },
       "llm": {
         "coef": 10,
@@ -10016,17 +10016,17 @@
     },
     {
       "rank": 162,
-      "name": "Zdeňka Podkapová",
-      "qid": "Q168930",
-      "birth": 1977,
-      "desc": "česká gymnastka, erotická modelka a herečka",
-      "title": "Zdeňka_Podkapová",
-      "sitelinks": 19,
+      "name": "Roman Červenka",
+      "qid": "Q984017",
+      "birth": 1985,
+      "desc": "český lední hokejista",
+      "title": "Roman_Červenka",
+      "sitelinks": 22,
       "composite": 528,
       "parts": {
-        "g": 0.0544,
-        "dur": 0.3043,
-        "l": 0.1691
+        "g": 0.0693,
+        "dur": 0.267,
+        "l": 0.1915
       },
       "llm": {
         "coef": 10,
@@ -10078,20 +10078,20 @@
     },
     {
       "rank": 163,
-      "name": "Roman Červenka",
-      "qid": "Q984017",
-      "birth": 1985,
-      "desc": "český lední hokejista",
-      "title": "Roman_Červenka",
-      "sitelinks": 22,
+      "name": "Ondřej Čelůstka",
+      "qid": "Q384227",
+      "birth": 1989,
+      "desc": "český fotbalista a fotbalový reprezentant",
+      "title": "Ondřej_Čelůstka",
+      "sitelinks": 28,
       "composite": 526,
       "parts": {
-        "g": 0.0669,
-        "dur": 0.2674,
-        "l": 0.1921
+        "g": 0.1165,
+        "dur": 0.3293,
+        "l": 0.0803
       },
       "llm": {
-        "coef": 10,
+        "coef": 8,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -10126,7 +10126,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 2,
+            "recog": 0,
             "available": true
           },
           {
@@ -10140,17 +10140,17 @@
     },
     {
       "rank": 164,
-      "name": "Martin Straka",
-      "qid": "Q1341901",
-      "birth": 1972,
-      "desc": "český lední hokejista a podnikatel",
-      "title": "Martin_Straka_(lední_hokejista)",
-      "sitelinks": 19,
-      "composite": 526,
+      "name": "Radko Gudas",
+      "qid": "Q3501342",
+      "birth": 1990,
+      "desc": "český hokejista",
+      "title": "Radko_Gudas",
+      "sitelinks": 22,
+      "composite": 524,
       "parts": {
-        "g": 0.0469,
-        "dur": 0.3256,
-        "l": 0.1538
+        "g": 0.0741,
+        "dur": 0.2414,
+        "l": 0.2088
       },
       "llm": {
         "coef": 10,
@@ -10202,79 +10202,17 @@
     },
     {
       "rank": 165,
-      "name": "Tomáš Koubek",
-      "qid": "Q3496583",
-      "birth": 1992,
-      "desc": "český fotbalista",
-      "title": "Tomáš_Koubek",
-      "sitelinks": 28,
-      "composite": 525,
-      "parts": {
-        "g": 0.1258,
-        "dur": 0.2941,
-        "l": 0.1055
-      },
-      "llm": {
-        "coef": 10,
-        "models": [
-          {
-            "model": "anthropic/claude-opus-4.8",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.5",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemini-3.1-pro-preview",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "deepseek/deepseek-v4-flash",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.4-mini",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemma-3-12b-it",
-            "tier": "sklep",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "mistralai/mistral-small-2603",
-            "tier": "sklep",
-            "recog": 2,
-            "available": true
-          }
-        ]
-      }
-    },
-    {
-      "rank": 166,
       "name": "Jan Graubner",
       "qid": "Q45397",
       "birth": 1948,
       "desc": "český arcibiskup a teolog",
       "title": "Jan_Graubner",
       "sitelinks": 19,
-      "composite": 525,
+      "composite": 524,
       "parts": {
-        "g": 0.047,
-        "dur": 0.2885,
-        "l": 0.1894
+        "g": 0.0476,
+        "dur": 0.2883,
+        "l": 0.1883
       },
       "llm": {
         "coef": 8,
@@ -10325,18 +10263,80 @@
       }
     },
     {
-      "rank": 167,
-      "name": "Radko Gudas",
-      "qid": "Q3501342",
-      "birth": 1990,
-      "desc": "český hokejista",
-      "title": "Radko_Gudas",
-      "sitelinks": 22,
+      "rank": 166,
+      "name": "Lubomír Zaorálek",
+      "qid": "Q949828",
+      "birth": 1956,
+      "desc": "český politik",
+      "title": "Lubomír_Zaorálek",
+      "sitelinks": 17,
       "composite": 524,
       "parts": {
-        "g": 0.0716,
-        "dur": 0.2416,
-        "l": 0.2108
+        "g": 0.0052,
+        "dur": 0.3089,
+        "l": 0.2097
+      },
+      "llm": {
+        "coef": 10,
+        "models": [
+          {
+            "model": "anthropic/claude-opus-4.8",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.5",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemini-3.1-pro-preview",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "deepseek/deepseek-v4-flash",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.4-mini",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemma-3-12b-it",
+            "tier": "sklep",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "mistralai/mistral-small-2603",
+            "tier": "sklep",
+            "recog": 2,
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "rank": 167,
+      "name": "Daniel Kolář",
+      "qid": "Q334334",
+      "birth": 1985,
+      "desc": "český fotbalista",
+      "title": "Daniel_Kolář",
+      "sitelinks": 30,
+      "composite": 523,
+      "parts": {
+        "g": 0.1473,
+        "dur": 0.304,
+        "l": 0.0716
       },
       "llm": {
         "coef": 10,
@@ -10396,9 +10396,9 @@
       "sitelinks": 25,
       "composite": 522,
       "parts": {
-        "g": 0.1062,
-        "dur": 0.2664,
-        "l": 0.1497
+        "g": 0.1066,
+        "dur": 0.2675,
+        "l": 0.1476
       },
       "llm": {
         "coef": 10,
@@ -10450,20 +10450,20 @@
     },
     {
       "rank": 169,
-      "name": "Lubomír Zaorálek",
-      "qid": "Q949828",
-      "birth": 1956,
-      "desc": "český politik",
-      "title": "Lubomír_Zaorálek",
-      "sitelinks": 17,
-      "composite": 518,
+      "name": "Andrea Sestini Hlaváčková",
+      "qid": "Q11581",
+      "birth": 1986,
+      "desc": "česká tenistka",
+      "title": "Andrea_Sestini_Hlaváčková",
+      "sitelinks": 34,
+      "composite": 520,
       "parts": {
-        "g": 0.0023,
-        "dur": 0.307,
-        "l": 0.2085
+        "g": 0.14,
+        "dur": 0.1927,
+        "l": 0.1875
       },
       "llm": {
-        "coef": 10,
+        "coef": 8,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -10498,7 +10498,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 2,
+            "recog": 0,
             "available": true
           },
           {
@@ -10512,17 +10512,17 @@
     },
     {
       "rank": 170,
-      "name": "Roman Bednář",
-      "qid": "Q540813",
-      "birth": 1983,
-      "desc": "český vítěz Českého Superpoháru, fotbalista a fotbalový reprezentant",
-      "title": "Roman_Bednář",
-      "sitelinks": 18,
-      "composite": 517,
+      "name": "Zdeňka Podkapová",
+      "qid": "Q168930",
+      "birth": 1977,
+      "desc": "česká gymnastka, erotická modelka a herečka",
+      "title": "Zdeňka_Podkapová",
+      "sitelinks": 19,
+      "composite": 519,
       "parts": {
-        "g": 0.0188,
-        "dur": 0.3478,
-        "l": 0.1503
+        "g": 0.0435,
+        "dur": 0.3051,
+        "l": 0.1703
       },
       "llm": {
         "coef": 10,
@@ -10574,20 +10574,20 @@
     },
     {
       "rank": 171,
-      "name": "Daniel Kolář",
-      "qid": "Q334334",
-      "birth": 1985,
-      "desc": "český fotbalista",
-      "title": "Daniel_Kolář",
-      "sitelinks": 30,
-      "composite": 515,
+      "name": "Ivan Bartoš",
+      "qid": "Q1292951",
+      "birth": 1980,
+      "desc": "český IT specialista, aktivista a politik",
+      "title": "Ivan_Bartoš",
+      "sitelinks": 18,
+      "composite": 516,
       "parts": {
-        "g": 0.1433,
-        "dur": 0.3016,
-        "l": 0.0706
+        "g": 0.0278,
+        "dur": 0.2703,
+        "l": 0.2182
       },
       "llm": {
-        "coef": 10,
+        "coef": 8,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -10622,7 +10622,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 2,
+            "recog": 0,
             "available": true
           },
           {
@@ -10644,9 +10644,9 @@
       "sitelinks": 20,
       "composite": 515,
       "parts": {
-        "g": 0.0511,
-        "dur": 0.2936,
-        "l": 0.1702
+        "g": 0.0535,
+        "dur": 0.2931,
+        "l": 0.1687
       },
       "llm": {
         "coef": 5,
@@ -10698,17 +10698,17 @@
     },
     {
       "rank": 173,
-      "name": "Radka Denemarková",
-      "qid": "Q523952",
-      "birth": 1968,
-      "desc": "česká spisovatelka a překladatelka",
-      "title": "Radka_Denemarková",
-      "sitelinks": 21,
+      "name": "Roman Bednář",
+      "qid": "Q540813",
+      "birth": 1983,
+      "desc": "český vítěz Českého Superpoháru, fotbalista a fotbalový reprezentant",
+      "title": "Roman_Bednář",
+      "sitelinks": 18,
       "composite": 514,
       "parts": {
-        "g": 0.0603,
-        "dur": 0.3249,
-        "l": 0.1285
+        "g": 0.0208,
+        "dur": 0.3468,
+        "l": 0.1468
       },
       "llm": {
         "coef": 10,
@@ -10760,20 +10760,20 @@
     },
     {
       "rank": 174,
-      "name": "Ivan Bartoš",
-      "qid": "Q1292951",
-      "birth": 1980,
-      "desc": "český IT specialista, aktivista a politik",
-      "title": "Ivan_Bartoš",
-      "sitelinks": 18,
-      "composite": 514,
+      "name": "Radka Denemarková",
+      "qid": "Q523952",
+      "birth": 1968,
+      "desc": "česká spisovatelka a překladatelka",
+      "title": "Radka_Denemarková",
+      "sitelinks": 21,
+      "composite": 512,
       "parts": {
-        "g": 0.0251,
-        "dur": 0.269,
-        "l": 0.2202
+        "g": 0.0602,
+        "dur": 0.3244,
+        "l": 0.1274
       },
       "llm": {
-        "coef": 8,
+        "coef": 10,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -10808,7 +10808,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 0,
+            "recog": 2,
             "available": true
           },
           {
@@ -10822,17 +10822,17 @@
     },
     {
       "rank": 175,
-      "name": "Jan Polák",
-      "qid": "Q299521",
-      "birth": 1981,
-      "desc": "český fotbalista",
-      "title": "Jan_Polák_(fotbalista,_1981)",
-      "sitelinks": 32,
-      "composite": 512,
+      "name": "Jan Kodeš",
+      "qid": "Q317431",
+      "birth": 1946,
+      "desc": "československý tenista a tenisový trenér",
+      "title": "Jan_Kodeš",
+      "sitelinks": 37,
+      "composite": 511,
       "parts": {
-        "g": 0.154,
-        "dur": 0.3056,
-        "l": 0.0523
+        "g": 0.1315,
+        "dur": 0.2317,
+        "l": 0.1482
       },
       "llm": {
         "coef": 10,
@@ -10884,20 +10884,20 @@
     },
     {
       "rank": 176,
-      "name": "Andrea Sestini Hlaváčková",
-      "qid": "Q11581",
-      "birth": 1986,
-      "desc": "česká tenistka",
-      "title": "Andrea_Sestini_Hlaváčková",
-      "sitelinks": 34,
-      "composite": 510,
+      "name": "Jakub Janda",
+      "qid": "Q434833",
+      "birth": 1978,
+      "desc": "český skokan na lyžích a politik",
+      "title": "Jakub_Janda",
+      "sitelinks": 20,
+      "composite": 509,
       "parts": {
-        "g": 0.1383,
-        "dur": 0.1904,
-        "l": 0.1812
+        "g": 0.055,
+        "dur": 0.303,
+        "l": 0.151
       },
       "llm": {
-        "coef": 8,
+        "coef": 10,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -10932,7 +10932,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 0,
+            "recog": 2,
             "available": true
           },
           {
@@ -10946,17 +10946,17 @@
     },
     {
       "rank": 177,
-      "name": "Jan Kodeš",
-      "qid": "Q317431",
-      "birth": 1946,
-      "desc": "československý tenista a tenisový trenér",
-      "title": "Jan_Kodeš",
-      "sitelinks": 37,
-      "composite": 509,
+      "name": "Zdeněk Hřib",
+      "qid": "Q55552687",
+      "birth": 1981,
+      "desc": "český manažer, lékař a politik",
+      "title": "Zdeněk_Hřib",
+      "sitelinks": 20,
+      "composite": 507,
       "parts": {
-        "g": 0.1317,
-        "dur": 0.2304,
-        "l": 0.1464
+        "g": 0.0619,
+        "dur": 0.2104,
+        "l": 0.2351
       },
       "llm": {
         "coef": 10,
@@ -11008,79 +11008,17 @@
     },
     {
       "rank": 178,
-      "name": "Jan Pinkava",
-      "qid": "Q1455793",
-      "birth": 1963,
-      "desc": "český animátor a režisér",
-      "title": "Jan_Pinkava_(režisér)",
-      "sitelinks": 18,
-      "composite": 508,
-      "parts": {
-        "g": 0.0276,
-        "dur": 0.4323,
-        "l": 0.0484
-      },
-      "llm": {
-        "coef": 9,
-        "models": [
-          {
-            "model": "anthropic/claude-opus-4.8",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.5",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemini-3.1-pro-preview",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "deepseek/deepseek-v4-flash",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.4-mini",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemma-3-12b-it",
-            "tier": "sklep",
-            "recog": 1,
-            "available": true
-          },
-          {
-            "model": "mistralai/mistral-small-2603",
-            "tier": "sklep",
-            "recog": 2,
-            "available": true
-          }
-        ]
-      }
-    },
-    {
-      "rank": 179,
       "name": "Martin Procházka",
       "qid": "Q743596",
       "birth": 1972,
       "desc": "český lední hokejista a hokejový trenér",
       "title": "Martin_Procházka",
       "sitelinks": 18,
-      "composite": 506,
+      "composite": 507,
       "parts": {
-        "g": 0.0262,
-        "dur": 0.2824,
-        "l": 0.1978
+        "g": 0.0238,
+        "dur": 0.2843,
+        "l": 0.1991
       },
       "llm": {
         "coef": 7,
@@ -11131,18 +11069,18 @@
       }
     },
     {
-      "rank": 180,
-      "name": "Jiří Welsch",
-      "qid": "Q953837",
-      "birth": 1980,
-      "desc": "český basketbalista",
-      "title": "Jiří_Welsch",
-      "sitelinks": 23,
+      "rank": 179,
+      "name": "Lukáš Krpálek",
+      "qid": "Q2261105",
+      "birth": 1990,
+      "desc": "český judista a olympionik",
+      "title": "Lukáš_Krpálek",
+      "sitelinks": 35,
       "composite": 505,
       "parts": {
-        "g": 0.1038,
-        "dur": 0.2955,
-        "l": 0.106
+        "g": 0.1295,
+        "dur": 0.1927,
+        "l": 0.1827
       },
       "llm": {
         "coef": 10,
@@ -11181,6 +11119,68 @@
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
             "recog": 2,
+            "available": true
+          },
+          {
+            "model": "mistralai/mistral-small-2603",
+            "tier": "sklep",
+            "recog": 2,
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "rank": 180,
+      "name": "Jan Pinkava",
+      "qid": "Q1455793",
+      "birth": 1963,
+      "desc": "český animátor a režisér",
+      "title": "Jan_Pinkava_(režisér)",
+      "sitelinks": 18,
+      "composite": 504,
+      "parts": {
+        "g": 0.0279,
+        "dur": 0.4315,
+        "l": 0.0442
+      },
+      "llm": {
+        "coef": 9,
+        "models": [
+          {
+            "model": "anthropic/claude-opus-4.8",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.5",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemini-3.1-pro-preview",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "deepseek/deepseek-v4-flash",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.4-mini",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemma-3-12b-it",
+            "tier": "sklep",
+            "recog": 1,
             "available": true
           },
           {
@@ -11194,17 +11194,79 @@
     },
     {
       "rank": 181,
-      "name": "Jakub Janda",
-      "qid": "Q434833",
-      "birth": 1978,
-      "desc": "český skokan na lyžích a politik",
-      "title": "Jakub_Janda",
-      "sitelinks": 20,
-      "composite": 504,
+      "name": "Josef Tošovský",
+      "qid": "Q548786",
+      "birth": 1950,
+      "desc": "český ekonom a politik",
+      "title": "Josef_Tošovský",
+      "sitelinks": 28,
+      "composite": 500,
       "parts": {
-        "g": 0.0548,
-        "dur": 0.3002,
-        "l": 0.1487
+        "g": 0.1253,
+        "dur": 0.1885,
+        "l": 0.1863
+      },
+      "llm": {
+        "coef": 8,
+        "models": [
+          {
+            "model": "anthropic/claude-opus-4.8",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.5",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemini-3.1-pro-preview",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "deepseek/deepseek-v4-flash",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.4-mini",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemma-3-12b-it",
+            "tier": "sklep",
+            "recog": 0,
+            "available": true
+          },
+          {
+            "model": "mistralai/mistral-small-2603",
+            "tier": "sklep",
+            "recog": 2,
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "rank": 182,
+      "name": "Milan Hejduk",
+      "qid": "Q960566",
+      "birth": 1976,
+      "desc": "český lední hokejista",
+      "title": "Milan_Hejduk",
+      "sitelinks": 23,
+      "composite": 500,
+      "parts": {
+        "g": 0.0897,
+        "dur": 0.2326,
+        "l": 0.1779
       },
       "llm": {
         "coef": 10,
@@ -11255,18 +11317,18 @@
       }
     },
     {
-      "rank": 182,
+      "rank": 183,
       "name": "Robert Reichel",
       "qid": "Q2030640",
       "birth": 1971,
       "desc": "český lední hokejista a trenér",
       "title": "Robert_Reichel",
       "sitelinks": 19,
-      "composite": 504,
+      "composite": 499,
       "parts": {
-        "g": 0.0431,
-        "dur": 0.2925,
-        "l": 0.1682
+        "g": 0.0418,
+        "dur": 0.291,
+        "l": 0.1667
       },
       "llm": {
         "coef": 8,
@@ -11317,80 +11379,18 @@
       }
     },
     {
-      "rank": 183,
-      "name": "Jiří Novotný",
-      "qid": "Q1689814",
-      "birth": 1970,
-      "desc": "český fotbalista a fotbalový reprezentant",
-      "title": "Jiří_Novotný_(fotbalista)",
-      "sitelinks": 17,
-      "composite": 504,
-      "parts": {
-        "g": 0.0168,
-        "dur": 0.3424,
-        "l": 0.145
-      },
-      "llm": {
-        "coef": 9,
-        "models": [
-          {
-            "model": "anthropic/claude-opus-4.8",
-            "tier": "strop",
-            "recog": 0,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.5",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemini-3.1-pro-preview",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "deepseek/deepseek-v4-flash",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.4-mini",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemma-3-12b-it",
-            "tier": "sklep",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "mistralai/mistral-small-2603",
-            "tier": "sklep",
-            "recog": 2,
-            "available": true
-          }
-        ]
-      }
-    },
-    {
       "rank": 184,
-      "name": "Milan Hejduk",
-      "qid": "Q960566",
-      "birth": 1976,
-      "desc": "český lední hokejista",
-      "title": "Milan_Hejduk",
-      "sitelinks": 23,
-      "composite": 503,
+      "name": "Tomáš Holeš",
+      "qid": "Q13360752",
+      "birth": 1993,
+      "desc": "český fotbalista",
+      "title": "Tomáš_Holeš",
+      "sitelinks": 33,
+      "composite": 493,
       "parts": {
-        "g": 0.0911,
-        "dur": 0.2319,
-        "l": 0.1796
+        "g": 0.1428,
+        "dur": 0.2006,
+        "l": 0.1501
       },
       "llm": {
         "coef": 10,
@@ -11442,17 +11442,17 @@
     },
     {
       "rank": 185,
-      "name": "Josef Tošovský",
-      "qid": "Q548786",
-      "birth": 1950,
-      "desc": "český ekonom a politik",
-      "title": "Josef_Tošovský",
-      "sitelinks": 28,
-      "composite": 502,
+      "name": "Daniel Pudil",
+      "qid": "Q10732",
+      "birth": 1985,
+      "desc": "český fotbalista a fotbalový reprezentant",
+      "title": "Daniel_Pudil",
+      "sitelinks": 31,
+      "composite": 493,
       "parts": {
-        "g": 0.1258,
-        "dur": 0.1878,
-        "l": 0.1882
+        "g": 0.1415,
+        "dur": 0.3057,
+        "l": 0.0455
       },
       "llm": {
         "coef": 8,
@@ -11504,17 +11504,17 @@
     },
     {
       "rank": 186,
-      "name": "Zdeněk Hřib",
-      "qid": "Q55552687",
-      "birth": 1981,
-      "desc": "český manažer, lékař a politik",
-      "title": "Zdeněk_Hřib",
-      "sitelinks": 20,
-      "composite": 499,
+      "name": "Kateřina Neumannová",
+      "qid": "Q236315",
+      "birth": 1973,
+      "desc": "česká běžkyně na lyžích a bikerka, olympijská vítězka",
+      "title": "Kateřina_Neumannová",
+      "sitelinks": 25,
+      "composite": 491,
       "parts": {
-        "g": 0.0608,
-        "dur": 0.2071,
-        "l": 0.2315
+        "g": 0.0866,
+        "dur": 0.2087,
+        "l": 0.1952
       },
       "llm": {
         "coef": 10,
@@ -11566,17 +11566,17 @@
     },
     {
       "rank": 187,
-      "name": "Lukáš Krpálek",
-      "qid": "Q2261105",
-      "birth": 1990,
-      "desc": "český judista a olympionik",
-      "title": "Lukáš_Krpálek",
-      "sitelinks": 35,
-      "composite": 497,
+      "name": "Jan Polák",
+      "qid": "Q299521",
+      "birth": 1981,
+      "desc": "český fotbalista",
+      "title": "Jan_Polák_(fotbalista,_1981)",
+      "sitelinks": 32,
+      "composite": 490,
       "parts": {
-        "g": 0.1269,
-        "dur": 0.1909,
-        "l": 0.1788
+        "g": 0.1443,
+        "dur": 0.2899,
+        "l": 0.0562
       },
       "llm": {
         "coef": 10,
@@ -11628,20 +11628,20 @@
     },
     {
       "rank": 188,
-      "name": "Pavel Kadeřábek",
-      "qid": "Q3898288",
-      "birth": 1992,
-      "desc": "český vítěz Českého Superpoháru, fotbalista a fotbalový reprezentant",
-      "title": "Pavel_Kadeřábek",
-      "sitelinks": 33,
-      "composite": 493,
+      "name": "Pavel Vrba",
+      "qid": "Q929118",
+      "birth": 1963,
+      "desc": "český fotbalový trenér",
+      "title": "Pavel_Vrba_(fotbalový_trenér)",
+      "sitelinks": 26,
+      "composite": 488,
       "parts": {
-        "g": 0.1374,
-        "dur": 0.2269,
-        "l": 0.1288
+        "g": 0.1137,
+        "dur": 0.1749,
+        "l": 0.1993
       },
       "llm": {
-        "coef": 10,
+        "coef": 9,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -11658,7 +11658,7 @@
           {
             "model": "google/gemini-3.1-pro-preview",
             "tier": "strop",
-            "recog": 2,
+            "recog": 0,
             "available": true
           },
           {
@@ -11690,17 +11690,17 @@
     },
     {
       "rank": 189,
-      "name": "Kateřina Neumannová",
-      "qid": "Q236315",
-      "birth": 1973,
-      "desc": "česká běžkyně na lyžích a bikerka, olympijská vítězka",
-      "title": "Kateřina_Neumannová",
-      "sitelinks": 25,
-      "composite": 492,
+      "name": "Ladislav Vízek",
+      "qid": "Q946760",
+      "birth": 1955,
+      "desc": "český fotbalista",
+      "title": "Ladislav_Vízek",
+      "sitelinks": 21,
+      "composite": 488,
       "parts": {
-        "g": 0.0876,
-        "dur": 0.2083,
-        "l": 0.1958
+        "g": 0.0598,
+        "dur": 0.2814,
+        "l": 0.1471
       },
       "llm": {
         "coef": 10,
@@ -11752,141 +11752,17 @@
     },
     {
       "rank": 190,
-      "name": "Daniel Pudil",
-      "qid": "Q10732",
-      "birth": 1985,
-      "desc": "český fotbalista a fotbalový reprezentant",
-      "title": "Daniel_Pudil",
-      "sitelinks": 31,
-      "composite": 491,
+      "name": "Pavel Kadeřábek",
+      "qid": "Q3898288",
+      "birth": 1992,
+      "desc": "český vítěz Českého Superpoháru, fotbalista a fotbalový reprezentant",
+      "title": "Pavel_Kadeřábek",
+      "sitelinks": 33,
+      "composite": 487,
       "parts": {
-        "g": 0.1405,
-        "dur": 0.3038,
-        "l": 0.047
-      },
-      "llm": {
-        "coef": 8,
-        "models": [
-          {
-            "model": "anthropic/claude-opus-4.8",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.5",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemini-3.1-pro-preview",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "deepseek/deepseek-v4-flash",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.4-mini",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemma-3-12b-it",
-            "tier": "sklep",
-            "recog": 0,
-            "available": true
-          },
-          {
-            "model": "mistralai/mistral-small-2603",
-            "tier": "sklep",
-            "recog": 2,
-            "available": true
-          }
-        ]
-      }
-    },
-    {
-      "rank": 191,
-      "name": "Pavel Vrba",
-      "qid": "Q929118",
-      "birth": 1963,
-      "desc": "český fotbalový trenér",
-      "title": "Pavel_Vrba_(fotbalový_trenér)",
-      "sitelinks": 26,
-      "composite": 489,
-      "parts": {
-        "g": 0.1138,
-        "dur": 0.1751,
-        "l": 0.1998
-      },
-      "llm": {
-        "coef": 9,
-        "models": [
-          {
-            "model": "anthropic/claude-opus-4.8",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.5",
-            "tier": "strop",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemini-3.1-pro-preview",
-            "tier": "strop",
-            "recog": 0,
-            "available": true
-          },
-          {
-            "model": "deepseek/deepseek-v4-flash",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "openai/gpt-5.4-mini",
-            "tier": "střed",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "google/gemma-3-12b-it",
-            "tier": "sklep",
-            "recog": 2,
-            "available": true
-          },
-          {
-            "model": "mistralai/mistral-small-2603",
-            "tier": "sklep",
-            "recog": 2,
-            "available": true
-          }
-        ]
-      }
-    },
-    {
-      "rank": 192,
-      "name": "Ladislav Vízek",
-      "qid": "Q946760",
-      "birth": 1955,
-      "desc": "český fotbalista",
-      "title": "Ladislav_Vízek",
-      "sitelinks": 21,
-      "composite": 489,
-      "parts": {
-        "g": 0.0608,
-        "dur": 0.2818,
-        "l": 0.146
+        "g": 0.1369,
+        "dur": 0.2274,
+        "l": 0.123
       },
       "llm": {
         "coef": 10,
@@ -11937,6 +11813,130 @@
       }
     },
     {
+      "rank": 191,
+      "name": "Jiří Novotný",
+      "qid": "Q1689814",
+      "birth": 1970,
+      "desc": "český fotbalista a fotbalový reprezentant",
+      "title": "Jiří_Novotný_(fotbalista)",
+      "sitelinks": 17,
+      "composite": 487,
+      "parts": {
+        "g": 0.01,
+        "dur": 0.3362,
+        "l": 0.1407
+      },
+      "llm": {
+        "coef": 9,
+        "models": [
+          {
+            "model": "anthropic/claude-opus-4.8",
+            "tier": "strop",
+            "recog": 0,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.5",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemini-3.1-pro-preview",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "deepseek/deepseek-v4-flash",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.4-mini",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemma-3-12b-it",
+            "tier": "sklep",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "mistralai/mistral-small-2603",
+            "tier": "sklep",
+            "recog": 2,
+            "available": true
+          }
+        ]
+      }
+    },
+    {
+      "rank": 192,
+      "name": "Pavel Kuka",
+      "qid": "Q446177",
+      "birth": 1968,
+      "desc": "český fotbalista a fotbalový reprezentant",
+      "title": "Pavel_Kuka",
+      "sitelinks": 28,
+      "composite": 486,
+      "parts": {
+        "g": 0.1041,
+        "dur": 0.2389,
+        "l": 0.1431
+      },
+      "llm": {
+        "coef": 8,
+        "models": [
+          {
+            "model": "anthropic/claude-opus-4.8",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.5",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemini-3.1-pro-preview",
+            "tier": "strop",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "deepseek/deepseek-v4-flash",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "openai/gpt-5.4-mini",
+            "tier": "střed",
+            "recog": 2,
+            "available": true
+          },
+          {
+            "model": "google/gemma-3-12b-it",
+            "tier": "sklep",
+            "recog": 0,
+            "available": true
+          },
+          {
+            "model": "mistralai/mistral-small-2603",
+            "tier": "sklep",
+            "recog": 2,
+            "available": true
+          }
+        ]
+      }
+    },
+    {
       "rank": 193,
       "name": "Vladimír Martinec",
       "qid": "Q574525",
@@ -11944,11 +11944,11 @@
       "desc": "český hokejový trenér a lední hokejista",
       "title": "Vladimír_Martinec",
       "sitelinks": 17,
-      "composite": 489,
+      "composite": 484,
       "parts": {
-        "g": 0.0019,
-        "dur": 0.356,
-        "l": 0.1314
+        "g": 0.0004,
+        "dur": 0.3564,
+        "l": 0.1276
       },
       "llm": {
         "coef": 9,
@@ -12000,20 +12000,20 @@
     },
     {
       "rank": 194,
-      "name": "Pavel Kuka",
-      "qid": "Q446177",
-      "birth": 1968,
-      "desc": "český fotbalista a fotbalový reprezentant",
-      "title": "Pavel_Kuka",
-      "sitelinks": 28,
-      "composite": 488,
+      "name": "Michal Šanda",
+      "qid": "Q313134",
+      "birth": 1965,
+      "desc": "český archivář, básník, dramatik a spisovatel",
+      "title": "Michal_Šanda",
+      "sitelinks": 23,
+      "composite": 482,
       "parts": {
-        "g": 0.1041,
-        "dur": 0.2384,
-        "l": 0.1454
+        "g": 0.1001,
+        "dur": 0.3717,
+        "l": 0.0104
       },
       "llm": {
-        "coef": 8,
+        "coef": 10,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -12048,7 +12048,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 0,
+            "recog": 2,
             "available": true
           },
           {
@@ -12062,17 +12062,17 @@
     },
     {
       "rank": 195,
-      "name": "Tomáš Holeš",
-      "qid": "Q13360752",
-      "birth": 1993,
-      "desc": "český fotbalista",
-      "title": "Tomáš_Holeš",
-      "sitelinks": 33,
-      "composite": 485,
+      "name": "Karolína Muchová",
+      "qid": "Q23661750",
+      "birth": 1996,
+      "desc": "česká tenistka",
+      "title": "Karolína_Muchová",
+      "sitelinks": 41,
+      "composite": 480,
       "parts": {
-        "g": 0.1412,
-        "dur": 0.1987,
-        "l": 0.1455
+        "g": 0.1284,
+        "dur": 0.1644,
+        "l": 0.187
       },
       "llm": {
         "coef": 10,
@@ -12130,11 +12130,11 @@
       "desc": "československý fotbalista a fotbalový trenér",
       "title": "Július_Bielik",
       "sitelinks": 39,
-      "composite": 478,
+      "composite": 479,
       "parts": {
-        "g": 0.1784,
-        "dur": 0.2775,
-        "l": 0.0223
+        "g": 0.1789,
+        "dur": 0.2784,
+        "l": 0.0217
       },
       "llm": {
         "coef": 5,
@@ -12186,20 +12186,20 @@
     },
     {
       "rank": 197,
-      "name": "Miroslav Verner",
-      "qid": "Q1938506",
-      "birth": 1941,
-      "desc": "český egyptolog a vysokoškolský pedagog",
-      "title": "Miroslav_Verner",
-      "sitelinks": 18,
-      "composite": 478,
+      "name": "Marek Suchý",
+      "qid": "Q266045",
+      "birth": 1988,
+      "desc": "český fotbalista a fotbalový reprezentant",
+      "title": "Marek_Suchý",
+      "sitelinks": 36,
+      "composite": 476,
       "parts": {
-        "g": 0.0262,
-        "dur": 0.3345,
-        "l": 0.1178
+        "g": 0.1492,
+        "dur": 0.2507,
+        "l": 0.0757
       },
       "llm": {
-        "coef": 10,
+        "coef": 8,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -12234,7 +12234,7 @@
           {
             "model": "google/gemma-3-12b-it",
             "tier": "sklep",
-            "recog": 2,
+            "recog": 0,
             "available": true
           },
           {
@@ -12248,17 +12248,17 @@
     },
     {
       "rank": 198,
-      "name": "Karolína Muchová",
-      "qid": "Q23661750",
-      "birth": 1996,
-      "desc": "česká tenistka",
-      "title": "Karolína_Muchová",
-      "sitelinks": 41,
-      "composite": 475,
+      "name": "Jiří Welsch",
+      "qid": "Q953837",
+      "birth": 1980,
+      "desc": "český basketbalista",
+      "title": "Jiří_Welsch",
+      "sitelinks": 23,
+      "composite": 476,
       "parts": {
-        "g": 0.128,
-        "dur": 0.1635,
-        "l": 0.1834
+        "g": 0.0974,
+        "dur": 0.2802,
+        "l": 0.0982
       },
       "llm": {
         "coef": 10,
@@ -12310,20 +12310,20 @@
     },
     {
       "rank": 199,
-      "name": "Marek Matějovský",
-      "qid": "Q443755",
+      "name": "Stacy Silver",
+      "qid": "Q242996",
       "birth": 1981,
-      "desc": "český vítěz Českého Superpoháru, fotbalista a fotbalový reprezentant",
-      "title": "Marek_Matějovský",
-      "sitelinks": 24,
-      "composite": 475,
+      "desc": "česká pornoherečka a pornorežisérka",
+      "title": "Stacy_Silver",
+      "sitelinks": 18,
+      "composite": 474,
       "parts": {
-        "g": 0.091,
-        "dur": 0.2933,
-        "l": 0.0905
+        "g": 0.0302,
+        "dur": 0.2755,
+        "l": 0.1681
       },
       "llm": {
-        "coef": 7,
+        "coef": 3,
         "models": [
           {
             "model": "anthropic/claude-opus-4.8",
@@ -12352,7 +12352,7 @@
           {
             "model": "openai/gpt-5.4-mini",
             "tier": "střed",
-            "recog": 2,
+            "recog": 0,
             "available": true
           },
           {
@@ -12364,7 +12364,7 @@
           {
             "model": "mistralai/mistral-small-2603",
             "tier": "sklep",
-            "recog": 2,
+            "recog": 0,
             "available": true
           }
         ]
@@ -12372,17 +12372,17 @@
     },
     {
       "rank": 200,
-      "name": "Michal Šanda",
-      "qid": "Q313134",
-      "birth": 1965,
-      "desc": "český archivář, básník, dramatik a spisovatel",
-      "title": "Michal_Šanda",
-      "sitelinks": 23,
+      "name": "Miroslav Verner",
+      "qid": "Q1938506",
+      "birth": 1941,
+      "desc": "český egyptolog a vysokoškolský pedagog",
+      "title": "Miroslav_Verner",
+      "sitelinks": 18,
       "composite": 474,
       "parts": {
-        "g": 0.1033,
-        "dur": 0.3614,
-        "l": 0.0092
+        "g": 0.0249,
+        "dur": 0.3306,
+        "l": 0.1182
       },
       "llm": {
         "coef": 10,
