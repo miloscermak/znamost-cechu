@@ -63,7 +63,7 @@ Přesné vzorce, konstanty a rozhodnutí jsou v `PREDAVACI-PROTOKOL.md`.
 - **Samostatné projekty pro propagaci workshopů/přednášek** — `wikifight` (zábava, zdarma) a
   `llmfight` (placené → jen s rozpočtovým stropem do vyčerpání). **Wikifight je hotový** ve vnořené
   složce `wikifight/` (vlastní git → github.com/miloscermak/wikifight, Netlify `wikifightcz`,
-  https://wikifightcz.netlify.app; jen žijící Češi, wikiscore 1–100 + souboj). Tohle repo ji
+  https://wikifight.inspiruj.se; jen žijící Češi, wikiscore 1–100 + souboj). Tohle repo ji
   ignoruje. `wikifight.html` tady zůstává jako stará mezinárodní vývojová verze, `~/ai/wikifight` je zastaralá.
 - Mřížka model × osobnost (plná vizualizace) — odloženo.
 - Volitelně soudce-model místo auto-verifikace (přesnější u „klíčového díla").
